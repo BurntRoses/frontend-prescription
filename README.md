@@ -14,6 +14,8 @@
 npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g -y
 ```
 
+也可以直接告诉有终端权限的 Agent：「从 https://burntroses.github.io/frontend-prescription/ 安装前端处方 Skill，装好后在当前项目使用它。」
+
 在目标项目里打开 Agent，告诉它要做什么。例如：
 
 > 使用 $frontend-prescription 改进这个项目的预约表单。提交期间按钮保持原宽，失败保留输入并允许重试，最后用手机和键盘走一遍预约流程。
