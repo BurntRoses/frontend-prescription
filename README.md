@@ -8,10 +8,10 @@
 
 ## 一句话安装
 
-在有 Node.js 和 Git 的终端执行。Skill 单独安装，离线工作台可按需下载。
+在装有 Node.js 的终端执行。一条命令从官网安装约 15 KB 的 Skill。
 
 ```sh
-npx --yes skills add BurntRoses/frontend-prescription --skill frontend-prescription -g -y
+npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g -y
 ```
 
 在目标项目里打开 Agent，告诉它要做什么。例如：

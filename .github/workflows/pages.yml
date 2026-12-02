@@ -34,10 +34,12 @@ jobs:
           mkdir _site
           cp -R site/. _site/
           mv app/dist _site/workbench
+          python3 scripts/package-skill.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+          include-hidden-files: true
   deploy:
     needs: build
     runs-on: ubuntu-latest
