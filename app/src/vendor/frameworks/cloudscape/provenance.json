@@ -1,0 +1,38 @@
+{
+  "id": "cloudscape",
+  "name": "Cloudscape",
+  "repository": "https://github.com/cloudscape-design/components",
+  "commit": "6bbfd94e89387d9988fec7a2920d48fbb00035b2",
+  "license": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "structured-records",
+    "multiple-choice"
+  ],
+  "adoption": "表格选择范围与焦点转移",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/cloudscape/LICENSE",
+      "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/LICENSE",
+      "bytes": 10142,
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+    },
+    {
+      "originalPath": "src/table/selection/use-selection.ts",
+      "localPath": "src/vendor/frameworks/cloudscape/src/table/selection/use-selection.ts",
+      "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/src/table/selection/use-selection.ts",
+      "bytes": 7243,
+      "sha256": "0f28619b99a904688972f2ff115bf093e91f40a65172cb598ce914f7e8ffc531"
+    },
+    {
+      "originalPath": "src/table/selection/use-selection-focus-move.ts",
+      "localPath": "src/vendor/frameworks/cloudscape/src/table/selection/use-selection-focus-move.ts",
+      "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/src/table/selection/use-selection-focus-move.ts",
+      "bytes": 2120,
+      "sha256": "ab727d0813a8f042b8c4cacb3111ed104c396026de8d08f4823818e1c921fb53"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:14.297117+00:00"
+}

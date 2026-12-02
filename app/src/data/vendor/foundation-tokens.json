@@ -1,0 +1,36 @@
+{
+  "carbonSpacing": {
+    "spacing-01": 2.0,
+    "spacing-02": 4.0,
+    "spacing-03": 8.0,
+    "spacing-04": 12.0,
+    "spacing-05": 16.0,
+    "spacing-06": 24.0,
+    "spacing-07": 32.0,
+    "spacing-08": 40.0,
+    "spacing-09": 48.0,
+    "spacing-10": 64.0,
+    "spacing-11": 80.0,
+    "spacing-12": 96.0,
+    "spacing-13": 160.0
+  },
+  "radixFontSizes": {
+    "font-size-1": 12,
+    "font-size-2": 14,
+    "font-size-3": 16,
+    "font-size-4": 18,
+    "font-size-5": 20,
+    "font-size-6": 24,
+    "font-size-7": 28,
+    "font-size-8": 35,
+    "font-size-9": 60
+  },
+  "easing": {
+    "ease-out-1": "cubic-bezier(0, 0, .75, 1)",
+    "ease-out-2": "cubic-bezier(0, 0, .50, 1)",
+    "ease-out-3": "cubic-bezier(0, 0, .3, 1)",
+    "ease-in-out-1": "cubic-bezier(.1, 0, .9, 1)",
+    "ease-in-out-2": "cubic-bezier(.3, 0, .7, 1)",
+    "ease-in-out-3": "cubic-bezier(.5, 0, .5, 1)"
+  }
+}

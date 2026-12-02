@@ -1,0 +1,284 @@
+{
+  "repository": "https://github.com/shadcn-ui/ui",
+  "commit": "4aaea19d9cff3e0908e12a8c1d504b8c5ec34610",
+  "license": "MIT",
+  "integration": "source-adapted",
+  "files": [
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/avatar.tsx",
+      "originalSha256": "0c5c48b8a1dff4fdc5ff9b6cb79cc9cd138682b7d86868068f571befe9675e88",
+      "gitBlob": "561f04be186f94896ec31e618fee6818c7fcc6c8",
+      "runtimePath": "src/components/upstream/shadcn/ui/avatar.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/avatar.tsx.source",
+      "runtimeSha256": "75b84513777b80fd33562d59db41ebb91b3c7309dfeb84cade567f3cd59d9a63"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/badge.tsx",
+      "originalSha256": "13a9380dfff853ee730c14a52df49f22aecd31f40f2998d7c1e7ec458b6e1650",
+      "gitBlob": "1a94cc539326e26227271a0b3599be99e0e55fb6",
+      "runtimePath": "src/components/upstream/shadcn/ui/badge.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/badge.tsx.source",
+      "runtimeSha256": "fcff15dbeda3d100e90f25f25c9d794e21c22bb6dba043243a5fa7dfb0cee043"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/button.tsx",
+      "originalSha256": "79dd6f75f8136394442202d6b8b922fb269eaad0a5dba579397c9d5b41f893bb",
+      "gitBlob": "e3345d985d14c33e3cb9d8c45cf973807326c944",
+      "runtimePath": "src/components/upstream/shadcn/ui/button.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/button.tsx.source",
+      "runtimeSha256": "041dbff296c342a3c5c7fe51e0299227cbd4c15907b7f4bab4a262fcf403f5b0"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/card.tsx",
+      "originalSha256": "ef8305b12c3112dab42a4708b41b1ebcc042fa5ab4c20f039da8d45b09ed5059",
+      "gitBlob": "6aebd4cf612dfa24d40ffdf357c6f6363e144d6a",
+      "runtimePath": "src/components/upstream/shadcn/ui/card.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/card.tsx.source",
+      "runtimeSha256": "575f7b3591746f236e96a68543a74c78ec673ee6fd39cce8f4ba3250fff957dc"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/chart.tsx",
+      "originalSha256": "35e2fa755465ef8eb8ff8b483d493204d452152e7a8863474b1a69f5d44484db",
+      "gitBlob": "f4971bf60d74ac43b48d4c86982a6cacb56bde37",
+      "runtimePath": "src/components/upstream/shadcn/ui/chart.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/chart.tsx.source",
+      "runtimeSha256": "eb58d1dd6189f83831e9d935734598288322d9c5cb4f2b301fab113221c46d30"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/checkbox.tsx",
+      "originalSha256": "ba0ac64064e2d8fa7299d53e9e84b9a4772fef8dd4cf6170c56d3030a1d69941",
+      "gitBlob": "9aaa1baace43e42aba6ee7c3b04adb8ff7e99ea2",
+      "runtimePath": "src/components/upstream/shadcn/ui/checkbox.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/checkbox.tsx.source",
+      "runtimeSha256": "b60582b2aaf83eaa470c672c587537f39a696d6deb50db35d4e04b510731461b"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/command.tsx",
+      "originalSha256": "319e9264567dd46f04d705028bc345470663ca5919f31292c4ec43ea5ceb9336",
+      "gitBlob": "1605b2f525140db07b1d0f267721e22c185bd43c",
+      "runtimePath": "src/components/upstream/shadcn/ui/command.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/command.tsx.source",
+      "runtimeSha256": "f12c6c004d41baf3db51eb1829a6672b754ad8c1e5433ae6ca85de1408b79661"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/dialog.tsx",
+      "originalSha256": "2ade6074e5fad0a4eb171ead44c43d3301a3c83d186d7236fb1fdbea80ee556b",
+      "gitBlob": "ccadf4a85bf6398d52314b112600f796fc97db97",
+      "runtimePath": "src/components/upstream/shadcn/ui/dialog.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/dialog.tsx.source",
+      "runtimeSha256": "ec1b8e2c5e094de78c4fe4302f4ced08784f3f9d4c155f31cd5bf519cb6e8781"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/drawer.tsx",
+      "originalSha256": "63f04fe50a4bf29b56b0f5e2944c6efe980b895f589923659cc2e8ecc90b16c6",
+      "gitBlob": "4e416683964bdef2c52c5dcd597ab0cb8f4c015b",
+      "runtimePath": "src/components/upstream/shadcn/ui/drawer.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/drawer.tsx.source",
+      "runtimeSha256": "ab0f859a0e20a37b686b2914b1fef580e43a59448b3f8bf46964b0019de25d59"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+      "originalSha256": "d954efb735f13734751207ad22cb0cddd7f6ec53c59d16675d103dae08cb61fb",
+      "gitBlob": "1f9742d6783223126a3b91e91b7a230243ddf23d",
+      "runtimePath": "src/components/upstream/shadcn/ui/dropdown-menu.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/dropdown-menu.tsx.source",
+      "runtimeSha256": "10489e96eefb9d649df0d980d05a58f075065e707f92e73f0a66d7c1db67f1e7"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/input.tsx",
+      "originalSha256": "0c9457181f6ddc80969bcf854e92c362903a55b6e889fbef3fd85343ecc4af5b",
+      "gitBlob": "ddb9b315e34245addded54b1848bb32c80c418cc",
+      "runtimePath": "src/components/upstream/shadcn/ui/input.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/input.tsx.source",
+      "runtimeSha256": "fd7ab9d35239c891a3956f9e9c05f96a6439d8f2190e5c2ff169f0c49493a189"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/label.tsx",
+      "originalSha256": "344bde38b8531615dbf8e14af3895517c24d8ef6ce56ddeda7e2e6fe4b5d0c00",
+      "gitBlob": "5aff7469c384001a3f1b49cc5cf8871b10f10386",
+      "runtimePath": "src/components/upstream/shadcn/ui/label.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/label.tsx.source",
+      "runtimeSha256": "2872f9d4a49cf7a92191c5df53d6e249daec1d04d7a990233ac2e31d9f24cbad"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/popover.tsx",
+      "originalSha256": "3f99d3add6c9fa4f03721e81297ee10e1310785ee1d9d9d4c82a114d84ab0757",
+      "gitBlob": "b62cf5d7c9d0688eb4d6a38de5e6a13bb7a9b317",
+      "runtimePath": "src/components/upstream/shadcn/ui/popover.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/popover.tsx.source",
+      "runtimeSha256": "01324fca1cdc3b1d7e75727483e635af671c21efd844725382dc3e7f6b29364d"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/select.tsx",
+      "originalSha256": "962830436bd0b7ee50e556f0747e277d6a86869ed27d167516346b15f26309d8",
+      "gitBlob": "8058e266346ddf79b0b156a7c5d07e716d5792ee",
+      "runtimePath": "src/components/upstream/shadcn/ui/select.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/select.tsx.source",
+      "runtimeSha256": "7e40c09117e98e6d1d7d557984d191bed794ffc1ed4c296e7c984b6df24a8f6c"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/separator.tsx",
+      "originalSha256": "ad7d5403fe337160e41dbf04147896e448ae3a747b8d06660d627d74d60021bc",
+      "gitBlob": "6a553b978c11cf82c93817b2d0dde1db0e555835",
+      "runtimePath": "src/components/upstream/shadcn/ui/separator.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/separator.tsx.source",
+      "runtimeSha256": "7c80a2e7dc3bfbe0a6abf0bdf2d058fc7fe9386de9519f3518c0cb7f44132585"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/sidebar.tsx",
+      "originalSha256": "2ba1a9b9422f4172373f4cd0587b675d2331a41f4fa68f65dab2b23ca98fd9d2",
+      "gitBlob": "31cafe4cb8aa5127e050d883afb395b626565d2c",
+      "runtimePath": "src/components/upstream/shadcn/ui/sidebar.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/sidebar.tsx.source",
+      "runtimeSha256": "364d349b42242d6248a6a6c964d82f08095775d0b2e877c05079139687358fe0"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/hooks/use-mobile.ts",
+      "originalSha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "gitBlob": "2b0fe1dfef3b17850bbac040665f514a8ffd0f15",
+      "runtimePath": "src/components/upstream/shadcn/hooks/use-mobile.ts",
+      "archivePath": "src/vendor/templates/shadcn-shared/hooks/use-mobile.ts.source",
+      "runtimeSha256": "6bb8f4688f103b5f566f948d720fc445767e3046a9e7f052ccfd421fd0256131"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
+      "originalSha256": "ea473d38a26a9b0b879e5a13139899ad45e9782e896b3fa205c7763a6c506876",
+      "gitBlob": "9f7ae5fed9763e9ddbe38692fbf5b3f67224b731",
+      "runtimePath": "src/components/upstream/shadcn/ui/sheet.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/sheet.tsx.source",
+      "runtimeSha256": "c908746aee594d55dc9734bb973fc40e635293645becb601a1d4095e0f743560"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/skeleton.tsx",
+      "originalSha256": "f51ce0fcd31e5c31437382e80ea0af94b4fc3d64221d27091d36824546780a43",
+      "gitBlob": "a1ceb0545be73aa39a336271ecb69ed6aa69a64d",
+      "runtimePath": "src/components/upstream/shadcn/ui/skeleton.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/skeleton.tsx.source",
+      "runtimeSha256": "903e98d030b1d4f33eb6779039e39b37748fe4cbb964a3a0bb62f692dcb0ee85"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/sonner.tsx",
+      "originalSha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "gitBlob": "9b20afe2e10fd9b94d1abc1ae732054b2fb9821c",
+      "runtimePath": "src/components/upstream/shadcn/ui/sonner.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/sonner.tsx.source",
+      "runtimeSha256": "ee62a01c6b67b1f1597271242237672f4a66d5539f04cd0f16daf756338b0072"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/table.tsx",
+      "originalSha256": "bd1a9fc83a5a2149e504038e274bb7e5a0351af59f6896df52ac4d5b439695ac",
+      "gitBlob": "47ce10b2a4347c9dcdc96b04c8c855d42edbb2a7",
+      "runtimePath": "src/components/upstream/shadcn/ui/table.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/table.tsx.source",
+      "runtimeSha256": "b0086f0fe38d0700533cc1e4fe141db0cee4c25170d9b115378b08a5af1f6108"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/tabs.tsx",
+      "originalSha256": "e1df6e2f95ece373ca909c1d54b8ba8cf4c47dd425c1784bbb9a01c38dd0936b",
+      "gitBlob": "6e174747a509f8a906ce9cfb27bc2c7603f2b6b5",
+      "runtimePath": "src/components/upstream/shadcn/ui/tabs.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/tabs.tsx.source",
+      "runtimeSha256": "d190f188c3ce1cc154923178ca19c51d25e30d7d8483fdd76b23dcd7b345c850"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+      "originalSha256": "45186473eaa30a966adf16e2b0aa0d16522425fda0658e2c85b8dcb1b62956ef",
+      "gitBlob": "a227abc4c6d630498bed98bd83d10c7fbe3360fc",
+      "runtimePath": "src/components/upstream/shadcn/ui/toggle-group.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/toggle-group.tsx.source",
+      "runtimeSha256": "5f48fec7a5c517e2d61745d3c9059dbde4411cbd286a2e656bf4a326b6122035"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/toggle.tsx",
+      "originalSha256": "28ae7d72730890a3ba6c668fd511c63a358ad26534c2c25d5922748d47e1fa99",
+      "gitBlob": "0291f01cff0429bbf2fb3575a15867556cc88a89",
+      "runtimePath": "src/components/upstream/shadcn/ui/toggle.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/toggle.tsx.source",
+      "runtimeSha256": "6112ffa4f11ceb967c9bd027d763d33afb5750ac9f69f2c01cc97a9b00baf8a4"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+      "originalSha256": "611e4305879b2773eafe76bf3c5caa69d8e47367fd97887a71634a27828f4433",
+      "gitBlob": "c8c47cb146e6167c68f74f8a2f2f0c7c2d06ec72",
+      "runtimePath": "src/components/upstream/shadcn/ui/tooltip.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/tooltip.tsx.source",
+      "runtimeSha256": "54d735457ed21c9ad9bce22a2dec5ca55fd97ff9db3fd12bb8554001281d2892"
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/accordion.tsx",
+      "originalSha256": "99de242681eb43121969db02bbb102aeeb1865ef52c7635672508a58c5429085",
+      "runtimePath": "src/components/upstream/shadcn/ui/accordion.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/accordion.tsx.source",
+      "runtimeSha256": "8f9a250b576f8c9094fb0f050ace3d5b4ca436d73e1849dc49f4ebdacf42b056",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ]
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/switch.tsx",
+      "originalSha256": "743676f33f823ffa8008bbd5eb94cb68e227599447d60e132a202291a395f8e4",
+      "runtimePath": "src/components/upstream/shadcn/ui/switch.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/switch.tsx.source",
+      "runtimeSha256": "8dd4752dbdd73d4ad4da57b7f059762a1de4242b3f0321bd6e4b80773095215d",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ]
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/textarea.tsx",
+      "originalSha256": "5cafcfeeee29534f449387a16b585f5923d2faab1a0cdc50a874416b175f59ce",
+      "runtimePath": "src/components/upstream/shadcn/ui/textarea.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/textarea.tsx.source",
+      "runtimeSha256": "ea97cc18dec52489db03a2c7b66f680bccca36039d932ea91f155c82b4feaa35",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ]
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/radio-group.tsx",
+      "originalSha256": "cfc4f99ee68be2fbbd70de3ffad82e1462d5e8e0bb0aecfd190a4f5115325862",
+      "runtimePath": "src/components/upstream/shadcn/ui/radio-group.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/radio-group.tsx.source",
+      "runtimeSha256": "3c7275bec88bf91783b0411494a17aa0f1baaf6d98f3fa94804268fb75cd0fe9",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ]
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/slider.tsx",
+      "originalSha256": "6a531f6182de6efec2c25d30a7626b66cbf11cf52d505e47f907124934f7188e",
+      "runtimePath": "src/components/upstream/shadcn/ui/slider.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/slider.tsx.source",
+      "runtimeSha256": "d2cb2588dc51ca5df2fefa762d5a0c808b5bd66549e2b6d3326de6155abd0c84",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ],
+      "modifications": "Retained upstream structure and styling; forward accessible labels to interactive thumbs."
+    },
+    {
+      "originalPath": "apps/v4/registry/new-york-v4/ui/progress.tsx",
+      "originalSha256": "e012e1f7e6e66d11229d1233eccf91954edcd9179b418ff1d114dc651b86fd35",
+      "runtimePath": "src/components/upstream/shadcn/ui/progress.tsx",
+      "archivePath": "src/vendor/templates/shadcn-shared/ui/progress.tsx.source",
+      "runtimeSha256": "a0c47bf34624f0379200d7071c475b3c62fdc85292a9d5bf3c2346ac574829a1",
+      "changes": [
+        "将 cn 模块导入改为项目内工具路径；保留组件结构与全部样式。"
+      ]
+    }
+  ],
+  "changes": [
+    "imports relative",
+    "iframe portal owner",
+    "Chinese accessibility labels",
+    "TanStack v8 compatibility",
+    "scoped CSS"
+  ],
+  "adaptations": [
+    "官方UI源码与Tailwind 4工具类保留；相对路径与cn工具接入本地模块。",
+    "浮层归属、侧栏快捷键与屏幕监听使用所在iframe；侧栏偏好保存在本地。",
+    "单独编译并限定.upstream-shadcn样式作用域；展平局部cascade layers，避免工作台重置样式覆盖原版按钮和复选框。",
+    "系统与处方的减少动态偏好同时生效。",
+    "Select默认使用popper定位，修复缩放iframe中item-aligned打开即被鼠标松开选回当前项的问题。",
+    "SelectTrigger在pointerdown捕获阶段聚焦所在文档，先完成iframe窗口切换，再交给Radix打开选单，避免父窗口blur监听导致首次点击立即关闭。"
+  ]
+}

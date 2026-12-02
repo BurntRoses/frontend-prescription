@@ -1,0 +1,44 @@
+.preset-section-title{font-size:18px;font-weight:550;margin:36px 0 22px;color:var(--ink)}
+.preset-section-title:first-of-type{margin-top:8px}
+.website-preset-tile{position:relative}
+.style-tile .preset-choice-label{padding-right:62px}
+.website-preset-tile .website-tile-generate{position:absolute;right:0;bottom:0;min-width:40px;height:40px;padding:10px!important;display:flex;align-items:center;justify-content:center;background:transparent}
+.website-preset-tile .website-tile-generate:hover{background:var(--surface-2)}
+.website-preset-tile .upstream-thumbnail{background:#f4f4f5}
+.website-preset-tile .upstream-thumbnail img{width:100%;height:100%;object-fit:cover;object-position:top}
+.website-generation-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.website-settings-trigger,.website-preview-open{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:36px;height:36px;border-radius:7px;background:transparent;color:var(--ink)}
+.website-settings-trigger:hover,.website-preview-open:hover{background:var(--surface-2)}
+.website-generate{height:36px;padding:7px 12px!important;font-size:14px!important;white-space:nowrap}
+.website-settings-panel{width:340px;padding:24px;display:flex;flex-direction:column;gap:22px;border-radius:12px;background:var(--surface);color:var(--ink);box-shadow:0 12px 55px #10201a26;z-index:130}
+.website-settings-panel h2{margin:0;font-size:18px;font-weight:550}
+.website-settings-panel label{display:grid;gap:10px;font-size:15px}
+.website-settings-panel input,.website-settings-panel textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:var(--bg);font:inherit;resize:vertical}
+.website-settings-done{display:flex;align-items:center;justify-content:center;gap:8px;padding:11px;border-radius:7px;background:var(--ink);color:var(--bg);font-size:15px}
+.studio-app .website-preset-tile .choice-group.website-preset-variants {
+  grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; margin:5px 0 0; padding:0; background:none;
+}
+.studio-app .website-preset-tile .website-preset-variants .choice-group-option {
+  position:relative; display:grid; grid-template-columns:minmax(0,1fr) 14px; align-items:center; gap:2px 3px;
+  min-width:0; min-height:44px; padding:4px; border:0; border-radius:6px; color:var(--ink); background:var(--surface);
+}
+.studio-app .website-preset-tile .website-preset-variants .choice-group-option[data-state=checked] { color:var(--accent); background:var(--accent-soft); }
+.studio-app .website-preset-tile .website-preset-variants .choice-group-visual { grid-column:1/-1; grid-row:1; display:block; width:100%; min-height:0; }
+.studio-app .website-preset-tile .website-preset-variants .choice-group-visual>span { display:block; width:100%; }
+.website-preset-variants .style-specimen { width:100%; height:auto; min-height:0; aspect-ratio:2.5; border-radius:4px; transform:none; }
+.studio-app .website-preset-tile .website-preset-variants .choice-group-label { grid-column:1; grid-row:2; font-size:12px; line-height:1.4; white-space:normal; }
+.studio-app .website-preset-tile .website-preset-variants .choice-group-indicator { grid-column:2; grid-row:2; width:14px; height:16px; margin:0; color:inherit; }
+.studio-app .website-preset-tile .website-preset-variants .choice-group-option:focus-visible { box-shadow:inset 0 0 0 2px currentColor; }
+@media (forced-colors:active) {
+  .studio-app .website-preset-tile .website-preset-variants .choice-group-option[data-state=checked] { forced-color-adjust:none; background:Highlight; color:HighlightText; }
+}
+.native-preview-title{font-size:15px;font-weight:550;white-space:nowrap}
+.scene-preview-panel[data-website=true] .preview-toolbar{height:auto;min-height:70px;padding-block:12px;flex-wrap:wrap;gap:12px}
+.scene-preview-panel[data-website=true] .preview-tools{margin-left:auto}
+.native-website-frame{display:block;width:100%;height:100%;border:0;background:#fff}
+@container editor (max-width:560px){.website-preset-collection{gap:24px 16px!important}.preset-section-title{margin-top:28px}}
+
+.style-tile>.preset-generate{position:absolute;right:0;bottom:0;min-width:40px;height:40px;padding:10px!important;background:transparent}
+.style-tile>.preset-generate:hover{background:var(--surface-2)}
+
+.preset-section-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:36px 0 22px}.preset-section-heading .preset-section-title{margin:0}

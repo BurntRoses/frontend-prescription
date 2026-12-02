@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+/dist/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+
+# 用户提供的本地参考原件
+/references/screenshots/
+/references/videos/**/*.mp4

@@ -1,0 +1,17 @@
+{
+  "name": "@frontend-prescription/buttons",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "motion": "^14.7.1",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.15",
+    "typescript": "^7.0.2"
+  }
+}

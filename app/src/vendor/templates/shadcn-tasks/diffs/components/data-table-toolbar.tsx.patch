@@ -1,0 +1,84 @@
+--- src/vendor/templates/shadcn-tasks/components/data-table-toolbar.tsx.source
++++ src/components/upstream/shadcn/tasks/components/data-table-toolbar.tsx
+@@ -1,30 +1,34 @@
+ "use client"
+ 
+-import { type ReactTable, type RowData } from "@tanstack/react-table"
+-import { X } from "lucide-react"
++import { type Table, type RowData } from "@tanstack/react-table"
++import { Bookmark, X } from "../task-icons"
+ 
+-import { Button } from "@/registry/new-york-v4/ui/button"
+-import { Input } from "@/registry/new-york-v4/ui/input"
+-import { DataTableViewOptions } from "@/app/(app)/examples/tasks/components/data-table-view-options"
++import { Button } from "../../ui/button"
++import { Input } from "../../ui/input"
++import { DataTableViewOptions } from "./data-table-view-options"
+ 
++import { useTaskActions } from "../task-actions"
++import { taskSchema } from "../data/schema"
+ import { priorities, statuses } from "../data/data"
+ import { DataTableFacetedFilter } from "./data-table-faceted-filter"
+-import { type TasksTableFeatures } from "./data-table-features"
+ 
+ interface DataTableToolbarProps<TData extends RowData> {
+-  table: ReactTable<TasksTableFeatures, TData>
++  table: Table<TData>
+ }
+ 
+ export function DataTableToolbar<TData extends RowData>({
+   table,
+ }: DataTableToolbarProps<TData>) {
+-  const isFiltered = table.state.columnFilters.length > 0
++  const actions = useTaskActions()
++  const selected = table.getFilteredSelectedRowModel().rows
++  const isFiltered = table.getState().columnFilters.length > 0
+ 
+   return (
+-    <div className="flex items-center justify-between">
+-      <div className="flex flex-1 items-center gap-2">
++    <div className="flex flex-wrap items-center justify-between gap-3">
++      <div className="flex flex-1 flex-wrap items-center gap-2">
+         <Input
+-          placeholder="Filter tasks..."
++          aria-label="搜索任务名称"
++          placeholder="搜索任务名称…"
+           value={(table.getColumn("title")?.getFilterValue() as string) ?? ""}
+           onChange={(event) =>
+             table.getColumn("title")?.setFilterValue(event.target.value)
+@@ -34,14 +38,14 @@
+         {table.getColumn("status") && (
+           <DataTableFacetedFilter
+             column={table.getColumn("status")}
+-            title="Status"
++            title="状态"
+             options={statuses}
+           />
+         )}
+         {table.getColumn("priority") && (
+           <DataTableFacetedFilter
+             column={table.getColumn("priority")}
+-            title="Priority"
++            title="优先级"
+             options={priorities}
+           />
+         )}
+@@ -51,14 +55,16 @@
+             size="sm"
+             onClick={() => table.resetColumnFilters()}
+           >
+-            Reset
++            重置筛选
+             <X />
+           </Button>
+         )}
+       </div>
+       <div className="flex items-center gap-2">
+         <DataTableViewOptions table={table} />
+-        <Button size="sm">Add Task</Button>
++        {selected.length > 0 && <Button variant="outline" size="sm" onClick={() => actions.setDeleting(selected.map((row) => taskSchema.parse(row.original)))}>删除所选（{selected.length}）</Button>}
++        <Button data-action-role="secondary" size="sm" variant={actions.favoritesOnly ? "secondary" : "outline"} aria-pressed={actions.favoritesOnly} onClick={() => actions.setFavoritesOnly(!actions.favoritesOnly)}><Bookmark/>{actions.favoritesOnly ? "已收藏" : "收藏"}</Button>
++        <Button data-action-role="primary" size="sm" data-task-create onClick={() => actions.setEditor({ kind: "new" })}>新增任务</Button>
+       </div>
+     </div>
+   )

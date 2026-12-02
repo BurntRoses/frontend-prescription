@@ -1,0 +1,13 @@
+import {useId,useState} from 'react';
+import {AnimatePresence,motion,type Transition} from 'motion/react';
+import {CaretDown,Check,SquaresFour,List} from '@phosphor-icons/react';
+import type { RecipeV2 } from '../../data/catalog';
+import { ChoiceGroup } from './ChoiceGroup';
+import { Switch } from '../upstream/shadcn/ui/switch';
+import {useReducedPreference} from '../atlas/useReducedPreference';
+export default function MotionSettings({recipe,update}:{recipe:RecipeV2;update:(path:string,value:string|number|boolean)=>void}){
+ const [open,setOpen]=useState(true),[grid,setGrid]=useState(false),id=useId();
+ const systemReduced=useReducedPreference(),reduced=systemReduced||recipe.motion.reducedMotion||recipe.foundations.accessibility==='strict';
+ const transition:Transition=reduced?{duration:0}:recipe.motion.profile==='spring'?{type:'spring',stiffness:330,damping:30}:recipe.motion.profile==='spatial'?{type:'spring',stiffness:230,damping:27}:{duration:recipe.motion.profile==='precise'?.18:.34,ease:[.16,1,.3,1]};
+ return <div className="motion-settings"><div className="motion-preferences"><ChoiceGroup label="动效配置" value={recipe.motion.profile} onChange={v=>update('motion.profile',v)} options={[{id:'precise',label:'利落'},{id:'spring',label:'弹性'},{id:'fluid',label:'柔顺'},{id:'spatial',label:'空间'},{id:'scroll',label:'滚动'}]}/><div className="upstream-shadcn upstream-component"><label className="flex items-center gap-3"><Switch checked={recipe.motion.reducedMotion} onCheckedChange={v=>update('motion.reducedMotion',v)}/>减少动态</label></div></div><div className="motion-calibration" aria-label="转场校对"><div className="motion-calibration-toolbar"><button type="button" aria-expanded={open} aria-controls={id} onClick={()=>setOpen(value=>!value)}>交付清单<motion.span animate={{rotate:open?180:0}} transition={transition}><CaretDown size={18}/></motion.span></button><button type="button" aria-label={grid?'切换列表':'切换网格'} onClick={()=>setGrid(value=>!value)}><AnimatePresence initial={false}><motion.span key={String(grid)} initial={{opacity:0,scale:reduced?1:.85}} animate={{opacity:1,scale:1}} exit={{opacity:0,scale:reduced?1:.9}} transition={{duration:reduced?0:.14}}>{grid?<List size={20}/>:<SquaresFour size={20}/>}</motion.span></AnimatePresence></button></div><motion.div id={id} animate={{height:open?'auto':0,opacity:open?1:0}} transition={open?transition:{duration:reduced?0:.16,ease:[.2,0,.4,1]}} inert={!open} aria-hidden={!open} className="motion-calibration-content"><motion.ul layout={!reduced} data-grid={grid} transition={transition}>{['设计令牌','组件状态','项目源码'].map(label=><motion.li layout={!reduced} transition={transition} key={label}><Check size={17}/>{label}</motion.li>)}</motion.ul></motion.div></div></div>;
+}

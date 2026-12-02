@@ -1,0 +1,30 @@
+[
+  {
+    "id": "anti-slop",
+    "repository": "https://github.com/miqdadbadjuber/anti-slop",
+    "commit": "4520786d3dff09eb295a2c563c7fab50063f00fb",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "antislop.md",
+      "skills/antislop-ui/SKILL.md",
+      "skills/antislop-copywriting/SKILL.md",
+      "skills/antislop-human/SKILL.md"
+    ],
+    "adoption": "去模板感的界面和文案研究"
+  },
+  {
+    "id": "huashu-design",
+    "repository": "https://github.com/alchaincyf/huashu-design",
+    "commit": "e8d1148a80d5a281d4247cffe320add3df017928",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "references/typography.md",
+      "references/critique-guide.md",
+      "references/modules/web.md",
+      "references/design-styles.md"
+    ],
+    "adoption": "排版、风格与设计评审参考"
+  }
+]

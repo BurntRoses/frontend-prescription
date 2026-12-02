@@ -1,0 +1,49 @@
+.catalog-status-icons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2px;
+  flex: 0 0 var(--catalog-marker-width, 30px);
+  inline-size: var(--catalog-marker-width, 30px);
+  block-size: 20px;
+  color: var(--catalog-secondary, var(--muted));
+}
+.catalog-status-icons[data-status] > svg { flex: 0 0 14px; inline-size: 14px; block-size: 14px; }
+.catalog-status-icons[data-status="included"] { color: var(--catalog-text, var(--accent)); }
+
+/* A card's shell owns its state; native component samples keep their own colours. */
+.studio-app .catalog-state-card[data-included][data-previewing] {
+  --catalog-face: var(--surface);
+  --catalog-text: var(--ink);
+  --catalog-secondary: var(--muted);
+  background: var(--catalog-face);
+  color: var(--catalog-text);
+}
+@media (hover: hover) {
+  .studio-app .catalog-state-card[data-included="false"][data-previewing="false"]:hover {
+    --catalog-face: color-mix(in srgb, var(--surface-2) 65%, var(--surface));
+  }
+}
+.studio-app .catalog-state-card[data-included="false"][data-previewing="true"] { --catalog-face: var(--surface-2); }
+.studio-app .catalog-state-card[data-included="true"][data-previewing] {
+  --catalog-face: var(--accent-soft);
+  --catalog-text: var(--accent);
+}
+.studio-app .catalog-state-card:is(:focus-visible, :has(> .component-thumbnail-target > .component-thumbnail-hit:focus-visible), :has(> :is(.comparison-caption, .asset-choice-hit):focus-visible)) {
+  box-shadow: inset 0 0 0 2px var(--ink);
+  filter: none;
+}
+@media (forced-colors: active) {
+  .studio-app .catalog-state-card[data-included="true"][data-previewing] {
+    --catalog-focus: HighlightText;
+    --catalog-face: Highlight;
+    --catalog-text: HighlightText;
+    --catalog-secondary: HighlightText;
+    forced-color-adjust: none;
+  }
+  .studio-app .catalog-state-card :is(.component-thumbnail, .component-comparison-sample, .asset-choice-visual, .button-flow-entry-visual, .catalog-icon-sample) { forced-color-adjust: auto; }
+  .studio-app .catalog-state-card:is(:focus-visible, :has(> .component-thumbnail-target > .component-thumbnail-hit:focus-visible), :has(> :is(.comparison-caption, .asset-choice-hit):focus-visible)) {
+    outline: 2px dotted var(--catalog-focus, Highlight) !important;
+    outline-offset: -4px !important;
+  }
+}

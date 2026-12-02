@@ -1,0 +1,21 @@
+/* The source project uses the same neutral canvas and container breakpoints as the button workbench. */
+body:has(#root > .selected-components > .selected-button-system:only-child) {
+  margin: 0;
+  min-width: 0;
+  background: #fff;
+}
+.selected-components > .selected-button-system {
+  --ink: #28322c;
+  --surface: #fff;
+  --surface-2: #edf0eb;
+  --btn-muted-ink: #606d63;
+  container: component-preview / inline-size;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 12px clamp(8px, 3vw, 20px);
+  background: var(--surface);
+  color: var(--ink);
+}

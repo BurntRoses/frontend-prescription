@@ -1,0 +1,36 @@
+--- apps/v4/app/(app)/examples/tasks/components/columns.tsx
++++ src/components/upstream/shadcn/tasks/components/columns.tsx
+@@ -5,2 +5,2 @@
+-import { Badge } from "@/registry/new-york-v4/ui/badge"
+-import { Checkbox } from "@/registry/new-york-v4/ui/checkbox"
++import { Badge } from "../../ui/badge"
++import { Checkbox } from "../../ui/checkbox"
+@@ -11 +10,0 @@
+-import { type TasksTableFeatures } from "./data-table-features"
+@@ -15 +14 @@
+-const columnHelper = createColumnHelper<TasksTableFeatures, Task>()
++const columnHelper = createColumnHelper<Task>()
+@@ -17 +16 @@
+-export const columns = columnHelper.columns([
++export const columns = [
+@@ -27 +26 @@
+-        aria-label="Select all"
++        aria-label="选择本页全部任务"
+@@ -35 +34 @@
+-        aria-label="Select row"
++        aria-label="选择此任务"
+@@ -44 +43 @@
+-      <DataTableColumnHeader column={column} title="Task" />
++      <DataTableColumnHeader column={column} title="编号" />
+@@ -52 +51 @@
+-      <DataTableColumnHeader column={column} title="Title" />
++      <DataTableColumnHeader column={column} title="任务" />
+@@ -69 +68 @@
+-      <DataTableColumnHeader column={column} title="Status" />
++      <DataTableColumnHeader column={column} title="状态" />
+@@ -95 +94 @@
+-      <DataTableColumnHeader column={column} title="Priority" />
++      <DataTableColumnHeader column={column} title="优先级" />
+@@ -123 +122 @@
+-])
++]

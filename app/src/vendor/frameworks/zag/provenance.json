@@ -1,0 +1,85 @@
+{
+  "id": "zag",
+  "name": "Zag",
+  "repository": "https://github.com/chakra-ui/zag",
+  "commit": "f6f33ea8dc5017baec830f71c2b835a36db196ed",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "finite-choice",
+    "search-choice",
+    "modal-task",
+    "continuous-value",
+    "drawing-input",
+    "image-transform",
+    "encoded-transfer"
+  ],
+  "adoption": "无皮肤状态机、交互连接、轨迹、裁切与编码模型",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/zag/LICENSE",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/LICENSE",
+      "bytes": 1066,
+      "sha256": "2e9d3d03c7f5bd727f8e53dda3795edc0873e6479d0cb32225b9390c1db72433"
+    },
+    {
+      "originalPath": "packages/machines/dialog/src/dialog.machine.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/dialog/src/dialog.machine.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/dialog/src/dialog.machine.ts",
+      "bytes": 8329,
+      "sha256": "dc90dbd223bd489c55410f11d1d99446ee30a65aa98611c7ca6163e242101e7e"
+    },
+    {
+      "originalPath": "packages/machines/combobox/src/combobox.machine.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/combobox/src/combobox.machine.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/combobox/src/combobox.machine.ts",
+      "bytes": 39070,
+      "sha256": "4e278bdedd0761a29ea0913f5b16b10e122ad4d270fc57447376de1168ae87b8"
+    },
+    {
+      "originalPath": "packages/machines/slider/src/slider.connect.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/slider/src/slider.connect.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/slider/src/slider.connect.ts",
+      "bytes": 11215,
+      "sha256": "5a555e163d69eed4a1007c0a40e24af67eedbe68ec6422588ce602d86ee923e1"
+    },
+    {
+      "originalPath": "packages/machines/signature-pad/src/signature-pad.machine.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/signature-pad/src/signature-pad.machine.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/signature-pad/src/signature-pad.machine.ts",
+      "bytes": 3811,
+      "sha256": "6b451964df1579c946dc0b9d071d4846173fa3dd1102a3134935a6b088b5519c"
+    },
+    {
+      "originalPath": "packages/machines/signature-pad/src/signature-pad.connect.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/signature-pad/src/signature-pad.connect.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/signature-pad/src/signature-pad.connect.ts",
+      "bytes": 4835,
+      "sha256": "e37a40554ba4449e2e3748fe65ce205e15fa450280260b2e750ebdb98c2744fe"
+    },
+    {
+      "originalPath": "packages/machines/image-cropper/src/image-cropper.machine.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/image-cropper/src/image-cropper.machine.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/image-cropper/src/image-cropper.machine.ts",
+      "bytes": 29846,
+      "sha256": "690cfc894420432497f4d432b0ef6c38161f80286440854ca7ab9d0d1db98240"
+    },
+    {
+      "originalPath": "packages/machines/image-cropper/src/image-cropper.connect.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/image-cropper/src/image-cropper.connect.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/image-cropper/src/image-cropper.connect.ts",
+      "bytes": 14417,
+      "sha256": "92698f1cc1c4f5450638a2e07707d96da71f93e0b3ded351a6ac83546c299376"
+    },
+    {
+      "originalPath": "packages/machines/qr-code/src/qr-code.machine.ts",
+      "localPath": "src/vendor/frameworks/zag/packages/machines/qr-code/src/qr-code.machine.ts",
+      "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/qr-code/src/qr-code.machine.ts",
+      "bytes": 1597,
+      "sha256": "897adef816f84fe524c11d8ac89da1320fd7917b90c9195988b627021df32c8b"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:11.890844+00:00"
+}

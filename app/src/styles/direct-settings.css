@@ -1,0 +1,152 @@
+.studio-app .direct-editor {min-width:0; max-width:800px; margin-inline:auto; padding-bottom:4px; container:settings / inline-size}
+.direct-section-title {margin:0; padding:14px 0 9px; border-bottom:1px solid var(--line); color:var(--muted); font-size:15px; font-weight:560; line-height:1.45}
+/* The selected directory link identifies this column while the sidebar is visible. */
+.split-workspace[data-single=false] .direct-section-title {position:absolute; width:1px; height:1px; padding:0; margin:-1px; border:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap}
+.direct-fields {display:grid; min-width:0}
+.direct-field, .direct-fields .palette-editor {min-width:0; padding:16px 0; border:0; border-bottom:1px solid var(--line)}
+.direct-field:last-child {border-bottom:0}
+.direct-field h2, .direct-fields .palette-editor h2 {margin:0 0 9px; color:var(--ink); font-size:15px; font-weight:620; line-height:1.45}
+.direct-field-inline {display:grid; grid-template-columns:3em minmax(0,1fr); align-items:center; gap:10px; padding-block:9px}
+.direct-field-inline h2 {margin:0}
+
+.studio-app .direct-choices {--choice-columns:3; display:grid; grid-template-columns:repeat(var(--choice-columns),minmax(0,1fr)); align-items:stretch; width:100%; gap:6px}
+.studio-app .direct-choices[data-option-count="4"] {--choice-columns:4}
+.studio-app .direct-choices[data-option-count="5"] {--choice-columns:5}
+.studio-app .direct-choices[data-option-count="2"], .studio-app .direct-choices.direct-width-choices {--choice-columns:2}
+.studio-app .direct-choices .choice-group-option {
+  display:grid; grid-template-columns:minmax(0,1fr) 13px; align-items:center; align-content:center; gap:4px;
+  min-width:0; min-height:40px; height:auto; padding:7px 9px; border:0; border-radius:7px;
+  text-align:start; font-size:13px; line-height:1.45; -webkit-tap-highlight-color:transparent;
+}
+.studio-app .direct-choices .choice-group-label {grid-area:1/1; padding:0; color:inherit; font-size:inherit; font-weight:500; line-height:1.45; text-align:start; text-wrap:balance; overflow-wrap:anywhere; white-space:normal}
+.studio-app .direct-choices .choice-group-indicator {grid-area:1/2; position:static; display:grid; place-items:center; width:13px; height:14px; opacity:0; visibility:hidden; color:inherit}
+.studio-app .direct-choices .choice-group-indicator svg {display:block; width:13px; height:13px}
+.studio-app .direct-choices .choice-group-option:not([data-state=checked]) {color:var(--ink); background:var(--surface)}
+.studio-app .direct-choices .choice-group-option:not([data-state=checked],:focus-visible) {box-shadow:inset 0 0 0 1px var(--line)}
+.studio-app .direct-choices .choice-group-option[data-state=checked] .choice-group-indicator {visibility:visible; opacity:1}
+/* Short choices share a track. Every item reserves its own checkmark space. */
+.studio-app .direct-choices:where(:not(.direct-width-choices,.direct-visual-choices,.direct-spacing-choices,.direct-material-choices,.writing-tones)) {padding:3px; gap:2px; background:var(--surface-2); border-radius:9px}
+.studio-app .direct-choices:where(:not(.direct-width-choices,.direct-visual-choices,.direct-spacing-choices,.direct-material-choices,.writing-tones)) .choice-group-option {min-height:38px; padding:5px 8px}
+.studio-app .direct-choices:where(:not(.direct-width-choices,.direct-visual-choices,.direct-spacing-choices,.direct-material-choices,.writing-tones)) .choice-group-option:not([data-state=checked]) {background:transparent}
+.studio-app .direct-choices:where(:not(.direct-width-choices,.direct-visual-choices,.direct-spacing-choices,.direct-material-choices,.writing-tones)) .choice-group-option:not([data-state=checked],:focus-visible) {box-shadow:none}
+@media (hover:hover) {
+  .studio-app .direct-choices .choice-group-option:not([data-state=checked],:disabled):hover {background:color-mix(in srgb,var(--ink) 7%,var(--surface))}
+}
+.studio-app .direct-choices .choice-group-option:not([data-state=checked]):active {background:color-mix(in srgb,var(--accent) 17%,var(--surface))}
+.studio-app .direct-choices .choice-group-option[data-state=checked] .choice-group-detail {color:inherit}
+
+.studio-app .direct-width-choices .choice-group-option {grid-template-columns:minmax(0,1fr) auto 13px; gap:8px; padding-inline:11px}
+.studio-app .direct-width-choices .choice-group-detail {grid-area:1/2; color:var(--muted); font-size:12px; font-variant-numeric:tabular-nums; line-height:1.4; white-space:nowrap}
+.studio-app .direct-width-choices .choice-group-indicator {grid-area:1/3}
+
+.studio-app .direct-visual-choices .choice-group-option {grid-template-columns:minmax(0,1fr) 13px; grid-template-rows:36px auto; gap:7px 4px; padding:9px 10px}
+.studio-app .direct-visual-choices .choice-group-visual {grid-area:1/1/2/3; display:flex; align-items:center; justify-content:center; width:100%; height:36px; min-height:0; padding:0; background:transparent; color:inherit}
+.studio-app .direct-visual-choices .choice-group-label {grid-area:2/1}
+.studio-app .direct-visual-choices .choice-group-indicator {grid-area:2/2}
+.direct-visual-choices .brief-organization-sample {width:100%; height:35px; max-width:90px; padding:0; color:inherit}
+.direct-visual-choices .brief-organization-block {fill:currentColor; opacity:.48}
+.direct-visual-choices .brief-organization-block.block-0 {fill:currentColor; opacity:.88}
+.direct-visual-choices .brief-organization-block.block-1 {fill:currentColor; opacity:.64}
+.studio-app .direct-material-choices {gap:4px}
+.studio-app .direct-material-choices .choice-group-option {grid-template-columns:minmax(0,1fr); grid-template-rows:20px auto; justify-items:center; gap:4px; padding:6px 4px}
+.studio-app .direct-material-choices .choice-group-visual {grid-area:1/1; display:block; width:100%; max-width:80px; height:20px; min-height:0; padding:0; overflow:hidden; border-radius:3px; background:var(--surface-2)}
+.direct-material-sample {display:block; width:100%; height:100%; background-color:color-mix(in srgb,var(--ds-ink) 22%,var(--ds-surface)); background-image:var(--ds-material-fill)}
+.direct-material-sample[data-material=glass] {opacity:.76}
+.studio-app .direct-material-choices .choice-group-label {grid-area:2/1; text-align:center}
+.studio-app .direct-material-choices .choice-group-indicator {grid-area:1/1; position:relative; z-index:1; justify-self:end; align-self:start; margin:1px; width:15px; height:15px; border-radius:50%; background:var(--surface); color:var(--ink)}
+.studio-app .direct-material-choices .choice-group-indicator svg {width:11px; height:11px}
+.direct-icon-sample {display:flex; align-items:center; gap:10px}
+.direct-icon-sample svg {width:20px; height:20px}
+.direct-button-shape {display:inline-grid; place-items:center; min-width:58px; height:28px; border-radius:var(--ds-button-radius,var(--ds-radius,8px)); background:var(--ds-accent); color:var(--ds-on-accent); font-size:12px}
+.direct-note {margin:8px 0 0; color:var(--muted); font-size:13px; line-height:1.55; text-wrap:pretty}
+.direct-spacing-values {margin-top:9px; color:var(--muted); font-size:12px; line-height:1.5}
+.direct-spacing-values dl {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin:3px 0 0}
+.direct-spacing-values dl>div {display:flex; flex-wrap:wrap; align-items:baseline; column-gap:6px}
+.direct-spacing-values dd {margin:0; color:var(--ink); font-size:13px; font-weight:520; font-variant-numeric:tabular-nums; white-space:nowrap}
+.direct-field .rule-range {margin:8px 0 0; grid-template-columns:auto 1fr 30px}
+.direct-fields>.ui-switch-control, .direct-fields>.ui-switch-row {margin-top:12px}
+.direct-font {display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:14px}
+.direct-font>span {color:var(--muted); font-size:15px}
+@container settings (min-width:560px) {.studio-app .writing-tones {--choice-columns:6}}
+@container settings (max-width:535px) {
+  .studio-app .direct-choices.direct-visual-choices[data-option-count="4"] {--choice-columns:2}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-option {grid-template-columns:minmax(24px,50px) minmax(0,1fr) 13px; grid-template-rows:auto; min-height:50px; padding:7px 9px; gap:7px}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-visual {grid-area:1/1; height:29px}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-label {grid-area:1/2}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-indicator {grid-area:1/3}
+  .direct-editor [data-inspect=organization] .brief-organization-sample {height:100%}
+}
+@container settings (max-width:455px) {.studio-app .direct-choices.direct-spacing-choices[data-option-count="4"] {--choice-columns:2}}
+@container settings (max-width:375px) {
+  .direct-field-inline {grid-template-columns:1fr; gap:6px}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-option {grid-template-columns:clamp(25px,10cqi,40px) minmax(0,1fr) 13px; gap:5px}
+}
+@container settings (max-width:315px) {
+  .studio-app .direct-choices[data-option-count="4"] {--choice-columns:2}
+  .studio-app .direct-width-choices .choice-group-option {grid-template-columns:minmax(0,1fr) 13px; gap:2px 5px; padding:5px 9px}
+  .studio-app .direct-width-choices .choice-group-detail {grid-area:2/1}
+  .studio-app .direct-width-choices .choice-group-indicator {grid-area:1/2/3/3}
+}
+@container settings (max-width:248px) {.studio-app .direct-choices.direct-material-choices {--choice-columns:3}}
+@container settings (max-width:270px) {
+  .studio-app .writing-tones {--choice-columns:2}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-option {grid-template-columns:minmax(0,1fr) 13px; grid-template-rows:22px auto}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-visual {grid-area:1/1/2/3; height:22px}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-label {grid-area:2/1}
+  .studio-app .direct-editor [data-inspect=organization] .choice-group-indicator {grid-area:2/2}
+}
+@media (max-height:740px) {.direct-field,.direct-fields .palette-editor {padding-block:11px}}
+.writing-copy-preview {margin:12px 0 0; max-inline-size:38em}
+.writing-copy-preview h3 {margin:0; font-size:16px; line-height:1.45; color:var(--ink)}
+.writing-copy-preview p {margin:3px 0 0; font-size:14px; line-height:1.55; color:var(--ink); overflow-wrap:anywhere}
+.writing-examples {display:grid; gap:0; margin:10px 0 0}
+.writing-examples>div {display:grid; grid-template-columns:74px minmax(0,1fr); gap:12px; padding:7px 0; font-size:14px; line-height:1.55}
+.writing-examples dt {color:var(--muted)}.writing-examples dd {margin:0}
+.direct-palette-line {display:flex; align-items:center; flex-wrap:wrap; gap:8px}.direct-palette-line>.studio-select-trigger,.direct-palette-line>.select-control {flex:1 1 130px}
+.direct-palette-colors {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-top:10px}
+@container settings (min-width:560px) {.direct-palette-colors {grid-template-columns:repeat(4,minmax(0,1fr))}}
+.direct-palette-colors .palette-role {display:flex; flex-direction:column; gap:4px; min-width:0; color:var(--muted); font-size:12px}
+.direct-palette-colors .palette-color-field {display:flex; align-items:center; gap:5px; min-width:0; padding:2px 6px 2px 2px; background:var(--surface); border-radius:7px; box-shadow:inset 0 0 0 1px var(--line)}
+.direct-palette-colors input[type=text] {flex:1; min-width:0; padding:0; min-height:34px; color:var(--ink); font:13px/1.4 ui-monospace,monospace}
+.direct-palette-colors input[type=color] {flex:none; width:34px; height:34px; min-width:0; padding:6px; cursor:pointer}
+.direct-palette-colors .palette-color-field:focus-within {background:var(--accent-soft)}
+.direct-palette-colors .palette-color-field:has([aria-invalid=true]) {background:color-mix(in srgb,#c64b3c 12%,var(--surface))}
+@media (pointer:coarse), (max-width:879px) {
+  .studio-app .direct-editor .direct-choices .choice-group-option,.direct-field .studio-select-trigger {min-height:44px}
+  .direct-palette-colors input[type=color] {width:44px; height:44px; padding:9px}
+  .direct-palette-colors input[type=text] {min-width:44px; min-height:44px}
+}
+@media (prefers-reduced-motion:reduce) {.studio-app .direct-choices .choice-group-option {transition:none}}
+.palette-pick,.palette-menu-item>button:first-child {display:flex;align-items:center;gap:9px;min-height:40px;padding:5px 10px;border:0;border-radius:7px;background:var(--surface-2);color:var(--ink);font:inherit;font-size:14px}
+.palette-pick {flex:1}.palette-pick>svg {margin-left:auto}.direct-palette-line>small {font-size:12px;color:var(--muted)}
+.palette-chips {display:inline-flex;flex-shrink:0;align-items:center}.palette-chips i {width:12px;height:18px}.palette-chips i:first-child {border-radius:4px 0 0 4px}.palette-chips i:last-child {border-radius:0 4px 4px 0}
+.palette-choices-popup {z-index:1500;width:min(300px,90vw);max-height:min(320px,var(--radix-popover-content-available-height));overflow:auto;overscroll-behavior:contain;padding:6px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 24px #152a201a}
+.palette-menu-head,.palette-menu-item {display:grid;grid-template-columns:minmax(0,1fr) max(38px,var(--wb-hit-min));align-items:center;gap:4px}
+.palette-menu-head {color:var(--muted);font-size:12px;margin:2px 0 4px}
+.palette-menu-head>span:first-child {padding-inline-start:10px}
+.palette-menu-head>span:last-child {text-align:center}
+.palette-menu-item>button {border:0}
+.palette-menu-item>button:first-child {background:transparent}
+.palette-menu-item>button:first-child[aria-pressed=true] {background:var(--accent-soft);color:var(--accent)}
+.palette-active-mark {margin-inline-start:auto;flex:none;visibility:hidden}
+.palette-menu-item>button[aria-pressed=true]>.palette-active-mark {visibility:visible}
+.palette-menu-item>[role=checkbox] {display:grid;place-items:center;position:relative;min-height:40px;padding:0;background:transparent;color:var(--accent);border-radius:6px}
+.palette-menu-item>[role=checkbox]::before,.palette-menu-item>[role=checkbox]>span {grid-area:1/1}
+.palette-menu-item>[role=checkbox]::before {content:"";width:18px;height:18px;border:1px solid var(--line-strong);border-radius:5px}
+.palette-menu-item>[role=checkbox][data-state=checked]::before {background:var(--accent);border-color:transparent}
+.palette-menu-item>[role=checkbox]>span {position:relative;display:grid;place-items:center;color:var(--on-accent)}
+.palette-menu-item>[role=checkbox]:disabled {opacity:.55;cursor:default}
+.palette-menu-item>button:focus-visible,.palette-pick:focus-visible {box-shadow:inset 0 0 0 2px currentColor;filter:none}
+@media(pointer:coarse),(max-width:879px){.palette-menu-head,.palette-menu-item{grid-template-columns:minmax(0,1fr) 44px}.palette-pick,.palette-menu-item>button {min-width:44px;min-height:44px}}
+
+@media (forced-colors:active) {
+  .palette-chips,.direct-palette-colors input[type=color] {forced-color-adjust:none}
+  .palette-menu-item>button:first-child[aria-pressed=true] {forced-color-adjust:none; background:Highlight; color:HighlightText}
+  .palette-menu-item>[role=checkbox]::before {border-color:ButtonText}
+  .palette-menu-item>[role=checkbox][data-state=checked]::before {forced-color-adjust:none; background:Highlight; border-color:Highlight}
+  .palette-menu-item>[role=checkbox][data-state=checked]>span {forced-color-adjust:none; color:HighlightText}
+  .palette-menu-item>[role=checkbox]:disabled {opacity:1}
+  .palette-menu-item>[role=checkbox]:disabled::before {background:ButtonFace; border-color:GrayText}
+  .palette-menu-item>[role=checkbox]:disabled>span {color:GrayText}
+  .studio-app .direct-material-choices .choice-group-indicator {color:ButtonText; background:ButtonFace}
+}

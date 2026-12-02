@@ -1,0 +1,174 @@
+/* Browsing, live demonstration, and commitment each own a separate region. */
+.project-preview-holder {display:flex;flex:1;min-width:0;min-height:0}
+.project-preview-holder[hidden] {display:none}
+.component-directory {min-width:0}
+.studio-app .composition-navigation:has(+.composition-body>.component-directory) {margin-bottom:22px;justify-content:space-between;gap:16px}
+.studio-app .composition-navigation>.option-trigger {width:auto;min-width:148px;background:transparent;padding:8px 0;gap:18px;font-size:15px;font-weight:500}
+.component-types {display:flex;gap:4px 8px;flex-wrap:wrap;padding-bottom:17px;margin-bottom:20px;border-bottom:1px solid var(--line)}
+.component-types>button {font-size:15px;color:var(--muted);font-weight:500;line-height:1.5;min-height:34px;padding:5px 10px;border-radius:6px;background:transparent}
+.component-types>button[aria-current=page] {color:var(--ink);font-weight:650;background:var(--surface-2)}
+.component-types>button:hover {color:var(--ink)}
+.component-directory-tools {display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:24px}
+.component-search {display:flex;align-items:center;gap:9px;min-width:0;flex:1;max-width:360px;background:var(--surface-2);border-radius:8px;color:var(--muted);padding:0 12px}
+.component-search input {width:100%;min-width:0;min-height:38px;padding:8px 0;border:0;background:transparent;color:var(--ink);font-size:14px;font-family:inherit;outline:0}
+.component-search>button {display:grid;place-items:center;flex:none;background:transparent;color:var(--muted);padding:2px}
+.component-selected-filter {display:flex;gap:9px;align-items:center;flex:none;min-height:38px;background:transparent;padding:0 4px;font-size:14px;color:var(--muted)}
+.component-selected-filter span {font-variant-numeric:tabular-nums}
+.component-selected-filter[aria-pressed=true] {color:var(--accent);font-weight:600}
+@media (any-pointer:coarse) {
+  .component-directory-tools .component-selected-filter,
+  .studio-app .component-directory-tools .component-search>button {min-width:44px;min-height:44px}
+}
+.component-design-section {margin-bottom:30px}
+.component-design-section>header {display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.component-design-section h2,.asset-group h2 {font-size:16px;font-weight:600;line-height:1.5;letter-spacing:0}
+.component-design-section>header>span {color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.component-design-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 20px}
+.component-design {min-width:0;padding:0 0 10px;border-bottom:1px solid var(--line)}
+.component-thumbnail {position:relative;min-width:0;overflow:hidden;isolation:isolate;pointer-events:none}
+.component-thumbnail-content {position:absolute;top:50%;left:50%;transform-origin:center;display:flex;flex-direction:column;justify-content:center;color:#27272a;font-size:14px}
+.component-thumbnail-content>.native-specimen {margin:0;max-width:none;width:100%}
+.component-thumbnail-content .atlas-loading {font-size:14px}
+.component-design-action {display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:36px;padding:4px 0;background:transparent;color:var(--muted);font-size:14px;font-weight:500;text-align:left}
+.component-design-action>span {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.component-design-action>svg {flex:none;opacity:.5;transition:transform 180ms,opacity 180ms}
+.component-design-action:hover,.component-design-action[aria-pressed=true] {color:var(--ink)}
+.component-design-action:hover>svg {transform:translateX(3px);opacity:1}
+.component-design-action[aria-pressed=true]>svg {opacity:1;color:var(--accent)}
+.component-directory-empty {min-height:180px;display:flex;justify-content:center;align-items:center;gap:18px;color:var(--muted);font-size:15px}
+.component-directory-empty button {background:transparent;color:var(--ink);font-size:15px}
+.component-preview-panel {flex:1;display:flex;flex-direction:column;min-width:0;min-height:0;background:var(--surface);container-type:inline-size;container-name:component-preview}
+.component-preview-panel[data-collapsed=true] {visibility:hidden;overflow:hidden;pointer-events:none}
+.component-preview-heading {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 16px;flex:none;border-bottom:1px solid var(--line)}
+.component-preview-heading>div {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;min-width:0}
+.component-preview-heading strong {font-size:15px;font-weight:600;line-height:1.5}
+.component-preview-heading span {font-size:14px;color:var(--muted)}
+.component-reset,.component-remove {display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:7px;background:transparent;color:var(--muted)}
+.component-reset:hover,.component-remove:hover {background:var(--surface-2);color:var(--ink)}
+.component-preview-stage {position:relative;contain:layout;flex:1;min-height:180px;overflow:auto;display:flex;align-items:center;justify-content:center;padding:40px 26px;background:var(--surface)}
+.component-preview-stage .mantine-Modal-root{--modal-x-offset:16px;--modal-y-offset:24px}
+.component-preview-stage .mantine-Modal-content{max-height:calc(100% - 48px)}
+.component-live-specimen {width:100%;max-width:640px;min-width:0;color:#27272a;--demo-surface:#f4f4f5;--demo-ink:#27272a;--demo-muted:#71717a}
+.component-live-specimen>.native-specimen {max-width:none;width:100%;margin:0}
+.component-preview-stage[data-family=button] .component-live-specimen,.component-preview-stage[data-family=checkbox] .component-live-specimen,.component-preview-stage[data-family=switch] .component-live-specimen {width:auto;max-width:100%}
+.component-preview-stage[data-family=spatial] .component-live-specimen {min-height:320px}
+.component-settings {display:flex;flex-direction:column;gap:19px;flex:none;padding:24px;border-top:1px solid var(--line);background:var(--canvas)}
+.component-preview-panel[data-presentation=stage]{position:relative;overflow:hidden}
+.component-preview-panel[data-presentation=stage]>.component-settings{position:absolute;z-index:4;left:0;right:0;bottom:0;max-height:min(54%,480px);overflow:auto;padding:18px 22px 22px;background:color-mix(in srgb,var(--canvas) 96%,var(--surface));box-shadow:0 -14px 28px #00000012}
+.component-setting-row {display:flex;align-items:center;justify-content:space-between;gap:18px}
+.component-setting-row>span {font-size:14px;color:var(--muted);flex:none}
+.component-setting-row .segmented-control {gap:2px;padding:3px;background:var(--surface-2);border-radius:9px;max-width:100%;flex-wrap:wrap}
+.component-setting-row .segmented-control>button {min-height:31px;padding:0 10px;font-size:14px}
+.component-commit {display:flex;align-items:center;gap:12px;margin-top:5px}
+.studio-app .component-add {flex:1;min-height:40px;justify-content:center;padding:10px 16px;font-size:15px;border-radius:8px}
+.component-preview-empty {flex:1;display:grid;place-items:center;color:var(--muted);font-size:16px}
+.asset-group {margin:30px 0 36px}
+.asset-group>h2 {padding-bottom:14px;border-bottom:1px solid var(--line)}
+.asset-package-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px}
+.asset-package-list>button {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;background:transparent;border-bottom:1px solid var(--line);text-align:left;font-size:15px;color:var(--muted)}
+.asset-package-list>button[aria-pressed=true] {color:var(--ink)}
+.asset-package-list>button>svg {flex:none;color:var(--accent)}
+/* Local shadcn registry adapter: each control draws its own boundary. */
+.interaction-flow {max-width:620px;padding:20px 0 40px}
+.interaction-flow h2 {font-size:20px;margin-bottom:30px;font-weight:600}
+.interaction-flow>header {display:flex;align-items:baseline;justify-content:space-between}
+.interaction-flow>form {display:flex;flex-direction:column;align-items:flex-start;gap:24px}
+.interaction-flow .registry-field {max-width:400px}
+.flow-list {display:flex;flex-direction:column;margin:0 0 26px}
+.flow-list>label {display:flex;align-items:center;gap:12px;padding:18px 0;border-bottom:1px solid var(--line);font-size:16px}
+.flow-command {display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ink);font-size:15px;padding:8px 0}
+.flow-action-list {display:flex;flex-direction:column;align-items:flex-start;gap:28px}
+.flow-archive {display:flex;align-items:center;justify-content:space-between;gap:30px;width:100%;padding:20px 0;border-bottom:1px solid var(--line);font-size:16px}
+@container editor (max-width:520px) {.component-design-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}}
+@container editor (max-width:320px) {.component-design-grid{grid-template-columns:1fr}.asset-package-list{grid-template-columns:1fr}.component-directory-tools{gap:10px}.component-types{gap:3px 14px}.component-types>button{font-size:14px}}
+@container component-preview (max-width:400px) {.component-preview-heading{padding:12px 16px}.component-preview-stage{padding:30px 18px}.component-settings{padding:20px 16px}.component-setting-row{align-items:flex-start;flex-direction:column;gap:9px}.component-setting-row .segmented-control>button{padding:0 9px}}
+@media(prefers-reduced-motion:reduce) {.component-design-action>svg,.registry-switch,.registry-switch>span,.registry-button{transition:none}}
+.component-design-action {padding:6px 8px;border-radius:6px}
+.component-design-action[aria-pressed=true] {background:var(--accent-soft)}
+
+.component-thumbnail-content .atlas-loading {min-height:60px}
+
+.component-directory-tools>.option-trigger {width:auto;min-width:116px;flex:none;padding:8px 10px;background:var(--surface-2);border-radius:7px;font-size:15px;gap:14px}
+.component-directory-tools .component-search {max-width:none}
+.component-design-action {font-size:15px}
+@container editor (max-width:420px) {.component-directory-tools{flex-wrap:wrap}.component-directory-tools>.option-trigger{flex:1}.component-directory-tools .component-search{flex-basis:100%}.component-design-grid{gap:18px 12px}}
+
+.studio-app .component-setting-row .choice-group{justify-content:flex-end;gap:5px}
+.studio-app .component-setting-row .choice-group-option{min-height:38px;padding:8px 11px;font-size:14px;gap:6px}
+@container component-preview (max-width:400px){.studio-app .component-setting-row .choice-group{justify-content:flex-start}}
+
+.upstream-shadcn.upstream-component{min-height:0;background:transparent;width:100%;padding:0;border:0;border-radius:0;box-shadow:none}
+/* Material parameters belong to the workbench; the sample keeps its own boundary. */
+.material-parameters{display:flex;flex-direction:column;gap:16px}.material-parameter{display:grid;grid-template-columns:68px minmax(0,1fr) 42px;gap:14px;align-items:center;font-size:14px}.material-parameter>span{color:var(--muted)}.material-parameter .choice-group{grid-column:2/4}.material-parameter output,.material-speed output{text-align:right;font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)}.material-slider{min-width:0;padding:8px 0}.material-playback{display:flex;align-items:center;justify-content:flex-end;gap:8px}.material-playback>button{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;color:var(--ink);background:var(--surface-2)}.material-speed{display:grid;grid-template-columns:45px 1fr 36px;align-items:center;gap:12px;margin:0;flex:1;font-size:14px;color:var(--muted)}.component-preview-panel[data-immersive=true] .component-preview-stage{padding:20px;align-items:center;min-height:260px}.component-preview-panel[data-immersive=true] .component-live-specimen{max-width:100%;width:100%;min-height:0}.component-preview-panel[data-immersive=true] .component-settings{max-height:45vh;overflow:auto;overscroll-behavior:contain}.material-directory .component-types:has(>button:only-child){display:none}.material-directory-groups{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}.material-directory-groups>button{padding:8px 13px;border-radius:8px;background:transparent;color:var(--muted);font-size:15px}.material-directory-groups>button[aria-current=page]{background:var(--surface-2);font-weight:650;color:var(--ink)}.material-directory .component-design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.material-directory .component-directory-tools{display:none}@container component-preview (max-width:400px){.material-parameter{grid-template-columns:48px 1fr 34px;gap:10px}.component-preview-panel[data-immersive=true] .component-preview-stage{padding:12px}.component-preview-panel[data-immersive=true] .component-settings{padding:18px 16px}}
+.component-preview-panel[data-immersive=true] .component-preview-stage[data-system=true]{align-items:flex-start;min-height:260px}
+.component-preview-stage[data-system=true] .component-live-specimen{height:100%}
+.component-preview-stage[data-system=true] .liquid-glass-system{height:100%;min-height:440px}
+.component-preview-stage[data-system=true] .lgs-components{min-height:560px}
+.glass-system-settings>div{display:grid;gap:20px;padding-top:20px}
+/* Dense comparison array. Cells have one size; selection belongs to the source control. */
+.component-comparison-array{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(var(--sample-min),100%),1fr));gap:10px 12px;align-items:start}
+.component-comparison-cell{height:120px;min-width:0;display:grid;grid-template-rows:28px 76px;background:transparent;border:0;box-shadow:none;padding:8px;isolation:isolate}
+.component-comparison-sample{grid-row:2;min-width:0;height:76px;display:flex;align-items:center;justify-content:center;padding:4px 2px}
+.component-comparison-cell:is([data-family=badge],[data-family=avatar]) .component-comparison-sample{contain:paint}
+.component-comparison-sample>.native-specimen{width:100%;min-width:0;max-width:100%;margin:0;display:flex;align-items:center;justify-content:center;max-height:72px}
+.component-comparison-sample>.native-specimen.system-frame{display:block;height:72px}
+.component-comparison-sample>.native-specimen:not(.system-frame)>:first-child{max-width:100%}
+.component-comparison-sample .atlas-loading{min-height:32px;font-size:14px}
+.component-comparison-cell .comparison-caption{grid-row:1;display:flex;align-items:center;justify-content:flex-start;gap:6px;width:100%;height:28px;padding:0;background:transparent;color:var(--muted);border:0;border-radius:0;font-size:14px;line-height:1.4;box-shadow:none}
+.comparison-caption>span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.comparison-caption>svg{flex:none;opacity:0;transition:opacity .15s}
+.comparison-caption[aria-pressed=true]{color:var(--accent)}
+.comparison-caption:hover{color:var(--ink)}
+.comparison-caption:hover>svg,.comparison-caption:focus-visible>svg,.comparison-caption[aria-pressed=true]>svg{opacity:1}
+.component-comparison-cell[data-family=radio]{height:164px;grid-template-rows:28px 120px}
+.component-comparison-cell[data-family=radio] .component-comparison-sample{height:116px;align-items:flex-start}
+.component-comparison-cell[data-family=radio] .component-comparison-sample>.native-specimen{max-height:116px}
+.comparison-pool+.component-role-group,.component-role-group+.comparison-pool{margin-top:22px;padding-top:20px}
+@container editor (max-width:440px){.component-comparison-array{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}.component-comparison-cell{height:116px;grid-template-rows:28px 72px}.component-comparison-sample{height:68px}.comparison-caption>svg{display:none}}
+@media(hover:none){.comparison-caption>svg{opacity:1}}
+.native-specimen.magic-button-specimen button{font-size:15px;min-height:42px}
+.native-specimen.magic-button-specimen[data-reduced=true] *{animation:none!important;transition:none!important}
+.native-specimen.magic-button-specimen[data-reduced=true] button:active{transform:none!important}
+.native-specimen.magic-button-specimen .animate-rippling{animation: rippling var(--duration,600ms) cubic-bezier(0,0,.2,1)}
+.native-specimen.magic-button-specimen .animate-shimmer-slide{animation: shimmer-slide var(--speed,3s) ease-in-out infinite alternate}
+.native-specimen.magic-button-specimen .animate-spin-around{animation: spin-around calc(var(--speed,3s)*2) infinite linear}
+@media(prefers-reduced-motion:reduce){.native-specimen.magic-button-specimen *{animation:none!important;transition:none!important}.native-specimen.magic-button-specimen button:active{transform:none!important}}
+.component-comparison-cell[data-design-id="fluid/button"] fluid-button::part(base){width:112px;height:40px;min-height:40px;padding:0 12px;box-sizing:border-box}
+/* Preview hit areas stay transparent; source controls own their interaction states. */
+.component-design{position:relative}
+.component-thumbnail-target{position:static;min-width:0}
+.component-thumbnail-hit{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer}
+.studio-app .component-thumbnail-hit:focus-visible{box-shadow:none;background:transparent}
+.component-design:has(.component-thumbnail-hit:focus-visible)>.component-design-action>span{text-underline-offset:5px;text-decoration-thickness:2px;color:var(--ink)}
+.comparison-caption:focus-visible{box-shadow:none!important;text-underline-offset:5px;text-decoration-thickness:2px}
+.component-comparison-cell[data-family=badge] .component-comparison-sample,.component-comparison-cell[data-family=avatar] .component-comparison-sample{cursor:pointer}
+
+.component-design-action[data-active=true]{color:var(--accent)}
+.material-color-choices .choice-group-label{display:flex;align-items:center;gap:7px}
+.material-color-choices .choice-group-label:before{content:'';flex:none;width:12px;height:12px;border-radius:50%;background:var(--material-swatch);box-shadow:inset 0 0 0 1px #0002}
+
+/* Scroll samples own one viewport, sized to the available demonstration region. */
+.component-preview-panel[data-scroll=true] .component-preview-stage{display:block;padding:0;min-height:260px;overflow:hidden}
+.component-preview-panel[data-scroll=true] .component-live-specimen{height:100%}
+.component-preview-panel[data-scroll=true] .component-live-specimen>.scroll-lab{height:100%}
+.component-preview-panel[data-icons=true] .component-preview-stage{align-items:flex-start;background:#fff}
+.component-preview-panel[data-icons=true] .component-live-specimen{max-width:760px}
+.component-preview-panel[data-icons=true] .component-settings>:is(.component-secondary-settings,.component-commit){width:100%;max-width:760px;align-self:center}
+
+.component-preview-heading>.component-preview-actions{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;flex:none}.component-parameters-trigger{display:flex;align-items:center;gap:6px;min-height:36px;padding:6px 9px;border:0;border-radius:7px;background:var(--surface-2);color:var(--ink);font:inherit;font-size:14px;line-height:20px}.component-parameters-trigger:hover{background:var(--accent-soft);color:var(--accent)}
+
+.component-drawer-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.component-drawer-heading strong{font-size:15px;font-weight:600}.component-drawer-heading>div{display:flex;gap:4px}
+
+.component-preview-panel[data-presentation=stage][data-parameters-open=true]>.component-preview-stage{padding-bottom:min(48vh,360px)}
+.component-drawer-heading{position:sticky;top:-18px;z-index:2;background:var(--canvas);padding-block:4px 10px}
+
+/* Task catalogue shares the same compact geometry as the style editor. */
+.component-pool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),176px));gap:8px 12px;align-items:start;min-width:0}
+.studio-app .component-pool-grid .component-pool-card{display:grid;grid-template-rows:20px 40px;gap:4px;height:80px;box-sizing:border-box;min-width:0;background:transparent;padding:8px;border:0;border-radius:8px;box-shadow:none}
+.studio-app .component-pool-card .component-design-action{padding:0;min-height:20px;line-height:20px;gap:8px;color:var(--muted)}
+.component-pool-card .component-design-action[data-active=true]{color:var(--accent)}
+.component-pool-card .component-design-action>svg{width:14px;flex:none}
+.component-pool-card .component-thumbnail{background:transparent;overflow:hidden}
+.component-pool-card .sample-name{font-size:14px}
+.component-pool-card:has(.component-thumbnail-hit:hover){background:var(--surface-2)}
+.component-pool-card:has(.component-thumbnail-hit:focus-visible) .component-design-action{color:var(--accent);font-weight:650}

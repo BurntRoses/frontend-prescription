@@ -1,0 +1,38 @@
+--- apps/v4/app/(app)/examples/tasks/data/data.tsx
++++ src/components/upstream/shadcn/tasks/data/data.tsx
+@@ -10 +10 @@
+-} from "lucide-react"
++} from "../task-icons"
+@@ -15 +15 @@
+-    label: "Bug",
++    label: "缺陷",
+@@ -19 +19 @@
+-    label: "Feature",
++    label: "功能",
+@@ -23 +23 @@
+-    label: "Documentation",
++    label: "文档",
+@@ -30 +30 @@
+-    label: "Backlog",
++    label: "待评估",
+@@ -35 +35 @@
+-    label: "Todo",
++    label: "待开始",
+@@ -40 +40 @@
+-    label: "In Progress",
++    label: "进行中",
+@@ -45 +45 @@
+-    label: "Done",
++    label: "已完成",
+@@ -50 +50 @@
+-    label: "Canceled",
++    label: "已取消",
+@@ -57 +57 @@
+-    label: "Low",
++    label: "低",
+@@ -62 +62 @@
+-    label: "Medium",
++    label: "中",
+@@ -67 +67 @@
+-    label: "High",
++    label: "高",

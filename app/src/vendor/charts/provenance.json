@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "version": "3.10.1",
+  "composition": "Recharts 原库与固定版本示例的数据、刷选、双轴缩放、Sector 聚焦和键盘能力；场景命名、数据编辑、统计、持久化、导出与工作台为本地组合。",
+  "sources": [
+    {
+      "id": "recharts",
+      "repository": "https://github.com/recharts/recharts",
+      "ref": "v3.10.1",
+      "license": "MIT",
+      "files": [
+        {
+          "originalPath": "storybook/stories/API/Accessibility.mdx",
+          "localPath": "src/vendor/charts/recharts/Accessibility.mdx.source",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/storybook/stories/API/Accessibility.mdx",
+          "blob": "56948bde7b4a681610e3b9edb468b9f222ec1425",
+          "sha256": "eba82e148135d2ab7daf6cec5f90e74925afdfe9e1c5f354f5a702c74fe3bbb5"
+        },
+        {
+          "originalPath": "www/src/docs/exampleComponents/BarChart/BrushBarChart.tsx",
+          "localPath": "src/vendor/charts/recharts/BrushBarChart.tsx.source",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/www/src/docs/exampleComponents/BarChart/BrushBarChart.tsx",
+          "blob": "836153ffe2ba79dba68723a6cab6c091a0e7335d",
+          "sha256": "c9606cb883ffb9e09e2eef637c391beca14ad0bd0fdbca96f4b59831ffdc5404"
+        },
+        {
+          "originalPath": "www/src/docs/exampleComponents/PieChart/CustomActiveShapePieChart.tsx",
+          "localPath": "src/vendor/charts/recharts/CustomActiveShapePieChart.tsx.source",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/www/src/docs/exampleComponents/PieChart/CustomActiveShapePieChart.tsx",
+          "blob": "ddb8625089c71ce6d4e9fe5712759f3253f79392",
+          "sha256": "ded9b8830299484c356e39a94f56c435c6fd42e96216b127d9b554eeaed9e4cc"
+        },
+        {
+          "originalPath": "www/src/docs/exampleComponents/LineChart/HighlightAndZoomLineChart.tsx",
+          "localPath": "src/vendor/charts/recharts/HighlightAndZoomLineChart.tsx.source",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/www/src/docs/exampleComponents/LineChart/HighlightAndZoomLineChart.tsx",
+          "blob": "29a0a35a7d61fe7a694cf9c068e70105362c856a",
+          "sha256": "7ae546a75b69dbde3a603037559ce3911fa4fdea8aa7960c3d82ed72a7eb65e8"
+        },
+        {
+          "originalPath": "LICENSE",
+          "localPath": "src/vendor/charts/recharts/LICENSE",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/LICENSE",
+          "blob": "88a9b03614ff76bddccae2eb444b31be95ab4503",
+          "sha256": "2d3aa48a8d1d3b93093680e8e68d3a64cfb590c3ade377ffcaefc69dac7c2ce5"
+        },
+        {
+          "originalPath": "www/src/docs/exampleComponents/AreaChart/StackedAreaChart.tsx",
+          "localPath": "src/vendor/charts/recharts/StackedAreaChart.tsx.source",
+          "url": "https://github.com/recharts/recharts/blob/v3.10.1/www/src/docs/exampleComponents/AreaChart/StackedAreaChart.tsx",
+          "blob": "c390f49512de40eb2fc289602180e53e9f1dc856",
+          "sha256": "e0bc672ad3b3cab570a51cff80babbaa57fe101fa3b9a50925f9432713253e26"
+        }
+      ]
+    },
+    {
+      "id": "shadcn",
+      "repository": "https://github.com/shadcn-ui/ui",
+      "ref": "4aaea19d9cff3e0908e12a8c1d504b8c5ec34610",
+      "license": "MIT",
+      "files": [
+        {
+          "originalPath": "LICENSE.md",
+          "localPath": "src/vendor/charts/shadcn/LICENSE.md",
+          "url": "https://github.com/shadcn-ui/ui/blob/4aaea19d9cff3e0908e12a8c1d504b8c5ec34610/LICENSE.md",
+          "blob": "fad4d887a681dd49233e5ed01ee2c7a1513089a0",
+          "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+        },
+        {
+          "originalPath": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/chart-area-interactive.tsx",
+          "localPath": "src/vendor/charts/shadcn/chart-area-interactive.tsx.source",
+          "url": "https://github.com/shadcn-ui/ui/blob/4aaea19d9cff3e0908e12a8c1d504b8c5ec34610/apps/v4/registry/new-york-v4/blocks/dashboard-01/components/chart-area-interactive.tsx",
+          "blob": "46c767fb922f37edb01c9a14c15f09eab6707987",
+          "sha256": "5d6ec1ac623dbae184b63d2840cb4dc54ee7eb2ae754d5a42b319ae93a00170a"
+        }
+      ]
+    }
+  ],
+  "datasets": {
+    "area": "shadcn 原例 2024-04-01 至 2024-06-30 的 91 条 desktop/mobile 数据，日期与数值保持原样。",
+    "bar": "BrushBarChart 的 39 个 uv/pv 正负值与原始期号保持原样；标签为线上、门店的示例净额。",
+    "line": "HighlightAndZoomLineChart 的 20 个 cost/impression 值保持原样；单位与中文场景为本地适配。",
+    "pie": "CustomActiveShapePieChart 的 400/300/300/200 保持原样；Group A-D 映射为直接访问、搜索、推荐、邮件。"
+  }
+}

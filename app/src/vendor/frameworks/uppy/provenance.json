@@ -1,0 +1,37 @@
+{
+  "id": "uppy",
+  "name": "Uppy",
+  "repository": "https://github.com/transloadit/uppy",
+  "commit": "25c2f434932d1ecb2942efad81eff1969a79c85b",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "file-intake"
+  ],
+  "adoption": "独立文件队列、状态与文件名处理",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/uppy/LICENSE",
+      "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/LICENSE",
+      "bytes": 1104,
+      "sha256": "a0bceade78956c1954caa8dc9a8a665e78792ce94021baa15af72ffd6072b793"
+    },
+    {
+      "originalPath": "packages/@uppy/core/src/Uppy.ts",
+      "localPath": "src/vendor/frameworks/uppy/packages/@uppy/core/src/Uppy.ts",
+      "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/packages/@uppy/core/src/Uppy.ts",
+      "bytes": 72245,
+      "sha256": "090f11b8d4d1a6265cf6a69de21f806f1fc67405991388d7b95123e884b86091"
+    },
+    {
+      "originalPath": "packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+      "localPath": "src/vendor/frameworks/uppy/packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+      "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+      "bytes": 559,
+      "sha256": "c7009a1d3f3658197123e2021fe05a8d8deff11fe14a2ce55ae073a8d59ac298"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:16.743295+00:00"
+}

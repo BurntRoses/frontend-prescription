@@ -1,0 +1,45 @@
+{
+  "id": "spectrum-data",
+  "name": "Spectrum Design Data",
+  "repository": "https://github.com/adobe/spectrum-design-data",
+  "commit": "a43194299ffb281c755a7f632398d7bf32007390",
+  "license": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "shared-token-language",
+    "content-layout"
+  ],
+  "adoption": "视觉配方、语义令牌与结构化设计数据",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/spectrum-data/LICENSE",
+      "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/LICENSE",
+      "bytes": 10233,
+      "sha256": "981250df8283f951cb49f9cdcaa405d49e0313b0d4f3cd174d25f709f802cfba"
+    },
+    {
+      "originalPath": "packages/design-data-spec/spec/component-visuals.md",
+      "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/component-visuals.md",
+      "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/component-visuals.md",
+      "bytes": 57044,
+      "sha256": "46b36bb19ff6b598bc66c4eff39344d948d9e93eb2aff79d1db468da3970d914"
+    },
+    {
+      "originalPath": "packages/design-data-spec/spec/taxonomy.md",
+      "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/taxonomy.md",
+      "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/taxonomy.md",
+      "bytes": 32750,
+      "sha256": "00cbf775651652d892b2bdc361b353dc6131b6e47c56e8cfe97e31c47deed5ce"
+    },
+    {
+      "originalPath": "packages/design-data-spec/spec/token-format.md",
+      "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/token-format.md",
+      "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/token-format.md",
+      "bytes": 29803,
+      "sha256": "6c12f4d59fd42fabed28f46074c8c7d208aed7442cf539df5a62df7c49f012fb"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:20.568587+00:00"
+}

@@ -1,0 +1,412 @@
+import {
+  apg,
+  check,
+  decision,
+  option,
+  process,
+  reference,
+  state,
+  transition,
+  type ResourceFramework,
+} from './model';
+
+const contracts = [
+  'semantic-structure',
+  'shared-language',
+  'single-boundary',
+  'input-modality',
+  'state-continuity',
+  'copy-precision',
+];
+
+export const actionFrameworks: ResourceFramework[] = [
+  {
+    id: 'command-action',
+    family: 'button',
+    label: '命令与操作',
+    group: 'action',
+    goal: '建立一套可应用于各种业务命令的操作层级、状态和反馈规则。',
+    inputs: ['任务的重要性', '操作可逆性与执行成本', '当前可用条件'],
+    outputs: ['执行结果', '局部反馈', '可继续操作的状态'],
+    responsibilities: [
+      { part: '操作内容', role: '由目标业务提供名称和图标' },
+      { part: '强调层级', role: '区分主要、次要、文字和危险操作' },
+      { part: '状态层', role: '呈现可用、执行、成功和错误' },
+      { part: '效果层', role: '按共享规范组合表面、光影和动态' },
+    ],
+    decisions: [
+      decision('action-priority', '强调层级', [
+        option('primary', '主要操作', '任务区的首要完成路径', '同一任务区最多一个主要操作'),
+        option('secondary', '次要操作', '辅助、返回或并列功能', '降低视觉强调'),
+        option('danger', '危险操作', '具有明确损失或不可逆结果', '与一般操作区分并说明后果'),
+      ]),
+      decision('action-timing', '执行策略', [
+        option('sync', '即时执行', '可在当前任务内完成', '直接报告真实结果'),
+        option('async', '异步执行', '依赖网络、处理或文件输出', '阻止重复提交并支持失败重试'),
+      ]),
+    ],
+    process: process(
+      ['确定任务与层级', '业务内容和风格规则分开'],
+      ['检查执行条件', '禁用保留内容与语义'],
+      ['响应激活', '按下反馈先于实际结果'],
+      ['执行并报告结果', '反馈在原位置完成，失败仍可重试'],
+    ),
+    states: [
+      state('idle', '可操作', '名称与强调层级'),
+      state('disabled', '不可用', '保留可识别内容'),
+      state('busy', '执行中', '稳定宽度与进度'),
+      state('success', '成功', '真实完成结果'),
+      state('error', '失败', '重试操作'),
+    ],
+    transitions: [
+      transition('idle', 'activate', 'busy', '条件满足'),
+      transition('busy', 'resolve', 'success'),
+      transition('busy', 'reject', 'error'),
+      transition('error', 'retry', 'busy'),
+      transition('success', 'feedback-timeout', 'idle'),
+      transition('disabled', 'conditions-met', 'idle'),
+    ],
+    contracts: [...contracts, 'result-feedback', 'async-order', 'motion-lifecycle'],
+    checks: [
+      check(
+        'action-content',
+        '更换具体业务命令',
+        '使用不同长度名称、纯图标和带图标操作。',
+        '共用规则保持，命令名称不成为风格维度，反馈不挤动相邻控件。',
+      ),
+      check(
+        'action-interrupt',
+        '可中断动画',
+        '按下过程中松开、移出或取消，再次激活。',
+        '反馈可反向，不残留按下或忙碌状态。',
+      ),
+    ],
+    variable: ['业务命令', '内容与图标', '主次层级', '形状', '表面', '阴影', '高光', '反馈形式'],
+    relations: ['形状、材质、光影、动态分别引用共享轴', '保存、复制、收藏和移除属于业务资产'],
+    references: [
+      apg('button', '命令与切换语义'),
+      reference('motion-gestures', 'https://motion.dev/docs/react-gestures', '可中断手势反馈'),
+    ],
+  },
+  {
+    id: 'peer-panels',
+    family: 'tabs',
+    label: '同级内容切换',
+    group: 'action',
+    goal: '在同一上下文中切换互斥的同级内容，保留各页状态。',
+    inputs: ['同级内容集合', '加载成本', '默认面板'],
+    outputs: ['激活面板标识', '各面板独立状态'],
+    responsibilities: [
+      { part: '页签列表', role: '展示同级关系' },
+      { part: '页签', role: '标识激活面板与键盘焦点' },
+      { part: '面板', role: '承载具体任务内容' },
+    ],
+    decisions: [
+      decision('tab-activation', '激活方式', [
+        option('automatic', '随焦点激活', '内容切换即时可用', '方向键移动时同步展示'),
+        option('manual', '确认后激活', '内容加载耗时或切换有成本', '方向键仅移动焦点，回车确认'),
+      ]),
+    ],
+    process: process(
+      ['检查同级关系', '页面导航与局部切换分开'],
+      ['定位当前面板', '选择与标签关联'],
+      ['切换内容', '仅更新目标面板'],
+      ['返回已访问面板', '恢复输入、滚动与临时进度'],
+    ),
+    states: [
+      state('inactive', '未激活', '同级候选'),
+      state('focused', '浏览焦点', '内部焦点表达'),
+      state('active', '已激活', '对应面板可见'),
+    ],
+    transitions: [
+      transition('inactive', 'focus', 'focused'),
+      transition('focused', 'activate', 'active'),
+      transition('active', 'activate-other', 'inactive'),
+    ],
+    contracts,
+    checks: [
+      check(
+        'tabs-hidden',
+        '隐藏非激活面板',
+        '在各面板输入内容后切换，再使用 Tab 导航。',
+        '状态保留，隐藏面板不进入焦点顺序，标签关系正确。',
+      ),
+    ],
+    variable: ['页签名称', '方向', '激活模式', '加载策略'],
+    relations: ['页签表达同级面板，链接表达页面位置', '激活状态不增加外框或底线'],
+    references: [apg('tabs', '激活、焦点与面板关联')],
+  },
+  {
+    id: 'location-navigation',
+    family: 'navigation',
+    label: '位置与导航',
+    group: 'action',
+    goal: '表达当前所在位置，并提供可预测的前进、返回和定位路径。',
+    inputs: ['信息层级', '路径或锚点', '当前访问状态'],
+    outputs: ['目标位置', '返回上下文', '当前位置标记'],
+    responsibilities: [
+      { part: '主导航', role: '提供主要任务入口' },
+      { part: '局部目录', role: '定位当前内容段落' },
+      { part: '层级路径', role: '表达父子关系与返回路径' },
+    ],
+    decisions: [
+      decision('nav-scope', '导航范围', [
+        option('route', '页面路径', '内容有独立地址与历史', '使用真实链接和浏览器前进返回'),
+        option('section', '页内段落', '内容属于同一页面', '地址、滚动与当前段落同步'),
+        option('hierarchy', '层级路径', '对象具有父子层级', '路径表达上级关系，保留访问上下文'),
+      ]),
+    ],
+    process: process(
+      ['梳理信息层级', '每项入口对应真实目标'],
+      ['确定当前位置', '路由或滚动推导状态'],
+      ['执行导航', '保留目标所需上下文'],
+      ['恢复和返回', '历史位置与目录同步'],
+    ),
+    states: [
+      state('available', '可访问', '目标链接'),
+      state('current', '当前位置', '内部状态标记'),
+      state('collapsed', '目录收起', '必要入口仍可达'),
+    ],
+    transitions: [
+      transition('available', 'navigate', 'current'),
+      transition('current', 'navigate-away', 'available'),
+      transition('available', 'collapse-group', 'collapsed'),
+      transition('collapsed', 'expand-group', 'available'),
+    ],
+    contracts,
+    checks: [
+      check(
+        'nav-last-section',
+        '页内滚动目录',
+        '滚动到页面最底部，最后一段短于视口时检查定位。',
+        '最后一项可激活，滚动到底优先判定末段；点击和历史地址一致。',
+      ),
+      check(
+        'nav-route',
+        '真实页面导航',
+        '打开新标签页、前进返回和刷新深层地址。',
+        '目标存在，当前位置准确，查看状态按任务恢复。',
+      ),
+    ],
+    variable: ['层级深度', '侧栏或顶栏', '收起方式', '路由结构'],
+    relations: ['导航选中状态由位置推导', '主要入口只保留一个稳定位置'],
+    references: [
+      apg('breadcrumb', '层级路径'),
+      reference(
+        'html-navigation',
+        'https://html.spec.whatwg.org/multipage/sections.html#the-nav-element',
+        '导航地标与链接',
+      ),
+    ],
+  },
+  {
+    id: 'guided-progression',
+    family: 'stepper',
+    label: '递进流程',
+    group: 'action',
+    goal: '按任务依赖推进方案或表单，允许返回、修正与恢复进度。',
+    inputs: ['步骤依赖', '各步有效条件', '可跳转范围'],
+    outputs: ['当前步骤', '完成记录', '最终结果'],
+    responsibilities: [
+      { part: '步骤结构', role: '表达依赖关系和当前位置' },
+      { part: '当前工作区', role: '集中完成当前决策' },
+      { part: '进度模型', role: '保存已完成内容与待处理项' },
+    ],
+    decisions: [
+      decision('step-dependency', '推进方式', [
+        option('linear', '依赖推进', '后续步骤需要前项结果', '有效完成后开放后项'),
+        option('guided', '建议顺序', '设计轴彼此独立', '可跳转、默认引导由大到小'),
+        option('tasks', '任务清单', '多项任务可独立完成', '状态按真实任务结果计算'),
+      ]),
+    ],
+    process: process(
+      ['建立步骤依赖', '每步只处理一组相关决策'],
+      ['读取当前值与完成状态', '已有决定持续可见'],
+      ['完成当前决策', '仅修改当前范围'],
+      ['返回、跳转或继续', '保留其他步骤与预览'],
+      ['核对交付', '输出结构化结果'],
+    ),
+    states: [
+      state('pending', '待处理', '未完成项'),
+      state('current', '当前步骤', '集中编辑'),
+      state('complete', '已完成', '可返回修改'),
+      state('blocked', '待前项完成', '前置条件未满足'),
+    ],
+    transitions: [
+      transition('pending', 'enter', 'current'),
+      transition('current', 'complete', 'complete'),
+      transition('complete', 'revisit', 'current'),
+      transition('blocked', 'dependencies-complete', 'pending'),
+    ],
+    contracts,
+    checks: [
+      check(
+        'step-revisit',
+        '返回已完成步骤',
+        '修改前项后检查依赖步骤与已填内容。',
+        '仅重新计算受影响的有效性，独立选择和草稿保留。',
+      ),
+    ],
+    variable: ['步骤数量', '依赖关系', '可跳转范围', '保存时机'],
+    relations: ['当前位置与完成状态分别保存', '流程顺序表达任务依赖，避免机械分步'],
+    references: [
+      reference(
+        'govuk-tasks',
+        'https://design-system.service.gov.uk/patterns/complete-multiple-tasks/',
+        '任务依赖与真实完成状态',
+      ),
+    ],
+  },
+  {
+    id: 'paged-results',
+    family: 'pagination',
+    label: '结果分页',
+    group: 'action',
+    goal: '在稳定查询范围内访问大量结果，保持页码与总量一致。',
+    inputs: ['查询与排序', '总量或游标', '每页数量'],
+    outputs: ['当前页数据', '可用前后页', '地址状态'],
+    responsibilities: [
+      { part: '页码或游标', role: '确定当前范围' },
+      { part: '范围显示', role: '说明当前结果位置' },
+      { part: '翻页操作', role: '进入有效相邻范围' },
+    ],
+    decisions: [
+      decision('paging-model', '分页模型', [
+        option('offset', '页码分页', '总量已知且支持直接跳转', '查询变化后校正当前页'),
+        option('cursor', '游标分页', '结果动态变化或无可靠总量', '前后游标随查询保存'),
+      ]),
+    ],
+    process: process(
+      ['确定查询和分页模型', '页状态与数据请求绑定'],
+      ['读取当前结果', '显示真实范围'],
+      ['翻页或改变每页数量', '请求有效范围'],
+      ['查询或总量变化', '恢复到有效页并保留明确的跨页选择'],
+    ),
+    states: [
+      state('ready', '可翻页', '当前范围与边界'),
+      state('loading', '加载页', '保留当前上下文'),
+      state('empty', '无结果', '零总量'),
+      state('error', '加载失败', '当前页重试'),
+    ],
+    transitions: [
+      transition('ready', 'change-page', 'loading'),
+      transition('loading', 'resolve-items', 'ready'),
+      transition('loading', 'resolve-empty', 'empty'),
+      transition('loading', 'reject', 'error'),
+      transition('error', 'retry', 'loading'),
+    ],
+    contracts: [...contracts, 'data-identity', 'async-order'],
+    checks: [
+      check(
+        'page-count-shrink',
+        '删除或筛选减少结果',
+        '在最后一页减少记录数量。',
+        '当前页回到有效区间，总量与按钮状态准确，不出现空白死页。',
+      ),
+    ],
+    variable: ['每页数量', '页码或游标', '地址持久化', '总量显示'],
+    relations: ['排序和筛选先定义集合，再确定页范围', '页码不承担数据标识'],
+    references: [
+      reference(
+        'tanstack-pagination',
+        'https://tanstack.com/table/latest/docs/guide/pagination',
+        '客户端和服务端分页边界',
+      ),
+    ],
+  },
+  {
+    id: 'progressive-disclosure',
+    family: 'accordion',
+    label: '按需展开',
+    group: 'action',
+    goal: '按内容优先级收起低频信息，保留阅读层次和操作上下文。',
+    inputs: ['内容分组', '允许同时展开的数量', '默认展开条件'],
+    outputs: ['展开项标识', '持续保留的内容状态'],
+    responsibilities: [
+      { part: '标题操作', role: '说明展开对象和状态' },
+      { part: '内容区', role: '承载完整相关任务' },
+      { part: '展开模型', role: '记录独立或互斥开合' },
+    ],
+    decisions: [
+      decision('disclosure-relation', '展开关系', [
+        option('independent', '独立展开', '需要跨组比较或保留工作', '允许多项同时打开'),
+        option('exclusive', '单项展开', '内容彼此替代且无需对照', '打开一项收起其他项'),
+      ]),
+    ],
+    process: process(
+      ['按任务分组', '主要操作直接显示'],
+      ['设置合理初始状态', '当前任务相关项优先打开'],
+      ['展开和收起', '焦点位于触发器'],
+      ['恢复内容', '字段和查看位置保留'],
+    ),
+    states: [state('collapsed', '收起', '标题与状态可读'), state('expanded', '展开', '完整内容可达')],
+    transitions: [
+      transition('collapsed', 'toggle', 'expanded'),
+      transition('expanded', 'toggle', 'collapsed'),
+    ],
+    contracts: [...contracts, 'motion-lifecycle'],
+    checks: [
+      check(
+        'disclosure-focus',
+        '内容含输入和按钮',
+        '进入内部控件后收起，再重新展开。',
+        '隐藏内容退出焦点顺序，收起时焦点回标题，输入保留。',
+      ),
+    ],
+    variable: ['默认展开项', '互斥或独立', '内容高度', '动画节奏'],
+    relations: ['标题本身承担展开操作', '低频内容按需收起，主要任务不藏于多级展开'],
+    references: [apg('accordion', '标题与区域关系'), apg('disclosure', '单项开合')],
+  },
+  {
+    id: 'contextual-commands',
+    family: 'menu',
+    label: '上下文命令',
+    group: 'action',
+    goal: '在明确对象或上下文中提供一组相关命令。',
+    inputs: ['当前操作对象', '可用命令与分组', '权限和快捷键'],
+    outputs: ['命令执行', '当前上下文保持'],
+    responsibilities: [
+      { part: '触发器', role: '打开当前对象的命令集合' },
+      { part: '命令项', role: '表达具体动作与可用性' },
+      { part: '焦点模型', role: '导航、确认、取消与返回' },
+    ],
+    decisions: [
+      decision('command-discovery', '命令入口', [
+        option('menu', '对象菜单', '命令围绕当前内容', '定位触发对象并分组操作'),
+        option('palette', '检索命令', '命令多、支持快捷查找', '检索范围、分组与最近操作独立建模'),
+      ]),
+    ],
+    process: process(
+      ['取得对象上下文', '只显示相关可用动作'],
+      ['打开菜单', '焦点进入命令集合'],
+      ['导航或搜索', '状态与可用性持续更新'],
+      ['执行或取消', '关闭后回到有意义的位置'],
+    ),
+    states: [
+      state('closed', '关闭', '触发器可达'),
+      state('open', '展开', '命令集合可导航'),
+      state('executing', '执行中', '真实执行状态'),
+    ],
+    transitions: [
+      transition('closed', 'open', 'open'),
+      transition('open', 'escape', 'closed'),
+      transition('open', 'execute', 'executing'),
+      transition('executing', 'complete', 'closed'),
+    ],
+    contracts: [...contracts, 'result-feedback'],
+    checks: [
+      check(
+        'menu-purpose',
+        '菜单中出现选择或导航',
+        '核对所有条目的语义与键盘模型。',
+        '命令使用菜单，字段值使用选择器，页面位置使用链接；混合内容按实际语义组合。',
+      ),
+    ],
+    variable: ['业务命令', '分组', '图标', '快捷键', '搜索入口'],
+    relations: ['触发器关联当前对象', '高频主操作直接显示，低频命令集中于菜单'],
+    references: [
+      apg('menubar', '命令菜单与键盘'),
+      reference('cmdk', 'https://github.com/pacocoursey/cmdk', '检索、分组与命令集合'),
+    ],
+  },
+];

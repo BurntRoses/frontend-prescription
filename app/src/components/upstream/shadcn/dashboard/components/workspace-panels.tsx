@@ -1,0 +1,32 @@
+import { useEffect, useId, useState } from 'react'
+import { IconFileDescription, IconUsers } from '@tabler/icons-react'
+import { toast } from 'sonner'
+import { Button } from '../../ui/button'
+import { Checkbox } from '../../ui/checkbox'
+import { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, DrawerHeader, DrawerTitle } from '../../ui/drawer'
+import { Input } from '../../ui/input'
+import { Label } from '../../ui/label'
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../../ui/select'
+import { Separator } from '../../ui/separator'
+import { Badge } from '../../ui/badge'
+import { useIsMobile } from '../../hooks/use-mobile'
+import { useDashboard } from '../dashboard-context'
+
+export function WorkspacePanels() {
+ const { state, setState, panel, setPanel, setEditing, navigate, exportRecords } = useDashboard()
+ const [name, setName] = useState(state.name)
+ const [email, setEmail] = useState(state.email)
+ const [error, setError] = useState('')
+ const id = useId()
+ const isMobile = useIsMobile()
+ useEffect(() => { if (panel === 'profile') { setName(state.name); setEmail(state.email); setError('') } }, [panel, state.name, state.email])
+ const title = { profile: '个人资料', settings: '工作区设置', help: '使用帮助', team: '团队成员', notifications: '审阅提醒' }
+ const waiting = state.records.filter(record => record.status !== '已完成')
+ return <Drawer direction={isMobile ? 'bottom' : 'right'} open={panel !== null} onOpenChange={open => { if (!open) setPanel(null) }}><DrawerContent><DrawerHeader><DrawerTitle>{panel ? title[panel] : ''}</DrawerTitle><DrawerDescription>{panel === 'team' ? '查看成员正在审阅的文档。' : panel === 'notifications' ? '按当前文档状态整理待办。' : panel === 'profile' ? '更新侧栏显示的姓名与邮箱。' : panel === 'settings' ? '调整表格密度与审阅提醒。' : '文档管理与键盘操作。'}</DrawerDescription></DrawerHeader><div className="flex flex-col gap-5 overflow-y-auto px-4 pb-4 text-sm">
+ {panel === 'profile' && <form id={id} className="flex flex-col gap-5" onSubmit={event => { event.preventDefault(); if (name.trim().length < 2) { setError('姓名至少填写 2 个字'); return } if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setError('请填写有效的邮箱地址'); return } setState(previous => ({ ...previous, name: name.trim(), email: email.trim() })); toast.success('个人资料已保存'); setPanel(null) }}><div className="grid gap-3"><Label htmlFor={`${id}-name`}>姓名</Label><Input id={`${id}-name`} autoComplete="name" value={name} onChange={event => { setName(event.target.value); setError('') }} /></div><div className="grid gap-3"><Label htmlFor={`${id}-email`}>邮箱</Label><Input id={`${id}-email`} autoComplete="email" type="email" value={email} onChange={event => { setEmail(event.target.value); setError('') }} /></div>{error && <p className="text-destructive" role="alert">{error}</p>}</form>}
+ {panel === 'settings' && <><div className="grid gap-3"><Label htmlFor={`${id}-density`}>表格密度</Label><Select value={state.density} onValueChange={density => { setState(previous => ({ ...previous, density })); toast.success('表格密度已更新') }}><SelectTrigger id={`${id}-density`}><SelectValue /></SelectTrigger><SelectContent><SelectItem value="comfortable">舒适间距</SelectItem><SelectItem value="compact">紧凑间距</SelectItem></SelectContent></Select></div><Separator /><div className="flex items-start justify-between gap-5"><div className="grid gap-2"><Label htmlFor={`${id}-notifications`}>审阅提醒</Label><p className="text-muted-foreground">在提醒面板中显示未完成的文档。</p></div><Checkbox id={`${id}-notifications`} checked={state.notifications} onCheckedChange={checked => setState(previous => ({ ...previous, notifications: !!checked }))} /></div><Separator /><div className="grid gap-3"><Label>文档备份</Label><Button variant="outline" onClick={() => exportRecords()}>导出全部 {state.records.length} 条记录</Button></div></>}
+ {panel === 'team' && <>{[{ name: '林静', role: '项目负责人' }, { name: '陈昱', role: '技术审阅' }, { name: '周安', role: '设计审阅' }].map(member => { const records = state.records.filter(record => record.reviewer === member.name); const complete = records.filter(record => record.status === '已完成').length; return <div key={member.name} className="grid gap-3 rounded-lg border p-4"><div className="flex items-center gap-3"><div className="flex size-10 items-center justify-center rounded-lg bg-muted"><IconUsers className="size-5" /></div><div className="flex-1"><p className="font-medium">{member.name}</p><p className="text-muted-foreground">{member.role}</p></div><Badge variant="outline">{records.length} 份</Badge></div><p className="text-muted-foreground">已完成 {complete} 份 · 进行中 {records.length - complete} 份</p><Button variant="outline" onClick={() => { setPanel(null); navigate('documents'); setState(previous => ({ ...previous, view: 'outline', query: member.name })) }}>查看负责文档</Button></div>})}</>}
+ {panel === 'notifications' && (state.notifications ? <><div className="flex items-center justify-between"><p>待处理文档</p><Badge variant="secondary">{waiting.length}</Badge></div>{waiting.length ? waiting.slice(0, 12).map(record => <button key={record.id} className="flex items-start gap-3 rounded-lg border p-3 text-left hover:bg-muted" onClick={() => { setPanel(null); setEditing(record.id) }}><IconFileDescription className="mt-0.5 size-4 shrink-0" /><span className="flex-1"><span className="block font-medium">{record.header}</span><span className="mt-1 block text-muted-foreground">{record.reviewer} · {record.status}</span></span></button>) : <p className="py-8 text-center text-muted-foreground">全部文档均已完成。</p>}<Button variant="outline" onClick={() => { setPanel(null); navigate('documents') }}>查看全部文档</Button></> : <div className="grid gap-4 py-5"><p>审阅提醒已关闭。</p><Button variant="outline" onClick={() => setPanel('settings')}>打开提醒设置</Button></div>)}
+ {panel === 'help' && <><div className="grid gap-2"><p className="font-medium">调整记录顺序</p><p className="text-muted-foreground">拖动每行左侧拖拽手柄。键盘聚焦手柄后，按空格拾起、上下方向键移动、空格放下，Esc 取消。</p></div><Separator /><div className="grid gap-2"><p className="font-medium">编辑与保存</p><p className="text-muted-foreground">点击文档标题编辑完整记录。目标与上限可直接输入，按回车或离开字段后保存。关闭详情会保留编辑草稿。</p></div><Separator /><div className="grid gap-2"><p className="font-medium">筛选、选择与恢复</p><p className="text-muted-foreground">搜索标题、类型或审阅人。勾选多条记录可批量导出或删除；删除后可在提示中撤销。</p></div><Button variant="outline" onClick={() => { setPanel(null); navigate('search') }}>开始搜索文档</Button></>}
+ </div><DrawerFooter>{panel === 'profile' && <Button type="submit" form={id}>保存资料</Button>}<DrawerClose asChild><Button variant="outline">关闭</Button></DrawerClose></DrawerFooter></DrawerContent></Drawer>
+}

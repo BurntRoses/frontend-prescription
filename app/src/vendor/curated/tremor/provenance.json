@@ -1,0 +1,50 @@
+{
+  "id": "tremor",
+  "repository": "https://github.com/tremorlabs/tremor",
+  "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+  "commitDate": "2025-10-10T13:08:21Z",
+  "checkedAt": "2026-11-01",
+  "license": "Apache-2.0",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/tremor/src/components/BarChart/BarChart.tsx.source",
+      "originalPath": "src/components/BarChart/BarChart.tsx",
+      "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarChart/BarChart.tsx",
+      "bytes": 25933,
+      "sha256": "3c355674d74e3c7690416eac76825c06a8c7ac89cc7cd76af22849f5494591fd",
+      "gitBlob": "c0967d2d2c452cc8fe76338fb5845534b1e73dcf",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/tremor/src/components/DonutChart/DonutChart.tsx.source",
+      "originalPath": "src/components/DonutChart/DonutChart.tsx",
+      "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DonutChart/DonutChart.tsx",
+      "bytes": 9476,
+      "sha256": "119459c5e3f0f9493f630195bd3db577caae4da1495a1aec0633cbc375e071f3",
+      "gitBlob": "4ef0d347f73acb6290cb83a775ebb78c0af62827",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/tremor/src/utils/chartColors.ts.source",
+      "originalPath": "src/utils/chartColors.ts",
+      "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/utils/chartColors.ts",
+      "bytes": 2219,
+      "sha256": "0d9b486d3edbaab2baaee16b889cd1241753f668300ae750efdd118062dff7c1",
+      "gitBlob": "c8b0e911d32779698a1de8c86260f0e6b0773a48",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/tremor/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+      "bytes": 12378,
+      "sha256": "6e43333ff4b171baacff233a3672365923eb688bf7ce8724eac42868bc4a08eb",
+      "gitBlob": "72bd6f8e43508d4c324a29063b9b0ef3f70133cd",
+      "kind": "license"
+    }
+  ]
+}

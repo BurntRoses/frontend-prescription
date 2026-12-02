@@ -1,0 +1,7 @@
+.icon-controls{display:grid;gap:16px;color:var(--ink,#30383d);font-size:14px}
+.icon-controls>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.icon-controls>div>span{padding-top:9px;color:var(--muted,#657168)}
+.icon-controls .choice-group{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.icon-controls .choice-group-option{font:inherit;font-size:14px;min-height:36px;padding:7px 10px}
+.icon-controls .icon-restore{justify-self:end;background:transparent;color:var(--muted,#657168);padding:6px 0;font:inherit;font-size:14px;border:0;cursor:pointer}
+.icon-controls .icon-restore:hover{color:var(--ink,#30383d)}

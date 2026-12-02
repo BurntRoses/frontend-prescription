@@ -1,0 +1,46 @@
+{
+  "id": "react-aria",
+  "name": "React Aria / Stately",
+  "repository": "https://github.com/adobe/react-spectrum",
+  "commit": "360e35170568dfc99a2baaa78e6b7bdd36458d91",
+  "license": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "search-choice",
+    "multiple-choice",
+    "structured-records"
+  ],
+  "adoption": "异步集合、稳定标识与多选模型",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/react-aria/LICENSE",
+      "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/LICENSE",
+      "bytes": 11335,
+      "sha256": "7dfe6526888bac51759c99f9a51262ba2711a8c12a067f2181609dd9a4066b84"
+    },
+    {
+      "originalPath": "packages/react-stately/src/data/useAsyncList.ts",
+      "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/data/useAsyncList.ts",
+      "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/data/useAsyncList.ts",
+      "bytes": 13337,
+      "sha256": "fe8f4e852b630442b829d339d853f154a9b03c879f44fad8f7662d1bde15b8ff"
+    },
+    {
+      "originalPath": "packages/react-stately/src/data/useListData.ts",
+      "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/data/useListData.ts",
+      "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/data/useListData.ts",
+      "bytes": 12321,
+      "sha256": "a4f8f7929cb47fd8f6db58965957c8563e2053b2935f07dbaa6a478c0d91a843"
+    },
+    {
+      "originalPath": "packages/react-stately/src/selection/useMultipleSelectionState.ts",
+      "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/selection/useMultipleSelectionState.ts",
+      "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/selection/useMultipleSelectionState.ts",
+      "bytes": 4995,
+      "sha256": "f7d89762f13a3718711ca8fcb5bf25d1b905e1a363bf5ea8a0e12fefe73d4f4f"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:13.652576+00:00"
+}

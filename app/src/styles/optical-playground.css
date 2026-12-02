@@ -1,0 +1,13 @@
+.optical-playground{--ink:#23272c;--muted:#69717b;--surface:#f8f9fa;--surface-2:#edf0f3;--primary:#007aff;--radius-sm:7px;display:grid;grid-template-columns:minmax(0,1fr) 352px;min-height:100dvh;background:var(--surface);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.optical-playground-canvas{position:sticky;top:0;min-width:0;height:100dvh}
+.optical-playground-canvas .optical-lab{height:100%;min-height:360px;border-radius:0}
+.optical-playground-controls{min-width:0;display:flex;flex-direction:column;gap:28px;padding:32px 24px}
+.optical-playground-controls h1{margin:0;font-size:24px;font-weight:600;letter-spacing:-.02em}
+.optical-playground-controls>.choice-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.optical-playground-controls>.choice-group+.choice-group{display:flex;flex-wrap:wrap}
+.optical-playground-controls>.choice-group .choice-group-option{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:38px;padding:8px 10px;border:0;border-radius:7px;background:var(--surface-2);color:var(--muted);font:inherit}
+.optical-playground-controls>.choice-group .choice-group-option[data-state=checked]{color:#005fcc;background:#e5effd}
+.optical-playground .choice-group-indicator[data-state=unchecked]{visibility:hidden}
+.optical-playground .material-parameter{grid-template-columns:64px minmax(0,1fr) 32px;gap:10px}
+.optical-playground .optical-controls .choice-group{grid-column:2/4}
+@media(max-width:800px){.optical-playground{grid-template-columns:1fr}.optical-playground-canvas{position:relative;height:60dvh}.optical-playground-controls{padding:28px 24px}}

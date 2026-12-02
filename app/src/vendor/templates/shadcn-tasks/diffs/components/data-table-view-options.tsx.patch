@@ -1,0 +1,31 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table-view-options.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table-view-options.tsx
+@@ -3,2 +3,2 @@
+-import { type ReactTable, type RowData } from "@tanstack/react-table"
+-import { Settings2 } from "lucide-react"
++import { type Table, type RowData } from "@tanstack/react-table"
++import { Settings2 } from "../task-icons"
+@@ -6 +6 @@
+-import { Button } from "@/registry/new-york-v4/ui/button"
++import { Button } from "../../ui/button"
+@@ -14 +14 @@
+-} from "@/registry/new-york-v4/ui/dropdown-menu"
++} from "../../ui/dropdown-menu"
+@@ -16 +16 @@
+-import { type TasksTableFeatures } from "./data-table-features"
++const columnLabels: Record<string, string> = { title: "任务", status: "状态", priority: "优先级" }
+@@ -21 +21 @@
+-  table: ReactTable<TasksTableFeatures, TData>
++  table: Table<TData>
+@@ -29 +29 @@
+-          className="ml-auto hidden h-8 lg:flex"
++          className="ml-auto flex h-8"
+@@ -32 +32 @@
+-          View
++          显示列
+@@ -36 +36 @@
+-        <DropdownMenuLabel>Toggle columns</DropdownMenuLabel>
++        <DropdownMenuLabel>显示的列</DropdownMenuLabel>
+@@ -52 +52 @@
+-                {column.id}
++                {columnLabels[column.id] ?? column.id}

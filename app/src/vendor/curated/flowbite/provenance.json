@@ -1,0 +1,50 @@
+{
+  "id": "flowbite",
+  "repository": "https://github.com/themesberg/flowbite",
+  "commit": "232ebdb33a9e37b31b293b9988d89b862ee121e5",
+  "commitDate": "2026-06-27T08:36:07Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/flowbite/content/components/breadcrumb.md.source",
+      "originalPath": "content/components/breadcrumb.md",
+      "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/content/components/breadcrumb.md",
+      "bytes": 19098,
+      "sha256": "901e6770aa860f2b7a72c554eb1fed35d5e135fbd3f476728501c23f5d6ba80e",
+      "gitBlob": "ac60c00e8ce8df3a576f5b513a4177fe5800fb6f",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/flowbite/content/forms/select.md.source",
+      "originalPath": "content/forms/select.md",
+      "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/content/forms/select.md",
+      "bytes": 22802,
+      "sha256": "fa3fae8c8a8c83648fbf5c6564c1d6d5a3694fb9e4744db6e7fa5f5cdfb311bf",
+      "gitBlob": "eaa323f915b8deb14b3a9de7ec35a351f11dd799",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/flowbite/src/components/dropdown/index.ts.source",
+      "originalPath": "src/components/dropdown/index.ts",
+      "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/src/components/dropdown/index.ts",
+      "bytes": 12308,
+      "sha256": "a29170f559fe8e2a72368a142bdd0637df92dd988b975df763dc972015ee6592",
+      "gitBlob": "47f7fbf244bf3df5317fbfe0f76ec70b5750bff3",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/flowbite/LICENSE.md",
+      "originalPath": "LICENSE.md",
+      "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/LICENSE.md",
+      "bytes": 1070,
+      "sha256": "2ef12ba4b6b1172b8139d382e8b285e1ae034350151a71cb43fe55ca63199e6e",
+      "gitBlob": "6fff4a75164b893b486c18d576a01dc0d0fc031f",
+      "kind": "license"
+    }
+  ]
+}

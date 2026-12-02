@@ -1,0 +1,58 @@
+.fx-comparison {
+ container:effect-comparison / inline-size;
+ flex:1; display:grid; align-content:safe center; gap:18px; min-width:0; min-height:0;
+ padding:clamp(16px,3%,32px); overflow:auto; overscroll-behavior:contain;
+}
+.fx-comparison-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.fx-name-source { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; }
+.fx-comparison-heading h2 { margin:0; font-size:20px; line-height:1.3; font-weight:630; }
+.fx-comparison-heading p,.fx-comparison-foot { margin:5px 0 0; color:var(--muted); font-size:13px; line-height:1.5; }
+.fx-comparison-heading button { display:inline-flex; align-items:center; justify-content:center; gap:6px; flex-shrink:0; min-height:36px; padding:5px 10px; border:0; border-radius:6px; background:var(--surface-2); color:var(--ink); font:inherit; font-size:13px; }
+.fx-comparison-heading button:disabled { color:var(--muted); cursor:default; }
+.fx-comparison-heading button:focus-visible { background:var(--ink); color:var(--surface); }
+.fx-comparison-plates { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; min-width:0; }
+.fx-plate { display:flex; flex-direction:column; gap:8px; margin:0; min-width:0; }
+.fx-plate figcaption { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-size:13px; line-height:1.5; }
+.fx-plate figcaption span { color:var(--muted); }
+.fx-plate figcaption strong { font-weight:590; }
+.fx-specimen { position:relative; isolation:isolate; overflow:hidden; width:100%; aspect-ratio:5/4; border-radius:8px; background:var(--surface-2); }
+.fx-glass-study,.fx-specimen > .ds-light-field,.fx-specimen > .ds-spatial { position:absolute; inset:0; width:100%; height:100%; }
+.fx-specimen .optical-lab,.fx-specimen .spatial-library-sample { width:100%; height:100%; min-height:0; border-radius:0; }
+.fx-glass-insert { position:absolute; display:grid; place-items:center; color:#fff; overflow:hidden; }
+.fx-glass-flat { display:grid; place-items:center; width:100%; height:100%; background:#ffffff26; }
+.fx-glass-label { display:inline-flex; gap:6px; align-items:center; font-size:13px; padding-inline:8px; }
+.fx-light-content { position:absolute; inset:0; display:flex; flex-direction:column; align-items:flex-start; justify-content:flex-end; gap:5px; padding:clamp(14px,4cqi,26px); pointer-events:none; }
+.fx-light-content > span { margin-bottom:auto; font-size:12px; }
+.fx-light-content > strong { font-size:clamp(18px,4cqi,32px); line-height:1.25; }
+.fx-light-content > small { font-size:12px; }
+.fx-paper { position:absolute; inset:0; display:grid; grid-template-rows:auto minmax(0,1fr); gap:10px; padding:clamp(12px,4cqi,26px); background:#f3eddd; color:#302b20; }
+.fx-paper > .ds-grain-layer { position:absolute; inset:0; overflow:hidden; pointer-events:none; mix-blend-mode:multiply; }
+.fx-paper > .ds-grain-layer > svg { display:block; width:100%; height:100%; }
+.fx-paper-heading { position:relative; display:grid; gap:4px; }
+.fx-paper-heading > strong { font:600 clamp(16px,3cqi,24px)/1.35 'Songti SC','Noto Serif CJK SC',serif; }
+.fx-paper-heading > span { font-size:12px; line-height:1.45; }
+.fx-paper-heading > span:first-child { font-size:11px; font-variant-numeric:tabular-nums; }
+.fx-paper img { position:relative; width:100%; height:100%; object-fit:contain; }
+.fx-reveal-list { position:absolute; inset:0; display:grid; align-content:center; gap:6px; padding:clamp(8px,2cqi,18px); }
+.fx-reveal-list > div { display:flex; gap:10px; align-items:center; min-height:0; padding:4px 8px; border-radius:5px; background:var(--surface); color:var(--ink); font-size:13px; }
+.fx-reveal-list img { width:32px; height:31px; object-fit:contain; }
+.fx-reveal-list strong { font-weight:560; }
+.fx-comparison-foot { margin:0; font-variant-numeric:tabular-nums; }
+@container effect-comparison (max-width:440px) {
+ .fx-comparison-plates { gap:8px; }
+ .fx-specimen { aspect-ratio:1; }
+ .fx-plate figcaption { gap:4px; }
+ .fx-comparison-heading h2 { font-size:18px; }
+ .fx-paper { gap:5px; padding:8px; }
+ .fx-light-content { padding:10px; }
+ .fx-reveal-list { gap:4px; padding:5px; }
+ .fx-reveal-list > div { gap:5px; padding:4px; }
+ .fx-reveal-list img { width:24px; height:24px; }
+}
+@container effect-comparison (max-width:250px) {
+ .fx-comparison-plates { grid-template-columns:1fr; }
+ .fx-specimen { aspect-ratio:1.65; }
+}
+@media(max-width:700px) { .fx-comparison { align-content:start; padding-top:20px; } }
+@media(pointer:coarse) { .fx-comparison-heading button { min-height:44px; } }
+@media(forced-colors:active) { .fx-comparison-heading button:focus-visible { outline:2px dashed ButtonText; outline-offset:-4px; } }

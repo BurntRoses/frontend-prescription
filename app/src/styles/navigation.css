@@ -1,0 +1,28 @@
+/* One module label, one section index. Compact panels use a menu without hiding the page. */
+.composition-wayfinding{margin-bottom:18px;padding-block:6px 8px;border-bottom:1px solid var(--line)}
+.composition-wayfinding>.composition-navigation{display:flex;align-items:center;flex-wrap:nowrap;gap:16px;min-height:40px;margin:0}
+.composition-module-title{flex:none}
+.composition-module-title h1{font-size:18px;font-weight:600;line-height:1.4;letter-spacing:-.025em;margin:0;white-space:nowrap}
+.composition-module-title .workbench-section-picker{font-size:18px;gap:8px;white-space:nowrap}
+.section-index-control{min-width:0;flex:0 1 auto}
+.section-index-control>.composition-index{display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:20px;overflow:auto;scrollbar-width:none;margin:0;padding:0;border:0;min-height:44px}
+.section-index-control>.composition-index::-webkit-scrollbar{display:none}
+.composition-index>button{position:relative;flex:none;white-space:nowrap;padding:11px 0;min-height:44px;font-size:15px;line-height:1.4}
+.composition-index>button{padding-inline:10px;border-radius:6px}
+.studio-app .section-index-control .composition-index>button[aria-current=location]{color:var(--accent);background:var(--accent-soft)}
+.section-index-trigger{display:none;align-items:center;gap:7px;min-height:max(var(--wb-field),var(--wb-hit-min));max-width:100%;padding:6px 0;background:transparent;color:var(--ink);font-size:var(--wb-control-font);line-height:20px;white-space:nowrap}
+.section-index-trigger>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.section-index-trigger>svg{flex:none}
+.editor-group-option:hover:not([aria-current]){background:var(--surface-2)}
+.editor-group-option[data-confirmed=true]>span{color:var(--accent)}
+.studio-app .editor-group-option[aria-current]{background:var(--accent-soft);color:var(--accent)}
+.studio-app :is(.composition-index>button,.editor-group-option,.section-index-trigger):focus-visible{box-shadow:inset 0 0 0 2px currentColor;filter:none}
+@media (forced-colors:active) {
+ .studio-app :is(.section-index-control .composition-index>button,.editor-group-option)[aria-current]{--accent:HighlightText;--accent-soft:Highlight;forced-color-adjust:none}
+}
+.design-continue{justify-content:flex-end;padding-top:24px;margin-top:36px}.design-continue>.design-next{margin-left:auto}
+.studio-app .foundation-preview-toolbar{height:64px;min-height:64px;flex-wrap:nowrap;gap:8px;padding:10px 14px}
+.foundation-preview-toolbar>.studio-select-trigger{min-width:0;width:auto;max-width:150px;border:0;padding-inline:8px;background:transparent;flex:1;white-space:nowrap;font-size:15px}
+.foundation-preview-toolbar>.studio-select-trigger .studio-select-value{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.foundation-preview-tools{flex:none;flex-wrap:nowrap;gap:2px}.foundation-preview-tools .segmented-control>button{min-width:32px;padding-inline:5px}
+@container workbench-content (max-width:720px){.section-index-control>.composition-index{display:none}.section-index-trigger{display:flex}}
+@container workbench-content (max-width:400px){.composition-module-title .workbench-section-picker{font-size:18px;gap:5px}.composition-wayfinding>.composition-navigation{gap:12px}.section-index-trigger{gap:4px}.composition-wayfinding{padding-top:4px}}

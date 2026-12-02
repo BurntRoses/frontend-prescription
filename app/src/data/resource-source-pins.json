@@ -1,0 +1,353 @@
+[
+  {
+    "id": "floating-ui",
+    "name": "Floating UI",
+    "repository": "https://github.com/floating-ui/floating-ui",
+    "commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "anchored-panel",
+      "supplementary-hint",
+      "contextual-commands"
+    ],
+    "adoption": "定位、交互、焦点与列表导航分层",
+    "status": "source-archive",
+    "files": [
+      "packages/react/src/hooks/useInteractions.ts",
+      "packages/react/src/components/FloatingFocusManager.tsx",
+      "packages/react/src/hooks/useListNavigation.ts"
+    ]
+  },
+  {
+    "id": "embla",
+    "name": "Embla Carousel",
+    "repository": "https://github.com/davidjerleke/embla-carousel",
+    "commit": "0423b61463dd6f095d7aca810a49bbf194d6c291",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "media-sequence"
+    ],
+    "adoption": "轮播滚动、React生命周期和自动播放暂停",
+    "status": "source-archive",
+    "files": [
+      "packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+      "packages/embla-carousel-autoplay/src/components/Autoplay.ts"
+    ]
+  },
+  {
+    "id": "cmdk",
+    "name": "cmdk",
+    "repository": "https://github.com/pacocoursey/cmdk",
+    "commit": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+    "license": "MIT",
+    "licenseFile": "LICENSE.md",
+    "frameworks": [
+      "contextual-commands",
+      "search-choice"
+    ],
+    "adoption": "命令集合、检索与分组",
+    "status": "source-archive",
+    "files": [
+      "cmdk/src/index.tsx",
+      "README.md"
+    ]
+  },
+  {
+    "id": "vaul",
+    "name": "Vaul",
+    "repository": "https://github.com/emilkowalski/vaul",
+    "commit": "3e97aac6a38e4481bade71d7233ed6002e80f9b0",
+    "license": "MIT",
+    "licenseFile": "LICENSE.md",
+    "frameworks": [
+      "context-drawer"
+    ],
+    "adoption": "触屏停靠点与抽屉交互",
+    "status": "source-archive",
+    "files": [
+      "src/use-snap-points.ts",
+      "src/index.tsx"
+    ]
+  },
+  {
+    "id": "zag",
+    "name": "Zag",
+    "repository": "https://github.com/chakra-ui/zag",
+    "commit": "f6f33ea8dc5017baec830f71c2b835a36db196ed",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "finite-choice",
+      "search-choice",
+      "modal-task",
+      "continuous-value",
+      "drawing-input",
+      "image-transform",
+      "encoded-transfer"
+    ],
+    "adoption": "无皮肤状态机、交互连接、轨迹、裁切与编码模型",
+    "status": "source-archive",
+    "files": [
+      "packages/machines/dialog/src/dialog.machine.ts",
+      "packages/machines/combobox/src/combobox.machine.ts",
+      "packages/machines/slider/src/slider.connect.ts",
+      "packages/machines/signature-pad/src/signature-pad.machine.ts",
+      "packages/machines/signature-pad/src/signature-pad.connect.ts",
+      "packages/machines/image-cropper/src/image-cropper.machine.ts",
+      "packages/machines/image-cropper/src/image-cropper.connect.ts",
+      "packages/machines/qr-code/src/qr-code.machine.ts"
+    ]
+  },
+  {
+    "id": "tanstack-virtual",
+    "name": "TanStack Virtual",
+    "repository": "https://github.com/TanStack/virtual",
+    "commit": "54a3f7d3cc32b373187b3802d81cb4b24ae08b0b",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "large-collection"
+    ],
+    "adoption": "动态测量与窗口化列表",
+    "status": "source-archive",
+    "files": [
+      "packages/react-virtual/src/index.tsx",
+      "examples/react/dynamic/src/main.tsx"
+    ]
+  },
+  {
+    "id": "tanstack-query",
+    "name": "TanStack Query",
+    "repository": "https://github.com/TanStack/query",
+    "commit": "56d98b0d480f425cf8e03754c8cd850ef585a347",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "async-resource"
+    ],
+    "adoption": "请求取消、信号传播与查询状态",
+    "status": "source-archive",
+    "files": [
+      "docs/framework/react/guides/query-cancellation.md",
+      "examples/react/simple/src/index.tsx"
+    ]
+  },
+  {
+    "id": "react-aria",
+    "name": "React Aria / Stately",
+    "repository": "https://github.com/adobe/react-spectrum",
+    "commit": "360e35170568dfc99a2baaa78e6b7bdd36458d91",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "search-choice",
+      "multiple-choice",
+      "structured-records"
+    ],
+    "adoption": "异步集合、稳定标识与多选模型",
+    "status": "source-archive",
+    "files": [
+      "packages/react-stately/src/data/useAsyncList.ts",
+      "packages/react-stately/src/data/useListData.ts",
+      "packages/react-stately/src/selection/useMultipleSelectionState.ts"
+    ]
+  },
+  {
+    "id": "govuk",
+    "name": "GOV.UK Frontend",
+    "repository": "https://github.com/alphagov/govuk-frontend",
+    "commit": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+    "license": "MIT",
+    "licenseFile": "LICENSE.txt",
+    "frameworks": [
+      "text-entry",
+      "guided-progression"
+    ],
+    "adoption": "字段错误定位与独立任务清单",
+    "status": "source-archive",
+    "files": [
+      "packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+      "packages/govuk-frontend/src/govuk/components/task-list/template.njk"
+    ]
+  },
+  {
+    "id": "cloudscape",
+    "name": "Cloudscape",
+    "repository": "https://github.com/cloudscape-design/components",
+    "commit": "6bbfd94e89387d9988fec7a2920d48fbb00035b2",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "multiple-choice"
+    ],
+    "adoption": "表格选择范围与焦点转移",
+    "status": "source-archive",
+    "files": [
+      "src/table/selection/use-selection.ts",
+      "src/table/selection/use-selection-focus-move.ts"
+    ]
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon",
+    "repository": "https://github.com/carbon-design-system/carbon",
+    "commit": "fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "paged-results"
+    ],
+    "adoption": "数据表状态与排序模型",
+    "status": "source-archive",
+    "files": [
+      "packages/react/src/components/DataTable/state/sorting.ts",
+      "packages/react/src/components/DataTable/DataTable.tsx"
+    ]
+  },
+  {
+    "id": "fluent",
+    "name": "Fluent UI",
+    "repository": "https://github.com/microsoft/fluentui",
+    "commit": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "state-ownership",
+      "modal-task"
+    ],
+    "adoption": "受控状态与对话框上下文",
+    "status": "source-archive",
+    "files": [
+      "packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+      "packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts"
+    ]
+  },
+  {
+    "id": "primer",
+    "name": "Primer",
+    "repository": "https://github.com/primer/react",
+    "commit": "998b471a4ad78c7c23426038ef0c4a5261fc41cf",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "hierarchical-collection",
+      "modal-task"
+    ],
+    "adoption": "树形导航与焦点范围",
+    "status": "source-archive",
+    "files": [
+      "packages/react/src/TreeView/useRovingTabIndex.ts",
+      "packages/react/src/hooks/useFocusTrap.ts"
+    ]
+  },
+  {
+    "id": "spectrum-data",
+    "name": "Spectrum Design Data",
+    "repository": "https://github.com/adobe/spectrum-design-data",
+    "commit": "a43194299ffb281c755a7f632398d7bf32007390",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "shared-token-language",
+      "content-layout"
+    ],
+    "adoption": "视觉配方、语义令牌与结构化设计数据",
+    "status": "source-archive",
+    "files": [
+      "packages/design-data-spec/spec/component-visuals.md",
+      "packages/design-data-spec/spec/taxonomy.md",
+      "packages/design-data-spec/spec/token-format.md"
+    ]
+  },
+  {
+    "id": "uppy",
+    "name": "Uppy",
+    "repository": "https://github.com/transloadit/uppy",
+    "commit": "25c2f434932d1ecb2942efad81eff1969a79c85b",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "file-intake"
+    ],
+    "adoption": "独立文件队列、状态与文件名处理",
+    "status": "source-archive",
+    "files": [
+      "packages/@uppy/core/src/Uppy.ts",
+      "packages/@uppy/core/src/utils/getFileNameAndExtension.ts"
+    ]
+  },
+  {
+    "id": "dnd-kit",
+    "name": "dnd-kit",
+    "repository": "https://github.com/clauderic/dnd-kit",
+    "commit": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "reorderable-collection"
+    ],
+    "adoption": "排序状态、拖放与辅助技术公告",
+    "status": "source-archive",
+    "files": [
+      "packages/react/src/sortable/useSortable.ts",
+      "packages/dom/src/core/plugins/accessibility/Accessibility.ts"
+    ]
+  },
+  {
+    "id": "media-chrome",
+    "name": "Media Chrome",
+    "repository": "https://github.com/muxinc/media-chrome",
+    "commit": "8fd6cd210ed8590a8e1db78a603338ff7f78f9e2",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "media-playback"
+    ],
+    "adoption": "媒体状态、事件请求、控制器与局部快捷键分层",
+    "status": "source-archive",
+    "files": [
+      "src/js/media-controller.ts",
+      "src/js/media-play-button.ts",
+      "src/js/media-store/media-store.ts"
+    ]
+  },
+  {
+    "id": "maplibre",
+    "name": "MapLibre GL JS",
+    "repository": "https://github.com/maplibre/maplibre-gl-js",
+    "commit": "23a5cbd4729c99dc7faac7ea7527550e1961d480",
+    "license": "BSD-3-Clause; third-party notices in LICENSE.txt",
+    "licenseFile": "LICENSE.txt",
+    "frameworks": [
+      "geographic-view"
+    ],
+    "adoption": "地图协同手势、键盘视角和页面滚动的边界",
+    "status": "source-archive",
+    "files": [
+      "src/ui/handler/cooperative_gestures.ts",
+      "src/ui/handler/keyboard.ts"
+    ]
+  },
+  {
+    "id": "papaparse",
+    "name": "Papa Parse",
+    "repository": "https://github.com/mholt/PapaParse",
+    "commit": "7fe53c8c46cf00f7b59db403af4f2a91eaa54dc4",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "data-import"
+    ],
+    "adoption": "CSV格式、分隔、流式解析与逐行错误",
+    "status": "source-archive",
+    "files": [
+      "papaparse.js",
+      "README.md"
+    ]
+  }
+]

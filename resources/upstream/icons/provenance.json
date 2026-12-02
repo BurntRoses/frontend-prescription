@@ -1,0 +1,73 @@
+{
+  "schema": 1,
+  "adoption": "installed-package",
+  "sources": [
+    {
+      "id": "phosphor",
+      "package": "@phosphor-icons/react",
+      "version": "2.1.10",
+      "license": "MIT",
+      "repository": "phosphor-icons/react",
+      "licenses": [
+        {
+          "path": "phosphor/LICENSE",
+          "sha256": "6918b72504641180600cbbd4a86b0dfa9dfccf788775694325b71b9a029f6eb4"
+        }
+      ]
+    },
+    {
+      "id": "lucide",
+      "package": "lucide-react",
+      "version": "1.63.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/lucide-icons/lucide.git",
+        "directory": "packages/lucide-react"
+      },
+      "licenses": [
+        {
+          "path": "lucide/LICENSE",
+          "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+        }
+      ]
+    },
+    {
+      "id": "tabler",
+      "package": "@tabler/icons-react",
+      "version": "3.50.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/tabler/tabler-icons.git",
+        "directory": "packages/icons-react"
+      },
+      "licenses": [
+        {
+          "path": "tabler/LICENSE",
+          "sha256": "b740a1d46122672da62833e97f7e7c8a13fa85cbc7445b584b297cc00dde93db"
+        }
+      ]
+    },
+    {
+      "id": "remix",
+      "package": "@remixicon/react",
+      "version": "4.9.0",
+      "license": "Remix Icon License 1.0",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Remix-Design/remixicon.git"
+      },
+      "licenses": [
+        {
+          "path": "remix/License",
+          "sha256": "87276a1e8da207f434873ba68395f93760f146c45b57c5476286380a46ba459b",
+          "url": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v4.9.0/License",
+          "archive": "Raw page text; line content preserved."
+        }
+      ],
+      "usage": "Functional icons within application and UI kit; export application usage, not standalone icon collections."
+    }
+  ],
+  "variants": "原生字重、描边与 Line / Fill，Lucide 保留线性图形"
+}

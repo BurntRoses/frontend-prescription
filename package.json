@@ -1,0 +1,12 @@
+{
+  "name": "frontend-prescription",
+  "private": true,
+  "packageManager": "pnpm@10.28.2",
+  "scripts": {
+    "dev": "pnpm --dir app dev",
+    "build": "pnpm --dir app build",
+    "preview": "pnpm --dir app preview",
+    "typecheck": "pnpm --dir app typecheck",
+    "test": "pnpm --dir app test"
+  }
+}

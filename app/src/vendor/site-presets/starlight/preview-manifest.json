@@ -1,0 +1,13 @@
+{
+  "schema": "frontend-prescription/embedded-website-v1",
+  "id": "starlight",
+  "commit": "6c9ca431629bbd37d969876f5f4281b5f5a34d38",
+  "pages": [
+    "404.html",
+    "guides/example/index.html",
+    "index.html",
+    "reference/example/index.html"
+  ],
+  "files": 38,
+  "archiveSha256": "008e66d1b223d199c5d697e3c49916a004bcdad6f37029939f8f8a32f2aeb035"
+}

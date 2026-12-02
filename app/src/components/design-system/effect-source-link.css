@@ -1,0 +1,10 @@
+.studio-app .effect-source-link {
+  display: inline-flex; align-items: center; gap: 3px; min-height: 24px; max-width: 100%;
+  padding: 2px 4px; border-radius: 4px; color: var(--muted); text-decoration: none;
+  font-size: 12px; line-height: 1.35; overflow-wrap: anywhere;
+}
+.effect-source-link svg { flex: none; }
+.studio-app .effect-source-link:hover { background: var(--surface-2); color: var(--ink); }
+.studio-app .effect-source-link:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; color: var(--ink); }
+@media (pointer: coarse) { .studio-app .effect-source-link { min-height: 44px; min-width: 44px; } }
+@media (forced-colors: active) { .studio-app .effect-source-link { color: LinkText; } }

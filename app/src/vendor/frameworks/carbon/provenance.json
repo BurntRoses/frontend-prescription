@@ -1,0 +1,38 @@
+{
+  "id": "carbon",
+  "name": "Carbon",
+  "repository": "https://github.com/carbon-design-system/carbon",
+  "commit": "fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef",
+  "license": "Apache-2.0",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "structured-records",
+    "paged-results"
+  ],
+  "adoption": "数据表状态与排序模型",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/carbon/LICENSE",
+      "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/LICENSE",
+      "bytes": 11339,
+      "sha256": "037b3e9eaff51477b270e9082f54b99175e4dd893548654f00995045b68294b8"
+    },
+    {
+      "originalPath": "packages/react/src/components/DataTable/state/sorting.ts",
+      "localPath": "src/vendor/frameworks/carbon/packages/react/src/components/DataTable/state/sorting.ts",
+      "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/packages/react/src/components/DataTable/state/sorting.ts",
+      "bytes": 3790,
+      "sha256": "acdb3ff3cfcc9bf066b138a959e7aed037b6741bb9fa87a1449b4e8d1d193f3e"
+    },
+    {
+      "originalPath": "packages/react/src/components/DataTable/DataTable.tsx",
+      "localPath": "src/vendor/frameworks/carbon/packages/react/src/components/DataTable/DataTable.tsx",
+      "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/packages/react/src/components/DataTable/DataTable.tsx",
+      "bytes": 29876,
+      "sha256": "f3b05dd1a80bcb4b1fc5647644108c415acc20eb725088740e313307176c3022"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:14.102790+00:00"
+}

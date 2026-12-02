@@ -1,0 +1,50 @@
+{
+  "id": "kokonut",
+  "repository": "https://github.com/kokonut-labs/kokonutui",
+  "commit": "4d497b7b03f02ffd07225e638c0b9ace3f892dbb",
+  "commitDate": "2026-10-31T14:09:57Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/kokonut/components/kokonutui/action-search-bar.tsx.source",
+      "originalPath": "components/kokonutui/action-search-bar.tsx",
+      "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/action-search-bar.tsx",
+      "bytes": 33597,
+      "sha256": "657c92cf00dca08acce26ad44455e3b5ae1c34d30aa80c54d5fd7b927a0eb12f",
+      "gitBlob": "b5d18d46ee44f60f6dfbefe3323db0a28d6b3e13",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kokonut/components/kokonutui/file-upload.tsx.source",
+      "originalPath": "components/kokonutui/file-upload.tsx",
+      "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/file-upload.tsx",
+      "bytes": 30149,
+      "sha256": "6883b4e05411aa2d18844bace18da85f6fecac374c4f89eccd00294d99569363",
+      "gitBlob": "582a40fb36cc59ffb75d852eaed6d35f82ef6025",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kokonut/components/kokonutui/team-selector.tsx.source",
+      "originalPath": "components/kokonutui/team-selector.tsx",
+      "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/team-selector.tsx",
+      "bytes": 19285,
+      "sha256": "b71fbb6c529c5a8dc357ab50efa0418ce464e700cb0fe6c5a3997fc6e4f5171d",
+      "gitBlob": "0a00843a0dee5654234832f932020355ebf89f45",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kokonut/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/LICENSE",
+      "bytes": 1066,
+      "sha256": "b2e018ad1fd564608cc1ee0c2ad675ce5202c8ed9f5f68e6d09e7b6bc881d5d2",
+      "gitBlob": "c5ec4f31444e458c6662d6fecd38c01b9afe42db",
+      "kind": "license"
+    }
+  ]
+}

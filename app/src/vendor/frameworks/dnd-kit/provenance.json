@@ -1,0 +1,37 @@
+{
+  "id": "dnd-kit",
+  "name": "dnd-kit",
+  "repository": "https://github.com/clauderic/dnd-kit",
+  "commit": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "reorderable-collection"
+  ],
+  "adoption": "排序状态、拖放与辅助技术公告",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/dnd-kit/LICENSE",
+      "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/LICENSE",
+      "bytes": 1074,
+      "sha256": "6fdf84a73d062925aa339ef281196dfee3bd73aa825739c7fdc349b360f46993"
+    },
+    {
+      "originalPath": "packages/react/src/sortable/useSortable.ts",
+      "localPath": "src/vendor/frameworks/dnd-kit/packages/react/src/sortable/useSortable.ts",
+      "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/packages/react/src/sortable/useSortable.ts",
+      "bytes": 4881,
+      "sha256": "4565c7679ae5a8e3fbd69524e3f3b1ee21dbc56f38129091a99ee9fbfa03bee8"
+    },
+    {
+      "originalPath": "packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+      "localPath": "src/vendor/frameworks/dnd-kit/packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+      "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+      "bytes": 7021,
+      "sha256": "1a89f573a973ae83117dfd298c5854cce857199387476acb6f92a2f760f58025"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:16.689629+00:00"
+}

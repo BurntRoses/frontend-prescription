@@ -1,0 +1,38 @@
+{
+  "id": "govuk",
+  "name": "GOV.UK Frontend",
+  "repository": "https://github.com/alphagov/govuk-frontend",
+  "commit": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+  "license": "MIT",
+  "licenseFile": "LICENSE.txt",
+  "frameworks": [
+    "text-entry",
+    "guided-progression"
+  ],
+  "adoption": "字段错误定位与独立任务清单",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE.txt",
+      "localPath": "src/vendor/frameworks/govuk/LICENSE.txt",
+      "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/LICENSE.txt",
+      "bytes": 1111,
+      "sha256": "c652f35b1f2e5b88eb49f1e8a935eec79b4761a81666ace576e1af723f4a9238"
+    },
+    {
+      "originalPath": "packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+      "localPath": "src/vendor/frameworks/govuk/packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+      "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+      "bytes": 5621,
+      "sha256": "8f4994210a7f6b8506daf2b2aa98687cb5fe7de0a29e39290a086dbc86b046e4"
+    },
+    {
+      "originalPath": "packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+      "localPath": "src/vendor/frameworks/govuk/packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+      "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+      "bytes": 1948,
+      "sha256": "9bec9f433629b6c6073889ee5f769b1456f11da8b4c047740b8db3f1aca96075"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:13.126196+00:00"
+}

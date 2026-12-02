@@ -1,0 +1,34 @@
+/* The content and the optional measurement layer share the same tracks. */
+.foundation-canvas .f-page,.foundation-process .fp-composition{max-width:var(--g-width);padding-inline:var(--g-margin);position:relative;isolation:isolate}
+.foundation-canvas .f-page:before,.foundation-process .fp-alignment-guides{display:none}
+.f-grid-guides{position:absolute;inset:0 var(--g-margin);display:grid;grid-template-columns:repeat(var(--g-columns),minmax(0,1fr));column-gap:var(--g-gutter);z-index:-1;pointer-events:none!important;visibility:hidden}
+.f-grid-guides[data-visible=true]{visibility:visible}
+.f-grid-guides>span{min-width:0;background:color-mix(in srgb,var(--f-accent) 5%,transparent);border-inline:1px solid color-mix(in srgb,var(--f-accent) 16%,transparent)}
+.foundation-process .fp-composition{display:grid;grid-template-columns:repeat(var(--g-columns),minmax(0,1fr));column-gap:var(--g-gutter)}
+.foundation-process .fp-library-header,.foundation-process .fp-library{grid-column:1/-1;min-width:0}
+.foundation-process .fp-library{display:grid;grid-template-columns:repeat(var(--g-columns),minmax(0,1fr));column-gap:var(--g-gutter)}
+.foundation-process .fp-library>*{grid-column:1/-1;min-width:0}
+.foundation-process .fp-resources,.foundation-canvas .f-resources{display:grid;grid-template-columns:repeat(var(--g-columns),minmax(0,1fr));column-gap:var(--g-gutter)}
+@supports(grid-template-columns:subgrid){.foundation-process .fp-library,.foundation-process .fp-resources{grid-template-columns:subgrid}}
+.foundation-process .fp-resource,.foundation-canvas .f-resource{grid-column:span var(--g-card);min-width:0}
+.foundation-process[data-grid="8"] .fp-resource,.foundation-canvas[data-grid="8"] .f-resource{grid-column:span var(--g-main)}
+.foundation-process[data-grid="8"] .fp-resource:nth-child(even),.foundation-canvas[data-grid="8"] .f-resource:nth-child(even){grid-column:span var(--g-aside)}
+.foundation-process[data-grid=editorial] .fp-resource,.foundation-canvas[data-grid=editorial] .f-resource,.foundation-canvas .f-resources[data-view=list] .f-resource{grid-column:1/-1}
+.foundation-process .fp-library-header,.foundation-process .fp-library-tools,.foundation-process .fp-selection-tools{position:relative}
+.foundation-process .fp-composition:after{content:'';position:absolute;inset:0 var(--g-margin);background:repeating-linear-gradient(to bottom,transparent 0 calc(var(--g-rhythm) - 1px),color-mix(in srgb,var(--f-accent) 7%,transparent) calc(var(--g-rhythm) - 1px) var(--g-rhythm));z-index:-1;pointer-events:none;visibility:hidden}
+.foundation-process[data-guides=true][data-rhythm=true] .fp-composition:after{visibility:visible}
+/* Text blocks retain intrinsic height; rhythm lines describe spacing, not text baselines. */
+.foundation-process .fp-resource-info,.foundation-canvas .f-resource-info{min-width:0}
+.foundation-process .fp-resource-open,.foundation-canvas .f-resource-open{overflow-wrap:anywhere}
+/* Form and reading navigation reuse the same page tracks as the directory. */
+.foundation-canvas :is(.f-form-layout,.f-reading-layout){grid-template-columns:repeat(var(--g-columns),minmax(0,1fr));column-gap:var(--g-gutter);row-gap:var(--f-section)}
+.foundation-canvas .f-section-nav{grid-column:span var(--g-nav);min-width:0}
+.foundation-canvas :is(.f-settings-form,.f-article){grid-column:span var(--g-content)}
+.foundation-canvas[data-grid="12"] :is(.f-section-nav,.f-settings-form,.f-article){grid-column:1/-1}
+.foundation-canvas[data-grid-split=false] .f-section-nav{position:static;flex-direction:row;flex-wrap:wrap;gap:var(--f-group)}
+.foundation-canvas[data-grid-split=false] .f-section-nav>a>svg:last-child{display:none}
+.foundation-canvas .f-article{width:100%;max-width:var(--f-measure);text-align:start;overflow-wrap:break-word}
+
+/* Media geometry is independent of column system, typography and component state. */
+.foundation-canvas:not([data-media-ratio=auto]) .f-art,
+.foundation-process:not([data-media-ratio=auto]) .fp-art-open{aspect-ratio:var(--f-media-ratio)}

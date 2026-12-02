@@ -1,0 +1,38 @@
+{
+  "id": "primer",
+  "name": "Primer",
+  "repository": "https://github.com/primer/react",
+  "commit": "998b471a4ad78c7c23426038ef0c4a5261fc41cf",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "hierarchical-collection",
+    "modal-task"
+  ],
+  "adoption": "树形导航与焦点范围",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/primer/LICENSE",
+      "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/LICENSE",
+      "bytes": 1069,
+      "sha256": "bf4f127cb7d82ed5c00d7095616440211225f4ca3b0195a0ecd0051720df5c18"
+    },
+    {
+      "originalPath": "packages/react/src/TreeView/useRovingTabIndex.ts",
+      "localPath": "src/vendor/frameworks/primer/packages/react/src/TreeView/useRovingTabIndex.ts",
+      "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/packages/react/src/TreeView/useRovingTabIndex.ts",
+      "bytes": 8663,
+      "sha256": "16a762ef17be9922b83467399ebcf2a550390e1398e683b852a53783db4ea887"
+    },
+    {
+      "originalPath": "packages/react/src/hooks/useFocusTrap.ts",
+      "localPath": "src/vendor/frameworks/primer/packages/react/src/hooks/useFocusTrap.ts",
+      "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/packages/react/src/hooks/useFocusTrap.ts",
+      "bytes": 4213,
+      "sha256": "fa58dc4ab168c58af5b26ce110c8eed757e59f860285fc2a3f10155d2f553a6f"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:15.657171+00:00"
+}

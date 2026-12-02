@@ -1,0 +1,72 @@
+{
+  "schema": "frontend-prescription/optical-adoption/v1",
+  "project": "Liquid Glass React",
+  "repository": "https://github.com/rdev/liquid-glass-react",
+  "commit": "ac48eab18d1f7f444ae30002d240cae29c863a21",
+  "license": "MIT",
+  "originalPath": "src/shader-utils.ts",
+  "archivePath": "src/vendor/optics/rdev/shader-utils.ts.source",
+  "originalSha256": "c3c3296ec2f680196a38f05cccf19050097ba93bc2b4dc4cbad1a31197d2425f",
+  "licensePath": "src/vendor/optics/rdev/LICENSE",
+  "licenseSha256": "3beea6e227a2549d48b616818e01ce303482cb0d598182add5d629b339bdb7cc",
+  "derivedFrom": {
+    "repository": "https://github.com/shuding/liquid-glass",
+    "licensePath": "src/vendor/optics/rdev/SHUDING_LICENSE",
+    "license": "MIT"
+  },
+  "runtimePath": "src/vendor/optics/rdev/displacement-v314.ts.source",
+  "runtimeSha256": "704ac36dd91d3ab12cf39eadf0c2d410ba9251111cafd47fd75f44a025aaff88",
+  "adopted": [
+    "ShaderDisplacementGenerator",
+    "SVG feDisplacementMap sampling"
+  ],
+  "changes": [
+    "Normalize displacement channels around 0.5 using symmetric range",
+    "Use local rounded-rectangle SDF for convex edge profile",
+    "Render exact same vector scene within lens crop for portable background sampling",
+    "Compose interactive local panel, dock and segmented control specimens",
+    "Route pointer, focus and keyboard behavior to real DOM controls",
+    "Keep backdrop lens ancestors free of filter-created backdrop roots; draw the shadow on the optical surface",
+    "Apply scattering before convex edge displacement and optional RGB dispersion; keep DOM text outside filters",
+    "Use a shared Motion navigation indicator, local pointer lighting and state-driven press response",
+    "Separate ordinary gallery content from elevated controls; sample the real scrolling backdrop",
+    "Respect solid transparency, contrast and reduced-motion preferences with distinct pointer and touch layouts",
+    "Bound optical displacement by the lens minor dimension; use explicit filter coordinates and a neutral displacement outside the map"
+  ],
+  "classification": "source-optics/local-composition",
+  "parameters": {
+    "strength": [
+      0,
+      72
+    ],
+    "frost": [
+      0,
+      8
+    ],
+    "thickness": [
+      8,
+      48
+    ],
+    "tint": [
+      0,
+      30
+    ],
+    "background": [
+      "contours",
+      "typography",
+      "spectrum"
+    ],
+    "dispersion": [
+      0,
+      4
+    ]
+  },
+  "dependencies": [
+    "react",
+    "motion",
+    "@phosphor-icons/react"
+  ],
+  "assets": "Procedural SVG background; no external images or fonts",
+  "status": "archived-v3.14",
+  "supersededBy": "../sohum/provenance.json"
+}

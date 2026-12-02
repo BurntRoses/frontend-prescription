@@ -1,0 +1,37 @@
+{
+  "id": "maplibre",
+  "name": "MapLibre GL JS",
+  "repository": "https://github.com/maplibre/maplibre-gl-js",
+  "commit": "23a5cbd4729c99dc7faac7ea7527550e1961d480",
+  "license": "BSD-3-Clause; third-party notices in LICENSE.txt",
+  "licenseFile": "LICENSE.txt",
+  "frameworks": [
+    "geographic-view"
+  ],
+  "adoption": "地图协同手势、键盘视角和页面滚动的边界",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE.txt",
+      "localPath": "src/vendor/frameworks/maplibre/LICENSE.txt",
+      "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/LICENSE.txt",
+      "bytes": 5984,
+      "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+    },
+    {
+      "originalPath": "src/ui/handler/cooperative_gestures.ts",
+      "localPath": "src/vendor/frameworks/maplibre/src/ui/handler/cooperative_gestures.ts",
+      "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/src/ui/handler/cooperative_gestures.ts",
+      "bytes": 4454,
+      "sha256": "4ce86c1a3fd333b58b917bb05cc4121b46901361c0a01cbaccd911d8646ef8d6"
+    },
+    {
+      "originalPath": "src/ui/handler/keyboard.ts",
+      "localPath": "src/vendor/frameworks/maplibre/src/ui/handler/keyboard.ts",
+      "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/src/ui/handler/keyboard.ts",
+      "bytes": 5317,
+      "sha256": "271ba826433842a617f9dee065f758e1ec8ec2be55b32efb88f4b2cb627753a9"
+    }
+  ],
+  "checkedAt": "2026-11-15T20:26:33.290478+00:00"
+}

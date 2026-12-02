@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "sourceSnapshot": "src/data/source-vault.json",
+  "sources": [
+    {
+      "id": "motion-primitives",
+      "repository": "https://github.com/ibelick/motion-primitives",
+      "license": "MIT",
+      "archiveRef": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "archiveCheckedAt": "2026-10-30T05:16:55.699115+00:00",
+      "files": [
+        {
+          "snapshotKey": "motion-primitives/in-view",
+          "local": "motion-primitives/in-view.tsx.source",
+          "sha256": "8504e2e6fd2126619be6170132c8557fb2070a6a5225587cd2813f1f83b1e468"
+        },
+        {
+          "snapshotKey": "motion-primitives/scroll-progress",
+          "local": "motion-primitives/scroll-progress.tsx.source",
+          "sha256": "e5decf683e55b351e971ecb47483e12169daaaf1a0a7ba079a2270d8ca6270b3"
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "repository": "https://github.com/magicuidesign/magicui",
+      "license": "MIT",
+      "archiveRef": "efe76fc5755eca1142dd4f74c1d6f0ace2887e3c",
+      "archiveCheckedAt": "2026-10-30T05:16:37.061204+00:00",
+      "files": [
+        {
+          "snapshotKey": "magic/scroll-based-velocity",
+          "local": "magic/scroll-based-velocity.tsx.source",
+          "sha256": "17cebe769a2337587bcb0e8e5d3ebd71f5b7ffc27ad1f6f59a8971f5d277b844"
+        }
+      ]
+    },
+    {
+      "id": "animata",
+      "repository": "https://github.com/codse/animata",
+      "license": "MIT",
+      "archiveRef": "25c27e5a874c60a56dcc1609df3b2c4f5f8456f8",
+      "archiveCheckedAt": "2026-10-30T05:17:07.083471+00:00",
+      "files": [
+        {
+          "snapshotKey": "animata/scroll-reveal",
+          "local": "animata/scroll-reveal.tsx.source",
+          "sha256": "695fad7d5b367cdc457164164db00a127f40fccb185f9b26739f015d962b41e9"
+        }
+      ]
+    }
+  ],
+  "adaptations": {
+    "motion-primitives": [
+      "局部容器入场与弹簧进度",
+      "React 19 ref 类型",
+      "减少动态立即呈现"
+    ],
+    "magic": [
+      "局部容器速度",
+      "隐藏、暂停与减少动态停止帧订阅",
+      "方向实时更新",
+      "帧间隔限制与尺寸副本测量"
+    ],
+    "animata": [
+      "中文分词",
+      "统一滚动距离",
+      "单一局部容器与 sticky 阅读层"
+    ]
+  }
+}

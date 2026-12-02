@@ -1,0 +1,866 @@
+[
+  {
+    "id": "heart",
+    "label": "收藏",
+    "group": "常用",
+    "aliases": "heart favorite like 喜欢",
+    "names": {
+      "phosphor": [
+        "Heart",
+        "Heart"
+      ],
+      "lucide": [
+        "Heart",
+        "Heart"
+      ],
+      "tabler": [
+        "IconHeart",
+        "IconHeartFilled"
+      ],
+      "remix": [
+        "RiHeartLine",
+        "RiHeartFill"
+      ]
+    }
+  },
+  {
+    "id": "bell",
+    "label": "通知",
+    "group": "常用",
+    "aliases": "bell notification 提醒",
+    "names": {
+      "phosphor": [
+        "Bell",
+        "Bell"
+      ],
+      "lucide": [
+        "Bell",
+        "Bell"
+      ],
+      "tabler": [
+        "IconBell",
+        "IconBellFilled"
+      ],
+      "remix": [
+        "RiNotification3Line",
+        "RiNotification3Fill"
+      ]
+    }
+  },
+  {
+    "id": "bookmark",
+    "label": "书签",
+    "group": "常用",
+    "aliases": "bookmark 保存",
+    "names": {
+      "phosphor": [
+        "BookmarkSimple",
+        "BookmarkSimple"
+      ],
+      "lucide": [
+        "Bookmark",
+        "Bookmark"
+      ],
+      "tabler": [
+        "IconBookmark",
+        "IconBookmarkFilled"
+      ],
+      "remix": [
+        "RiBookmarkLine",
+        "RiBookmarkFill"
+      ]
+    }
+  },
+  {
+    "id": "search",
+    "label": "搜索",
+    "group": "常用",
+    "aliases": "search 查找",
+    "names": {
+      "phosphor": [
+        "MagnifyingGlass",
+        "MagnifyingGlass"
+      ],
+      "lucide": [
+        "Search",
+        "Search"
+      ],
+      "tabler": [
+        "IconSearch",
+        "IconSearchFilled"
+      ],
+      "remix": [
+        "RiSearchLine",
+        "RiSearchFill"
+      ]
+    }
+  },
+  {
+    "id": "home",
+    "label": "首页",
+    "group": "常用",
+    "aliases": "home 主页",
+    "names": {
+      "phosphor": [
+        "House",
+        "House"
+      ],
+      "lucide": [
+        "House",
+        "House"
+      ],
+      "tabler": [
+        "IconHome",
+        "IconHomeFilled"
+      ],
+      "remix": [
+        "RiHomeLine",
+        "RiHomeFill"
+      ]
+    }
+  },
+  {
+    "id": "calendar",
+    "label": "日历",
+    "group": "常用",
+    "aliases": "calendar 日期",
+    "names": {
+      "phosphor": [
+        "CalendarBlank",
+        "CalendarBlank"
+      ],
+      "lucide": [
+        "Calendar",
+        "Calendar"
+      ],
+      "tabler": [
+        "IconCalendar",
+        "IconCalendarFilled"
+      ],
+      "remix": [
+        "RiCalendarLine",
+        "RiCalendarFill"
+      ]
+    }
+  },
+  {
+    "id": "folder",
+    "label": "文件夹",
+    "group": "文件",
+    "aliases": "folder 文件",
+    "names": {
+      "phosphor": [
+        "Folder",
+        "Folder"
+      ],
+      "lucide": [
+        "Folder",
+        "Folder"
+      ],
+      "tabler": [
+        "IconFolder",
+        "IconFolderFilled"
+      ],
+      "remix": [
+        "RiFolderLine",
+        "RiFolderFill"
+      ]
+    }
+  },
+  {
+    "id": "user",
+    "label": "成员",
+    "group": "协作",
+    "aliases": "user 用户",
+    "names": {
+      "phosphor": [
+        "User",
+        "User"
+      ],
+      "lucide": [
+        "User",
+        "User"
+      ],
+      "tabler": [
+        "IconUser",
+        "IconUserFilled"
+      ],
+      "remix": [
+        "RiUserLine",
+        "RiUserFill"
+      ]
+    }
+  },
+  {
+    "id": "settings",
+    "label": "设置",
+    "group": "协作",
+    "aliases": "settings 齿轮",
+    "names": {
+      "phosphor": [
+        "GearSix",
+        "GearSix"
+      ],
+      "lucide": [
+        "Settings",
+        "Settings"
+      ],
+      "tabler": [
+        "IconSettings",
+        "IconSettingsFilled"
+      ],
+      "remix": [
+        "RiSettings3Line",
+        "RiSettings3Fill"
+      ]
+    }
+  },
+  {
+    "id": "mail",
+    "label": "邮件",
+    "group": "协作",
+    "aliases": "mail email 邮箱",
+    "names": {
+      "phosphor": [
+        "Envelope",
+        "Envelope"
+      ],
+      "lucide": [
+        "Mail",
+        "Mail"
+      ],
+      "tabler": [
+        "IconMail",
+        "IconMailFilled"
+      ],
+      "remix": [
+        "RiMailLine",
+        "RiMailFill"
+      ]
+    }
+  },
+  {
+    "id": "play",
+    "label": "播放",
+    "group": "媒体",
+    "aliases": "play 视频",
+    "names": {
+      "phosphor": [
+        "Play",
+        "Play"
+      ],
+      "lucide": [
+        "Play",
+        "Play"
+      ],
+      "tabler": [
+        "IconPlayerPlay",
+        "IconPlayerPlayFilled"
+      ],
+      "remix": [
+        "RiPlayLine",
+        "RiPlayFill"
+      ]
+    }
+  },
+  {
+    "id": "download",
+    "label": "下载",
+    "group": "文件",
+    "aliases": "download 下载",
+    "names": {
+      "phosphor": [
+        "DownloadSimple",
+        "DownloadSimple"
+      ],
+      "lucide": [
+        "Download",
+        "Download"
+      ],
+      "tabler": [
+        "IconDownload",
+        "IconDownloadFilled"
+      ],
+      "remix": [
+        "RiDownloadLine",
+        "RiDownloadFill"
+      ]
+    }
+  },
+  {
+    "id": "star",
+    "label": "星标",
+    "group": "常用",
+    "aliases": "star 评分",
+    "names": {
+      "phosphor": [
+        "Star",
+        "Star"
+      ],
+      "lucide": [
+        "Star",
+        "Star"
+      ],
+      "tabler": [
+        "IconStar",
+        "IconStarFilled"
+      ],
+      "remix": [
+        "RiStarLine",
+        "RiStarFill"
+      ]
+    }
+  },
+  {
+    "id": "camera",
+    "label": "拍摄",
+    "group": "媒体",
+    "aliases": "camera 相机",
+    "names": {
+      "phosphor": [
+        "Camera",
+        "Camera"
+      ],
+      "lucide": [
+        "Camera",
+        "Camera"
+      ],
+      "tabler": [
+        "IconCamera",
+        "IconCameraFilled"
+      ],
+      "remix": [
+        "RiCameraLine",
+        "RiCameraFill"
+      ]
+    }
+  },
+  {
+    "id": "image",
+    "label": "图片",
+    "group": "媒体",
+    "aliases": "image photo 图像",
+    "names": {
+      "phosphor": [
+        "Image",
+        "Image"
+      ],
+      "lucide": [
+        "Image",
+        "Image"
+      ],
+      "tabler": [
+        "IconPhoto",
+        "IconPhotoFilled"
+      ],
+      "remix": [
+        "RiImageLine",
+        "RiImageFill"
+      ]
+    }
+  },
+  {
+    "id": "file",
+    "label": "文档",
+    "group": "文件",
+    "aliases": "file document 文档",
+    "names": {
+      "phosphor": [
+        "FileText",
+        "FileText"
+      ],
+      "lucide": [
+        "FileText",
+        "FileText"
+      ],
+      "tabler": [
+        "IconFile",
+        "IconFileFilled"
+      ],
+      "remix": [
+        "RiFileTextLine",
+        "RiFileTextFill"
+      ]
+    }
+  },
+  {
+    "id": "check",
+    "label": "完成",
+    "group": "状态",
+    "aliases": "check success 成功",
+    "names": {
+      "phosphor": [
+        "CheckCircle",
+        "CheckCircle"
+      ],
+      "lucide": [
+        "CircleCheck",
+        "CircleCheck"
+      ],
+      "tabler": [
+        "IconCircleCheck",
+        "IconCircleCheckFilled"
+      ],
+      "remix": [
+        "RiCheckboxCircleLine",
+        "RiCheckboxCircleFill"
+      ]
+    }
+  },
+  {
+    "id": "close",
+    "label": "关闭",
+    "group": "状态",
+    "aliases": "close cancel 取消",
+    "names": {
+      "phosphor": [
+        "XCircle",
+        "XCircle"
+      ],
+      "lucide": [
+        "CircleX",
+        "CircleX"
+      ],
+      "tabler": [
+        "IconCircleX",
+        "IconCircleXFilled"
+      ],
+      "remix": [
+        "RiCloseCircleLine",
+        "RiCloseCircleFill"
+      ]
+    }
+  },
+  {
+    "id": "plus",
+    "label": "添加",
+    "group": "状态",
+    "aliases": "plus add 新建",
+    "names": {
+      "phosphor": [
+        "PlusCircle",
+        "PlusCircle"
+      ],
+      "lucide": [
+        "CirclePlus",
+        "CirclePlus"
+      ],
+      "tabler": [
+        "IconCirclePlus",
+        "IconCirclePlusFilled"
+      ],
+      "remix": [
+        "RiAddCircleLine",
+        "RiAddCircleFill"
+      ]
+    }
+  },
+  {
+    "id": "trash",
+    "label": "删除",
+    "group": "文件",
+    "aliases": "trash delete 移除",
+    "names": {
+      "phosphor": [
+        "Trash",
+        "Trash"
+      ],
+      "lucide": [
+        "Trash2",
+        "Trash2"
+      ],
+      "tabler": [
+        "IconTrash",
+        "IconTrashFilled"
+      ],
+      "remix": [
+        "RiDeleteBinLine",
+        "RiDeleteBinFill"
+      ]
+    }
+  },
+  {
+    "id": "lock",
+    "label": "锁定",
+    "group": "状态",
+    "aliases": "lock 密码",
+    "names": {
+      "phosphor": [
+        "LockSimple",
+        "LockSimple"
+      ],
+      "lucide": [
+        "Lock",
+        "Lock"
+      ],
+      "tabler": [
+        "IconLock",
+        "IconLockFilled"
+      ],
+      "remix": [
+        "RiLockLine",
+        "RiLockFill"
+      ]
+    }
+  },
+  {
+    "id": "shield",
+    "label": "安全",
+    "group": "状态",
+    "aliases": "shield security 保护",
+    "names": {
+      "phosphor": [
+        "ShieldCheck",
+        "ShieldCheck"
+      ],
+      "lucide": [
+        "ShieldCheck",
+        "ShieldCheck"
+      ],
+      "tabler": [
+        "IconShieldCheck",
+        "IconShieldCheckFilled"
+      ],
+      "remix": [
+        "RiShieldCheckLine",
+        "RiShieldCheckFill"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "label": "云端",
+    "group": "文件",
+    "aliases": "cloud sync 同步",
+    "names": {
+      "phosphor": [
+        "Cloud",
+        "Cloud"
+      ],
+      "lucide": [
+        "Cloud",
+        "Cloud"
+      ],
+      "tabler": [
+        "IconCloud",
+        "IconCloudFilled"
+      ],
+      "remix": [
+        "RiCloudLine",
+        "RiCloudFill"
+      ]
+    }
+  },
+  {
+    "id": "pin",
+    "label": "位置",
+    "group": "协作",
+    "aliases": "map location 地点",
+    "names": {
+      "phosphor": [
+        "MapPin",
+        "MapPin"
+      ],
+      "lucide": [
+        "MapPin",
+        "MapPin"
+      ],
+      "tabler": [
+        "IconMapPin",
+        "IconMapPinFilled"
+      ],
+      "remix": [
+        "RiMapPinLine",
+        "RiMapPinFill"
+      ]
+    }
+  },
+  {
+    "id": "cart",
+    "label": "购物车",
+    "group": "交易",
+    "aliases": "cart shopping 购买",
+    "names": {
+      "phosphor": [
+        "ShoppingCart",
+        "ShoppingCart"
+      ],
+      "lucide": [
+        "ShoppingCart",
+        "ShoppingCart"
+      ],
+      "tabler": [
+        "IconShoppingCart",
+        "IconShoppingCartFilled"
+      ],
+      "remix": [
+        "RiShoppingCartLine",
+        "RiShoppingCartFill"
+      ]
+    }
+  },
+  {
+    "id": "card",
+    "label": "支付",
+    "group": "交易",
+    "aliases": "card credit 付款",
+    "names": {
+      "phosphor": [
+        "CreditCard",
+        "CreditCard"
+      ],
+      "lucide": [
+        "CreditCard",
+        "CreditCard"
+      ],
+      "tabler": [
+        "IconCreditCard",
+        "IconCreditCardFilled"
+      ],
+      "remix": [
+        "RiBankCardLine",
+        "RiBankCardFill"
+      ]
+    }
+  },
+  {
+    "id": "wallet",
+    "label": "钱包",
+    "group": "交易",
+    "aliases": "wallet money 余额",
+    "names": {
+      "phosphor": [
+        "Wallet",
+        "Wallet"
+      ],
+      "lucide": [
+        "Wallet",
+        "Wallet"
+      ],
+      "tabler": [
+        "IconWallet",
+        "IconWallet"
+      ],
+      "remix": [
+        "RiWalletLine",
+        "RiWalletFill"
+      ]
+    }
+  },
+  {
+    "id": "chart",
+    "label": "统计",
+    "group": "交易",
+    "aliases": "chart data 图表",
+    "names": {
+      "phosphor": [
+        "ChartBar",
+        "ChartBar"
+      ],
+      "lucide": [
+        "ChartNoAxesCombined",
+        "ChartNoAxesCombined"
+      ],
+      "tabler": [
+        "IconChartBar",
+        "IconChartBar"
+      ],
+      "remix": [
+        "RiBarChartLine",
+        "RiBarChartFill"
+      ]
+    }
+  },
+  {
+    "id": "tag",
+    "label": "标签",
+    "group": "交易",
+    "aliases": "tag category 分类",
+    "names": {
+      "phosphor": [
+        "Tag",
+        "Tag"
+      ],
+      "lucide": [
+        "Tag",
+        "Tag"
+      ],
+      "tabler": [
+        "IconTag",
+        "IconTagFilled"
+      ],
+      "remix": [
+        "RiPriceTag3Line",
+        "RiPriceTag3Fill"
+      ]
+    }
+  },
+  {
+    "id": "gift",
+    "label": "礼物",
+    "group": "交易",
+    "aliases": "gift present 赠礼",
+    "names": {
+      "phosphor": [
+        "Gift",
+        "Gift"
+      ],
+      "lucide": [
+        "Gift",
+        "Gift"
+      ],
+      "tabler": [
+        "IconGift",
+        "IconGiftFilled"
+      ],
+      "remix": [
+        "RiGiftLine",
+        "RiGiftFill"
+      ]
+    }
+  },
+  {
+    "id": "phone",
+    "label": "手机",
+    "group": "媒体",
+    "aliases": "mobile phone 设备",
+    "names": {
+      "phosphor": [
+        "DeviceMobile",
+        "DeviceMobile"
+      ],
+      "lucide": [
+        "Smartphone",
+        "Smartphone"
+      ],
+      "tabler": [
+        "IconDeviceMobile",
+        "IconDeviceMobileFilled"
+      ],
+      "remix": [
+        "RiSmartphoneLine",
+        "RiSmartphoneFill"
+      ]
+    }
+  },
+  {
+    "id": "monitor",
+    "label": "电脑",
+    "group": "媒体",
+    "aliases": "monitor desktop 显示器",
+    "names": {
+      "phosphor": [
+        "Monitor",
+        "Monitor"
+      ],
+      "lucide": [
+        "Monitor",
+        "Monitor"
+      ],
+      "tabler": [
+        "IconDeviceDesktop",
+        "IconDeviceDesktopFilled"
+      ],
+      "remix": [
+        "RiComputerLine",
+        "RiComputerFill"
+      ]
+    }
+  },
+  {
+    "id": "bolt",
+    "label": "快捷",
+    "group": "状态",
+    "aliases": "bolt lightning 闪电",
+    "names": {
+      "phosphor": [
+        "Lightning",
+        "Lightning"
+      ],
+      "lucide": [
+        "Zap",
+        "Zap"
+      ],
+      "tabler": [
+        "IconBolt",
+        "IconBoltFilled"
+      ],
+      "remix": [
+        "RiFlashlightLine",
+        "RiFlashlightFill"
+      ]
+    }
+  },
+  {
+    "id": "moon",
+    "label": "夜间",
+    "group": "协作",
+    "aliases": "moon dark 深色",
+    "names": {
+      "phosphor": [
+        "Moon",
+        "Moon"
+      ],
+      "lucide": [
+        "Moon",
+        "Moon"
+      ],
+      "tabler": [
+        "IconMoon",
+        "IconMoonFilled"
+      ],
+      "remix": [
+        "RiMoonLine",
+        "RiMoonFill"
+      ]
+    }
+  },
+  {
+    "id": "sun",
+    "label": "日间",
+    "group": "协作",
+    "aliases": "sun light 浅色",
+    "names": {
+      "phosphor": [
+        "Sun",
+        "Sun"
+      ],
+      "lucide": [
+        "Sun",
+        "Sun"
+      ],
+      "tabler": [
+        "IconSun",
+        "IconSunFilled"
+      ],
+      "remix": [
+        "RiSunLine",
+        "RiSunFill"
+      ]
+    }
+  },
+  {
+    "id": "pause",
+    "label": "暂停",
+    "group": "媒体",
+    "aliases": "pause stop 停止",
+    "names": {
+      "phosphor": [
+        "Pause",
+        "Pause"
+      ],
+      "lucide": [
+        "Pause",
+        "Pause"
+      ],
+      "tabler": [
+        "IconPlayerPause",
+        "IconPlayerPauseFilled"
+      ],
+      "remix": [
+        "RiPauseLine",
+        "RiPauseFill"
+      ]
+    }
+  }
+]

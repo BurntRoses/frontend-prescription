@@ -1,0 +1,88 @@
+{
+  "exact": {
+    "rdev-glass/refraction-engine": {"id":"glass","kind":"upstream-source"},
+    "codemirror/editorview": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "tiptap/editor-content": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "xyflow/reactflow": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "recharts/areachart": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "recharts/barchart": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "recharts/linechart": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "recharts/piechart": {
+      "id": "collection",
+      "kind": "native-library"
+    },
+    "motion/scroll-animation": {
+      "id": "scroll",
+      "kind": "native-library"
+    },
+    "paper-shaders/god-rays": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/liquid-metal": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/mesh-gradient": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/grain-gradient": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/warp": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/metaballs": {
+      "id": "optical",
+      "kind": "native-library"
+    },
+    "paper-shaders/paper-texture": {
+      "id": "optical",
+      "kind": "native-library"
+    }
+  },
+  "sourceRuns": [
+    "magic/number-ticker",
+    "magic/blur-fade",
+    "motion-primitives/magnetic",
+    "magic/ripple-button",
+    "magic/shimmer-button",
+    "magic/interactive-hover-button"
+  ],
+  "native": {
+    "radix-themes": "themes",
+    "daisyui": "daisy",
+    "shadcn": "registry",
+    "fluid": "fluid",
+    "mantine": "mantine",
+    "antd": "ant",
+    "mui": "material"
+  },
+  "icons": [
+    "phosphor",
+    "lucide",
+    "tabler",
+    "remix"
+  ]
+}

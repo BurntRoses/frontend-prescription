@@ -1,0 +1,25 @@
+.scope{min-height:100vh;width:100%;background:#f8f9fa;color:#212529;color-scheme:light;container-type:inline-size;font-family:var(--mantine-font-family);font-size:16px;line-height:1.55}
+.scope *{box-sizing:border-box}
+.teamShell{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:100vh}
+.workspace{padding:48px 44px;min-width:0}
+.heading{margin-bottom:32px}
+.heading h1{font-size:30px;line-height:1.2;letter-spacing:-.6px;font-weight:650;margin:0}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:24px}
+.toolbar>div:first-child{max-width:320px;flex:1}
+.section{max-width:940px}
+.profileGrid{display:grid;grid-template-columns:260px minmax(0,1fr);gap:32px;align-items:start}
+.profileForm{display:flex;flex-direction:column;gap:24px}
+.contactPage{max-width:1180px;margin:0 auto;padding:56px 36px 32px}
+.contactHeader{margin-bottom:36px}
+.contactHeader h1{font-size:36px;line-height:1.2;font-weight:650;letter-spacing:-.8px;margin:0}
+.contactTabs{max-width:100%}
+.contactTickets{margin-top:32px;padding-top:28px;border-top:1px solid var(--mantine-color-gray-3)}
+.ticketRow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:24px;align-items:center;padding:18px 0;border-bottom:1px solid var(--mantine-color-gray-2)}
+.ticketRow h3{font-size:16px;font-weight:550;margin:0}
+.ticketRow p{font-size:15px;color:var(--mantine-color-gray-6);margin:4px 0 0}
+.ticketStatus{font-variant-numeric:tabular-nums}
+.error{color:var(--mantine-color-red-7);font-size:15px;margin:12px 0}
+.scope[data-reduced-motion] *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+@container (max-width:800px){.teamShell{grid-template-columns:1fr}.workspace{padding:32px 24px}.profileGrid{grid-template-columns:1fr}.profileGrid>div:first-child{max-width:300px}.contactPage{padding:32px 20px}.contactHeader h1{font-size:30px}}
+@container (max-width:460px){.workspace{padding:26px 18px}.toolbar{align-items:stretch;gap:12px}.heading h1{font-size:27px}.ticketRow{grid-template-columns:1fr auto;gap:12px}.ticketRow>button{grid-column:2;grid-row:1 / 3}.ticketStatus{grid-row:2}}
+@media(prefers-reduced-motion:reduce){.scope *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

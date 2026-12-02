@@ -1,0 +1,34 @@
+.table-lab{width:100%;min-width:0;color:inherit;font-variant-numeric:tabular-nums}
+.table-lab .table-main-title{font-size:22px;font-weight:650;line-height:1.25;margin:0}
+.table-lab .table-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;min-height:40px}
+.table-lab .table-toolbar>h2{margin-right:auto}
+.table-lab .table-search{flex:1;min-width:160px;max-width:320px}
+.table-lab .table-scroll{max-height:480px;overflow:auto;scrollbar-width:thin;border:0;border-radius:0}
+.table-lab th,.table-lab td{white-space:nowrap;vertical-align:middle}
+.table-lab .table-name{font-weight:550}
+.table-lab .table-detail{padding:20px 12px;display:grid;gap:16px;white-space:normal}
+.table-lab .table-detail p{margin:0;line-height:1.7}
+.table-lab .table-detail dl{margin:0;display:grid;grid-template-columns:80px 1fr;gap:8px 20px}
+.table-lab .table-detail dt{color:#687078}.table-lab .table-detail dd{margin:0}
+.table-lab .table-numeric{text-align:right;font-variant-numeric:tabular-nums}
+.table-lab .table-result-button{min-width:92px;white-space:nowrap}
+.table-lab .table-feedback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.table-lab .table-filtered-footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.table-lab .table-head-sort{display:flex;gap:8px;align-items:center;font:inherit;font-weight:inherit;width:100%;padding:0;color:inherit}
+.table-lab .table-head-sort:focus-visible{text-underline-offset:5px}
+.table-lab .table-empty{padding:40px 20px;text-align:center}.table-lab .table-empty>div{display:grid;justify-items:center;gap:16px}
+.table-lab .table-edit-form{display:grid;gap:20px}.table-lab .table-edit-actions{display:flex;justify-content:flex-end;gap:12px}
+.table-controls{display:grid;gap:20px}.table-controls>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.table-controls>div>span{color:var(--muted,#687078);font-size:14px}
+.table-project{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;max-width:1440px;min-height:100vh;margin:auto;padding:40px;background:#fff}
+.table-project>main{min-width:0}.table-project>aside{padding-top:4px}.table-project>aside>h1{font-size:20px;margin:0 0 32px}.table-project .choice-group{display:flex;flex-wrap:wrap;gap:6px}
+.table-project .choice-group-option{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:54px;padding:8px 12px;background:#f5f6f4;color:#545d57;border:0;border-radius:8px;font:inherit;cursor:pointer}
+.table-project .choice-group-option[data-state=checked]{background:#e9eee9;color:#26352c}.table-project .choice-group-option:focus-visible{text-underline-offset:5px}.table-project .choice-group-indicator{display:none}
+.component-preview-stage[data-family=table]{align-items:flex-start;background:#fff;padding:32px 24px}.component-preview-stage[data-family=table] .component-live-specimen{max-width:1120px}
+.component-preview-panel[data-table=true] .component-secondary-settings.table-layout-settings{margin-bottom:16px}
+@media(max-width:900px){.table-project{grid-template-columns:minmax(0,1fr);padding:24px;gap:24px}.table-project>aside{border-top:1px solid #e7e9e6;padding-top:24px}}
+@media(prefers-reduced-motion:reduce){.table-lab *{scroll-behavior:auto!important}.table-lab .MuiCollapse-root{transition:none!important}}
+
+.table-lab .table-summary{display:flex;gap:32px;flex-wrap:wrap;padding:8px 0 12px}.table-lab .table-summary>div{display:grid;gap:4px}.table-lab .table-summary strong{font-size:24px;font-weight:600}.table-lab .table-summary span{font-size:14px;color:#687078}.table-lab .table-selection-bar{min-height:36px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}.table-lab .table-selection-bar>span{margin-right:auto}.table-edit-form{display:grid;gap:20px}.table-edit-actions{display:flex;justify-content:flex-end;gap:12px}.table-invoice-items{display:grid;gap:12px}.table-invoice-item{display:grid;grid-template-columns:minmax(120px,1fr) 80px 120px 40px;gap:12px;align-items:start}.table-lab .MuiTableSortLabel-root,.table-lab .table-head-sort{white-space:nowrap}.table-project .choice-group-indicator{display:none}.table-project .choice-group-option{padding-right:12px}
+
+.table-project-reset{margin-top:28px;border:0;background:#eef1ed;color:#2d3931;border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer}.table-project-reset:focus-visible{text-underline-offset:5px}

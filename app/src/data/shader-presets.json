@@ -1,0 +1,949 @@
+{
+  "God Rays": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": -0.55,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "colorBack": "#000000",
+        "colorBloom": "#0000ff",
+        "colors": [
+          "#a600ff6e",
+          "#6200fff0",
+          "#ffffff",
+          "#33fff5"
+        ],
+        "density": 0.3,
+        "spotty": 0.3,
+        "midIntensity": 0.4,
+        "midSize": 0.2,
+        "intensity": 0.8,
+        "bloom": 0.4,
+        "speed": 0.75,
+        "frame": 0
+      }
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "colorBack": "#000000",
+        "colorBloom": "#222288",
+        "colors": [
+          "#ff47d4",
+          "#ff8c00",
+          "#ffffff"
+        ],
+        "density": 0.45,
+        "spotty": 0.15,
+        "midIntensity": 0.4,
+        "midSize": 0.33,
+        "intensity": 0.79,
+        "bloom": 0.4,
+        "speed": 2,
+        "frame": 0
+      }
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0.2,
+        "offsetY": -0.8,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "colorBack": "#000000",
+        "colorBloom": "#eeeeee",
+        "colors": [
+          "#ffffff1f",
+          "#ffffff3d",
+          "#ffffff29"
+        ],
+        "density": 0.41,
+        "spotty": 0.25,
+        "midSize": 0.1,
+        "midIntensity": 0.75,
+        "intensity": 0.79,
+        "bloom": 1,
+        "speed": 0.5,
+        "frame": 0
+      }
+    },
+    {
+      "id": "ether",
+      "name": "Ether",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": -0.6,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "colorBack": "#090f1d",
+        "colorBloom": "#ffffff",
+        "colors": [
+          "#148effa6",
+          "#c4dffebe",
+          "#232a47"
+        ],
+        "density": 0.03,
+        "spotty": 0.77,
+        "midSize": 0.1,
+        "midIntensity": 0.6,
+        "intensity": 0.6,
+        "bloom": 0.6,
+        "speed": 1,
+        "frame": 0
+      }
+    }
+  ],
+  "Liquid Metal": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 0.6,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#AAAAAC",
+        "colorTint": "#ffffff",
+        "distortion": 0.07,
+        "repetition": 2,
+        "shiftRed": 0.3,
+        "shiftBlue": 0.3,
+        "contour": 0.4,
+        "softness": 0.1,
+        "angle": 70,
+        "shape": "diamond"
+      }
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "params": {
+        "fit": "contain",
+        "scale": 0.6,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#000000",
+        "colorTint": "#606060",
+        "softness": 0.45,
+        "repetition": 1.5,
+        "shiftRed": 0,
+        "shiftBlue": 0,
+        "distortion": 0,
+        "contour": 0,
+        "angle": 90,
+        "shape": "diamond"
+      }
+    },
+    {
+      "id": "backdrop",
+      "name": "Backdrop",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#AAAAAC",
+        "colorTint": "#ffffff",
+        "softness": 0.05,
+        "repetition": 1.5,
+        "shiftRed": 0.3,
+        "shiftBlue": 0.3,
+        "distortion": 0.1,
+        "contour": 0.4,
+        "shape": "none",
+        "angle": 90
+      }
+    },
+    {
+      "id": "stripes",
+      "name": "Stripes",
+      "params": {
+        "fit": "contain",
+        "scale": 0.6,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#000000",
+        "colorTint": "#2c5d72",
+        "softness": 0.8,
+        "repetition": 6,
+        "shiftRed": 1,
+        "shiftBlue": -1,
+        "distortion": 0.4,
+        "contour": 0.4,
+        "shape": "circle",
+        "angle": 0
+      }
+    }
+  ],
+  "Mesh Gradient": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colors": [
+          "#e0eaff",
+          "#241d9a",
+          "#f75092",
+          "#9f50d3"
+        ],
+        "distortion": 0.8,
+        "swirl": 0.1,
+        "grainMixer": 0,
+        "grainOverlay": 0
+      }
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 90,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colors": [
+          "#ffffff",
+          "#000000"
+        ],
+        "distortion": 1,
+        "swirl": 0.2,
+        "grainMixer": 0,
+        "grainOverlay": 0
+      }
+    },
+    {
+      "id": "purple",
+      "name": "Purple",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0.6,
+        "frame": 0,
+        "colors": [
+          "#aaa7d7",
+          "#3c2b8e"
+        ],
+        "distortion": 1,
+        "swirl": 1,
+        "grainMixer": 0,
+        "grainOverlay": 0
+      }
+    },
+    {
+      "id": "beach",
+      "name": "Beach",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0.1,
+        "frame": 0,
+        "colors": [
+          "#bcecf6",
+          "#00aaff",
+          "#00f7ff",
+          "#ffd447"
+        ],
+        "distortion": 0.8,
+        "swirl": 0.35,
+        "grainMixer": 0,
+        "grainOverlay": 0
+      }
+    }
+  ],
+  "Grain Gradient": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#000000",
+        "colors": [
+          "#7300ff",
+          "#eba8ff",
+          "#00bfff",
+          "#2a00ff"
+        ],
+        "softness": 0.5,
+        "intensity": 0.5,
+        "noise": 0.25,
+        "shape": "corners"
+      }
+    },
+    {
+      "id": "wave",
+      "name": "Wave",
+      "params": {
+        "fit": "none",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#000a0f",
+        "colors": [
+          "#c4730b",
+          "#bdad5f",
+          "#d8ccc7"
+        ],
+        "softness": 0.7,
+        "intensity": 0.15,
+        "noise": 0.5,
+        "shape": "wave"
+      }
+    },
+    {
+      "id": "dots",
+      "name": "Dots",
+      "params": {
+        "fit": "none",
+        "scale": 0.6,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#0a0000",
+        "colors": [
+          "#6f0000",
+          "#0080ff",
+          "#f2ebc9",
+          "#33cc33"
+        ],
+        "softness": 1,
+        "intensity": 1,
+        "noise": 0.7,
+        "shape": "dots"
+      }
+    },
+    {
+      "id": "truchet",
+      "name": "Truchet",
+      "params": {
+        "fit": "none",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#0a0000",
+        "colors": [
+          "#6f2200",
+          "#eabb7c",
+          "#39b523"
+        ],
+        "softness": 0,
+        "intensity": 0.2,
+        "noise": 1,
+        "shape": "truchet"
+      }
+    },
+    {
+      "id": "ripple",
+      "name": "Ripple",
+      "params": {
+        "fit": "contain",
+        "scale": 0.5,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#140a00",
+        "colors": [
+          "#6f2d00",
+          "#88ddae",
+          "#2c0b1d"
+        ],
+        "softness": 0.5,
+        "intensity": 0.5,
+        "noise": 0.5,
+        "shape": "ripple"
+      }
+    },
+    {
+      "id": "blob",
+      "name": "Blob",
+      "params": {
+        "fit": "contain",
+        "scale": 1.3,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#0f0e18",
+        "colors": [
+          "#3e6172",
+          "#a49b74",
+          "#568c50"
+        ],
+        "softness": 0,
+        "intensity": 0.15,
+        "noise": 0.5,
+        "shape": "blob"
+      }
+    }
+  ],
+  "Warp": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "none",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colors": [
+          "#121212",
+          "#9470ff",
+          "#121212",
+          "#8838ff"
+        ],
+        "proportion": 0.45,
+        "softness": 1,
+        "distortion": 0.25,
+        "swirl": 0.8,
+        "swirlIterations": 10,
+        "shapeScale": 0.1,
+        "shape": "checks"
+      }
+    },
+    {
+      "id": "cauldron-pot",
+      "name": "Cauldron Pot",
+      "params": {
+        "fit": "none",
+        "scale": 0.9,
+        "rotation": 160,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 10,
+        "frame": 0,
+        "colors": [
+          "#a7e58b",
+          "#324472",
+          "#0a180d"
+        ],
+        "proportion": 0.64,
+        "softness": 1.5,
+        "distortion": 0.2,
+        "swirl": 0.86,
+        "swirlIterations": 7,
+        "shapeScale": 0.6,
+        "shape": "edge"
+      }
+    },
+    {
+      "id": "live-ink",
+      "name": "Live Ink",
+      "params": {
+        "fit": "none",
+        "scale": 1.2,
+        "rotation": 44,
+        "offsetX": 0,
+        "offsetY": -0.3,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 2.5,
+        "frame": 0,
+        "colors": [
+          "#111314",
+          "#9faeab",
+          "#f3fee7",
+          "#f3fee7"
+        ],
+        "proportion": 0.05,
+        "softness": 0,
+        "distortion": 0.25,
+        "swirl": 0.8,
+        "swirlIterations": 10,
+        "shapeScale": 0.28,
+        "shape": "checks"
+      }
+    },
+    {
+      "id": "kelp",
+      "name": "Kelp",
+      "params": {
+        "fit": "none",
+        "scale": 0.8,
+        "rotation": 50,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 20,
+        "frame": 0,
+        "colors": [
+          "#dbff8f",
+          "#404f3e",
+          "#091316"
+        ],
+        "proportion": 0.67,
+        "softness": 0,
+        "distortion": 0,
+        "swirl": 0.2,
+        "swirlIterations": 3,
+        "shapeScale": 1,
+        "shape": "stripes"
+      }
+    },
+    {
+      "id": "nectar",
+      "name": "Nectar",
+      "params": {
+        "fit": "none",
+        "scale": 2,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0.6,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 4.2,
+        "frame": 0,
+        "colors": [
+          "#151310",
+          "#d3a86b",
+          "#f0edea"
+        ],
+        "proportion": 0.24,
+        "softness": 1,
+        "distortion": 0.21,
+        "swirl": 0.57,
+        "swirlIterations": 10,
+        "shapeScale": 0.75,
+        "shape": "edge"
+      }
+    },
+    {
+      "id": "passion",
+      "name": "Passion",
+      "params": {
+        "fit": "none",
+        "scale": 2.5,
+        "rotation": 1.35,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 3,
+        "frame": 0,
+        "colors": [
+          "#3b1515",
+          "#954751",
+          "#ffc085"
+        ],
+        "proportion": 0.5,
+        "softness": 1,
+        "distortion": 0.09,
+        "swirl": 0.9,
+        "swirlIterations": 6,
+        "shapeScale": 0.25,
+        "shape": "checks"
+      }
+    }
+  ],
+  "Metaballs": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colorBack": "#000000",
+        "colors": [
+          "#6e33cc",
+          "#ff5500",
+          "#ffc105",
+          "#ffc800",
+          "#f585ff"
+        ],
+        "count": 10,
+        "size": 0.83
+      }
+    },
+    {
+      "id": "ink-drops",
+      "name": "Ink Drops",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 2,
+        "frame": 0,
+        "colorBack": "#ffffff00",
+        "colors": [
+          "#000000"
+        ],
+        "count": 18,
+        "size": 0.1
+      }
+    },
+    {
+      "id": "solar",
+      "name": "Solar",
+      "params": {
+        "fit": "contain",
+        "scale": 1,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 1,
+        "frame": 0,
+        "colors": [
+          "#ffc800",
+          "#ff5500",
+          "#ffc105"
+        ],
+        "colorBack": "#102f84",
+        "count": 7,
+        "size": 0.75
+      }
+    },
+    {
+      "id": "background",
+      "name": "Background",
+      "params": {
+        "fit": "contain",
+        "scale": 4,
+        "rotation": 0,
+        "offsetX": -0.3,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0.5,
+        "frame": 0,
+        "colors": [
+          "#ae00ff",
+          "#00ff95",
+          "#ffc105"
+        ],
+        "colorBack": "#2a273f",
+        "count": 13,
+        "size": 0.81
+      }
+    }
+  ],
+  "Paper Texture": [
+    {
+      "id": "default",
+      "name": "Default",
+      "params": {
+        "fit": "contain",
+        "scale": 0.9,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0,
+        "frame": 0,
+        "colorBack": "#d3d2ab",
+        "colorPaper": "#ffffff",
+        "colorShadow": "#cccccc",
+        "blending": 1,
+        "distortion": 0.75,
+        "clip": false,
+        "angle": 300,
+        "seed": 4,
+        "roughness": 0.4,
+        "roughnessSize": 0.5,
+        "roughnessRows": 0,
+        "fiber": 0.4,
+        "fiberSize": 0.5,
+        "folds": 0.5,
+        "foldSizeX": 1,
+        "foldSizeY": 1,
+        "foldOffsetX": 0,
+        "foldOffsetY": 0,
+        "wrinkles": 1,
+        "wrinkleSize": 0.65,
+        "crumples": 0,
+        "crumpleCount": 6,
+        "drops": 0.4
+      }
+    },
+    {
+      "id": "spread",
+      "name": "Spread",
+      "params": {
+        "fit": "contain",
+        "scale": 0.9,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0,
+        "frame": 0,
+        "colorBack": "#ffffff00",
+        "colorPaper": "#ffffffb5",
+        "colorShadow": "#b3b3b3",
+        "blending": 1,
+        "distortion": -0.3,
+        "clip": true,
+        "angle": 236,
+        "seed": 613,
+        "roughness": 0.15,
+        "roughnessSize": 0.25,
+        "roughnessRows": 0,
+        "fiber": 0.5,
+        "fiberSize": 0.5,
+        "folds": 1,
+        "foldSizeX": 0.4,
+        "foldSizeY": 0.89,
+        "foldOffsetX": 0,
+        "foldOffsetY": 0,
+        "wrinkles": 0,
+        "wrinkleSize": 0.65,
+        "crumples": 0,
+        "crumpleCount": 9,
+        "drops": 0
+      }
+    },
+    {
+      "id": "creased",
+      "name": "Creased",
+      "params": {
+        "fit": "contain",
+        "scale": 0.9,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0,
+        "frame": 0,
+        "colorBack": "#d3d2ab",
+        "colorPaper": "#ffffff",
+        "colorShadow": "#b3b3b3",
+        "blending": 1,
+        "distortion": -0.5,
+        "clip": false,
+        "angle": 60,
+        "seed": 49,
+        "roughness": 0.4,
+        "roughnessSize": 0.25,
+        "roughnessRows": 0,
+        "fiber": 0.4,
+        "fiberSize": 0.5,
+        "folds": 0,
+        "foldSizeX": 0.6,
+        "foldSizeY": 0.89,
+        "foldOffsetX": 0.59,
+        "foldOffsetY": 1,
+        "wrinkles": 0,
+        "wrinkleSize": 0.65,
+        "crumples": 1,
+        "crumpleCount": 4,
+        "drops": 0
+      }
+    },
+    {
+      "id": "flat",
+      "name": "Flat",
+      "params": {
+        "fit": "contain",
+        "scale": 0.9,
+        "rotation": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "originX": 0.5,
+        "originY": 0.5,
+        "worldWidth": 0,
+        "worldHeight": 0,
+        "speed": 0,
+        "frame": 0,
+        "colorBack": "#d4cdab",
+        "colorPaper": "#ffffffa8",
+        "colorShadow": "#b3b3b3",
+        "blending": 1,
+        "distortion": 0,
+        "clip": false,
+        "angle": 0,
+        "seed": 455,
+        "roughness": 1,
+        "roughnessSize": 0.5,
+        "roughnessRows": 0.6,
+        "fiber": 0.7,
+        "fiberSize": 1,
+        "folds": 0,
+        "foldSizeX": 0,
+        "foldSizeY": 0.44,
+        "foldOffsetX": 0,
+        "foldOffsetY": 0,
+        "wrinkles": 0,
+        "wrinkleSize": 0,
+        "crumples": 0,
+        "crumpleCount": 6,
+        "drops": 0.2
+      }
+    }
+  ]
+}

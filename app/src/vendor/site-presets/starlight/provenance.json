@@ -1,0 +1,128 @@
+{
+  "schema": "frontend-prescription/website-source-v1",
+  "id": "starlight",
+  "directory": "starlight-starter",
+  "repository": "https://github.com/withastro/starlight",
+  "commit": "6c9ca431629bbd37d969876f5f4281b5f5a34d38",
+  "originalPath": "examples/basics",
+  "license": "MIT",
+  "changes": [
+    "提取官方 basics 独立项目",
+    "发布包版本固定为 0.42.8",
+    "保留仓库 MIT 许可",
+    "声明 pnpm 原生构建依赖"
+  ],
+  "licenseFile": "LICENSE",
+  "files": [
+    {
+      "path": ".gitignore",
+      "originalPath": "examples/basics/.gitignore",
+      "sha256": "aed4acb5efe62ec7d514fbdfcdb4227c7904d6c4ad17be6157c4c453cdab9578",
+      "originalSha256": "aed4acb5efe62ec7d514fbdfcdb4227c7904d6c4ad17be6157c4c453cdab9578",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "LICENSE",
+      "originalPath": "LICENSE",
+      "sha256": "a0ee39c239b80f632b663fc02a44893be6c8489815a776e231a2fff17c12ef42",
+      "originalSha256": "a0ee39c239b80f632b663fc02a44893be6c8489815a776e231a2fff17c12ef42",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "README.md",
+      "originalPath": "examples/basics/README.md",
+      "sha256": "b0749e6e0bcbdea14653cf8139c62822e3957b2f80e206ec504aeada35cba505",
+      "originalSha256": "b0749e6e0bcbdea14653cf8139c62822e3957b2f80e206ec504aeada35cba505",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "astro.config.mjs",
+      "originalPath": "examples/basics/astro.config.mjs",
+      "sha256": "5f8316e7f3d0f4b9f957d74bda44f2d81383301b898ad1f036bcc0dfbb503785",
+      "originalSha256": "5f8316e7f3d0f4b9f957d74bda44f2d81383301b898ad1f036bcc0dfbb503785",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "package.json",
+      "originalPath": "examples/basics/package.json",
+      "sha256": "a58fade82239d2885955ba56384cda98acecb4daa6644c51ee9fed3d4cbee1e5",
+      "originalSha256": "62cfb638b661d027f2986c7fd08cdd4560420927f54659e45147fe414af2307b",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "21f668e251e9568a0d24f2b07b369d302a9c056405febf52aee374fcb144fe6f",
+      "modified": false,
+      "added": true
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "344cdcceb49048a6369c8ef5c1ed26c8ed8c2fe4ba537da95c39f544c1b4f4ce",
+      "modified": false,
+      "added": true
+    },
+    {
+      "path": "public/favicon.svg",
+      "originalPath": "examples/basics/public/favicon.svg",
+      "sha256": "be2b36f0928e1d7f3b57f5dcbb3e726b707ce95b6a6570abaa9322fc3765b09c",
+      "originalSha256": "be2b36f0928e1d7f3b57f5dcbb3e726b707ce95b6a6570abaa9322fc3765b09c",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/houston.webp",
+      "originalPath": "examples/basics/src/assets/houston.webp",
+      "sha256": "1bcfcd2abfb0d8abd362df7eabc56b775a1cc62ab27fa1a4f973822d3dfb5240",
+      "originalSha256": "1bcfcd2abfb0d8abd362df7eabc56b775a1cc62ab27fa1a4f973822d3dfb5240",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/content/docs/guides/example.md",
+      "originalPath": "examples/basics/src/content/docs/guides/example.md",
+      "sha256": "515d9abd750ee638417af4bd384e0da8a506fb0b8dfe495c0d7bfc4ea7bb71e0",
+      "originalSha256": "515d9abd750ee638417af4bd384e0da8a506fb0b8dfe495c0d7bfc4ea7bb71e0",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/content/docs/index.mdx",
+      "originalPath": "examples/basics/src/content/docs/index.mdx",
+      "sha256": "893cf90c89201a3e9125a8b26aef80fa07b228143c605aa8006d74583dd24d10",
+      "originalSha256": "893cf90c89201a3e9125a8b26aef80fa07b228143c605aa8006d74583dd24d10",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/content/docs/reference/example.md",
+      "originalPath": "examples/basics/src/content/docs/reference/example.md",
+      "sha256": "f8934524ab1ed892e08c8b462c9965554a04f04634ea3992de134a2d0027b162",
+      "originalSha256": "f8934524ab1ed892e08c8b462c9965554a04f04634ea3992de134a2d0027b162",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/content.config.ts",
+      "originalPath": "examples/basics/src/content.config.ts",
+      "sha256": "219d8b0c1870d43ba4e59fa712d262acb61e93101a8234ef75224d026c8ccba1",
+      "originalSha256": "219d8b0c1870d43ba4e59fa712d262acb61e93101a8234ef75224d026c8ccba1",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "tsconfig.json",
+      "originalPath": "examples/basics/tsconfig.json",
+      "sha256": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9",
+      "originalSha256": "b5b0a5b04a14cddd7713c5e1c82e86c79c17c2f86b170e26e9b170b3d5e01cd9",
+      "modified": false,
+      "added": false
+    }
+  ],
+  "media": [],
+  "archiveSha256": "4e570131b57dfea23dc7e2446bd79dbda29ff06ab3489952f135e2c83e0a910c"
+}

@@ -1,0 +1,314 @@
+/* Capture workbench colours outside the specimen, whose theme uses --muted and --accent for backgrounds. */
+.button-workbench, .button-flow-entry, .component-preview-stage {
+  --btn-muted-ink: var(--muted, #606d63);
+  --btn-view-ink: var(--accent, #376447);
+  --btn-view-surface: var(--accent-soft, #ddebdc);
+}
+
+/* The catalogue skin is shared by the swatches and live examples. Keep the
+   primitive's stationary hit target separate from its one painted surface. */
+.designed-button-hit[data-slot=button] {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  box-sizing: border-box;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  inline-size: auto;
+  block-size: auto;
+  max-inline-size: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  box-shadow: none;
+  font: inherit;
+  vertical-align: middle;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+/* The upstream hover utility otherwise paints the stationary hit target behind the face. */
+.upstream-shadcn button.designed-button-hit[data-slot=button] { background-color: transparent; }
+.designed-button-hit[data-slot=button]:focus-visible { outline: none; box-shadow: none; }
+.designed-button-hit[data-slot=button]:disabled { cursor: default; opacity: 1; }
+.designed-button-hit[aria-busy=true] { cursor: progress; }
+
+.designed-button-surface {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  block-size: var(--btn-height);
+  min-inline-size: var(--btn-height);
+  max-inline-size: 100%;
+  padding-inline: var(--btn-padding);
+  border: 1px solid transparent;
+  border-radius: var(--btn-radius);
+  background: transparent;
+  color: var(--btn-ink);
+  box-shadow: var(--btn-shadow, none);
+  font: 500 14px/1.25 -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  letter-spacing: normal;
+  white-space: nowrap;
+  vertical-align: middle;
+  transition: transform var(--btn-duration, 140ms) var(--btn-ease, ease-out), background-color 140ms, filter 140ms;
+}
+.designed-button-surface[data-mini] { pointer-events: none; font-size: 12px; }
+.designed-button-content {
+  grid-area: 1/1;
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  min-inline-size: 0;
+}
+.designed-button-content svg { display: block; flex: none; inline-size: 16px; block-size: 16px; }
+.designed-button-surface[data-mini] svg { inline-size: 12px; block-size: 12px; }
+.designed-button-measure { visibility: hidden; pointer-events: none; }
+.designed-button-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.designed-button-surface[data-content=trailing] .designed-button-content { flex-direction: row-reverse; }
+.designed-button-surface[data-shape=wide] { inline-size: 180px; }
+.designed-button-surface[data-mini][data-shape=wide] { inline-size: 76px; }
+.designed-button-surface[data-shape=tile] { inline-size: 64px; block-size: 64px; padding: 2px; }
+.designed-button-surface[data-mini][data-shape=tile] { inline-size: 44px; block-size: 44px; }
+.designed-button-surface[data-shape=tile] .designed-button-content { flex-direction: column; gap: 2px; }
+.designed-button-surface[data-content=icon][data-shape=auto] { inline-size: var(--btn-height); padding: 0; }
+
+.designed-button-surface[data-emphasis=solid] { background-color: var(--btn-color); color: var(--btn-solid-ink); }
+.designed-button-surface[data-emphasis=soft] { background-color: color-mix(in srgb, var(--btn-color) 14%, var(--surface, white)); }
+.designed-button-surface[data-emphasis=outline][data-border=auto],
+.designed-button-surface:is([data-border=fine],[data-border=strong],[data-border=dashed]) {
+  border-color: color-mix(in srgb, var(--btn-border-ink) 75%, transparent);
+}
+.designed-button-surface[data-border=strong] { border-width: 2px; }
+.designed-button-surface[data-border=dashed] { border-style: dashed; }
+/* On an unfilled or pale face the tinted shoulder of a reflection is visible
+   even on white. The ink token follows both the button colour and theme. */
+.designed-button-surface:is([data-emphasis=soft], [data-emphasis=outline], [data-emphasis=ghost]) {
+  --btn-reflection: var(--btn-ink);
+  --btn-coat: var(--btn-ink);
+}
+.designed-button-surface[data-surface=gloss] {
+  background-image: linear-gradient(180deg, #ffffff59, #ffffff0a 47%, color-mix(in srgb, var(--btn-coat, black) 16%, transparent) 51%, color-mix(in srgb, var(--btn-coat, black) 4%, transparent));
+}
+.designed-button-surface[data-surface=satin] {
+  background-image: linear-gradient(115deg, color-mix(in srgb, var(--btn-coat, white) 18%, transparent), transparent 46%, #ffffff18 61%, color-mix(in srgb, var(--btn-coat, black) 10%, transparent));
+}
+.designed-button-surface[data-shadow=contact] { --btn-shadow: 0 2px 3px #14251c22, 0 1px 1px #14251c19; }
+.designed-button-surface[data-shadow=raised] { --btn-shadow: 0 6px 12px -2px #14251c3b, 0 2px 3px #14251c1c; }
+.appearance-dark .designed-button-surface[data-shadow=contact] { --btn-shadow: 0 2px 3px #0006, 0 1px 1px #0004; }
+.appearance-dark .designed-button-surface[data-shadow=raised] { --btn-shadow: 0 6px 12px -2px #000a, 0 2px 3px #0007; }
+.designed-button-surface::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+.designed-button-surface[data-light=edge]::before {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--btn-reflection, white) 52%, transparent), transparent 3px);
+}
+.designed-button-surface[data-light=pointer]::before {
+  background: radial-gradient(ellipse 76% 125% at var(--btn-x, 50%) var(--btn-y, 30%), color-mix(in srgb, var(--btn-reflection, white) 25%, transparent), transparent 75%);
+  opacity: 0;
+}
+.designed-button-surface[data-light=sweep] {
+  --btn-sweep: linear-gradient(112deg, transparent 24%, color-mix(in srgb, var(--btn-reflection, white) 26%, transparent) 46%, #ffffff5c 54%, transparent 73%);
+}
+.designed-button-surface[data-light=sweep]::before { background: var(--btn-sweep); transform: translateX(-120%); }
+.designed-button-surface[data-motion=spring] { --btn-duration: 240ms; --btn-ease: cubic-bezier(.22,1.5,.42,1); --btn-press: scale(.94); }
+.designed-button-surface[data-motion=lift] { --btn-hover: translateY(-3px); --btn-press: scale(.98); }
+.designed-button-surface[data-motion=precise] { --btn-press: translateY(1px); }
+
+@media (hover: hover) {
+  .designed-button-hit:where(:enabled:not([aria-busy=true]):hover) > .designed-button-surface:where(:not([data-input=touch])) {
+    filter: brightness(1.06);
+    transform: var(--btn-hover, none);
+  }
+  .designed-button-hit:where(:enabled:not([aria-busy=true]):hover) > .designed-button-surface:is([data-emphasis=ghost],[data-emphasis=outline]):where(:not([data-input=touch],[data-selected=true],[data-state=error])) { background-color: color-mix(in srgb, var(--btn-color) 9%, transparent); }
+}
+.designed-button-surface[data-state=hover] { filter: brightness(1.06); transform: var(--btn-hover, none); }
+.designed-button-surface[data-state=hover]:is([data-emphasis=ghost],[data-emphasis=outline]) { background-color: color-mix(in srgb, var(--btn-color) 9%, transparent); }
+.designed-button-surface[data-state=hover][data-light=sweep]:not([data-mini])::before { transform: translateX(0); }
+.designed-button-hit:enabled:not([aria-busy=true]) > .designed-button-surface[data-light=pointer][data-pointer-lit]:not([data-reduced=true])::before,
+.designed-button-surface[data-state=hover][data-light=pointer]::before { opacity: 1; }
+.designed-button-hit:enabled:not([aria-busy=true]):active > .designed-button-surface,
+.designed-button-surface[data-state=pressed] {
+  transform: var(--btn-press, none);
+  filter: brightness(.89);
+}
+.designed-button-hit:where(:enabled:not([aria-busy=true]):active) > .designed-button-surface:is([data-emphasis=outline],[data-emphasis=ghost]):where(:not([data-selected=true],[data-state=error])),
+.designed-button-surface[data-state=pressed]:is([data-emphasis=outline],[data-emphasis=ghost]) { background-color: color-mix(in srgb, var(--btn-color) 16%, transparent); }
+.designed-button-hit:focus-visible > .designed-button-surface::after,
+.designed-button-surface[data-state=focus]::after {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 2px solid currentColor;
+  border-radius: max(0px, calc(var(--btn-radius) - 3px));
+  pointer-events: none;
+}
+.designed-button-surface[data-selected=true] { color: var(--btn-ink); background-color: color-mix(in srgb, var(--btn-color) 19%, var(--surface,white)); }
+.designed-button-surface[data-state=error] { color: color-mix(in srgb, #b63b37 45%, var(--ink,#28332e)); background-color: color-mix(in srgb, #d94339 12%, var(--surface,white)); }
+.designed-button-hit:disabled .designed-button-surface, .designed-button-surface[data-state=disabled] { opacity: .44; }
+.designed-button-content:not(.designed-button-measure) .designed-button-spin { animation: designed-button-spin 800ms linear infinite; }
+@keyframes designed-button-spin { to { transform: rotate(360deg); } }
+.designed-button-ripple { position: absolute; width: 24px; height: 24px; margin: -12px; border-radius: 50%; background: currentColor; pointer-events: none; }
+.button-state-ripple { left: 50%; top: 50%; transform: scale(1.8); opacity: .18; }
+
+/* The editor can be resized independently of the window and its directory. */
+.button-workbench .asset-flow-panel { container: button-options / inline-size; }
+.button-axis-row { display: grid; align-items: start; gap: 8px; min-width: 0; }
+.button-axis-row h4 { margin: 0; color: var(--ink); font-size: 14px; font-weight: 500; line-height: 20px; }
+.studio-app .button-workbench .button-flow-choices.choice-group {
+  display: grid;
+  grid-template-columns: repeat(var(--button-columns, 2), minmax(0, 176px));
+  gap: 8px;
+  min-width: 0;
+}
+@container button-options (max-width: 203px) {
+  .button-flow-choices { --button-columns: 1; }
+}
+@container button-options (min-width: 326px) {
+  .button-flow-choices:has(> :nth-child(3)) { --button-columns: 3; }
+  .button-flow-choices:has(> :nth-child(4):last-child) { --button-columns: 2; }
+}
+@container button-options (min-width: 436px) {
+  .button-flow-choices:has(> :nth-child(4):last-child) { --button-columns: 4; }
+}
+@container button-options (min-width: 548px) {
+  .button-flow-choices:has(> :nth-child(5):last-child) { --button-columns: 5; }
+}
+@container button-options (min-width: 672px) {
+  .button-flow-starts:has(> :nth-child(6):last-child) { --button-columns: 6; }
+}
+@container button-options (min-width: 752px) {
+  .button-axis-row { grid-template-columns: 48px minmax(0,1fr); gap: 12px; }
+  .button-axis-row h4 { margin-block-start: 8px; }
+}
+.studio-app .button-workbench .button-flow-choices .choice-group-option {
+  display: grid;
+  position: relative;
+  grid-template-columns: minmax(0,1fr) 14px;
+  grid-template-rows: minmax(20px,auto) minmax(38px,auto);
+  align-content: center;
+  gap: 6px 4px;
+  height: auto;
+  min-height: 78px;
+  padding: 8px 7px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  box-shadow: none;
+}
+.studio-app .button-workbench .button-flow-choices .choice-group-label { grid-area: 1/1; justify-self: start; min-width: 0; white-space: normal; overflow-wrap: anywhere; font-size: 14px; line-height: 20px; color: var(--ink); }
+.studio-app .button-workbench .button-flow-choices .choice-group-indicator { grid-area: 1/2; position: static; width: 14px; height: 20px; opacity: 0; visibility: hidden; }
+.studio-app .button-workbench .button-flow-choices [aria-checked=true] .choice-group-indicator { opacity: 1; visibility: visible; }
+.button-workbench .button-option-preview { position: absolute; inset: 11px 7px auto auto; color: var(--muted); pointer-events: none; }
+.studio-app .button-workbench .button-flow-choices .choice-group-visual { grid-area: 2/1/3/3; position:static; display: grid; place-items: center; min-height: 40px; min-width: 0; }
+.studio-app .button-workbench .button-flow-choices .choice-group-option:has(.button-option-preview) { background:var(--surface-2); }
+@media (hover:hover) {
+  .studio-app .button-workbench .button-flow-choices .choice-group-option[aria-checked=false]:not(:has(.button-option-preview)):hover { background:color-mix(in srgb,var(--surface-2) 65%,var(--surface)); }
+}
+.studio-app .button-workbench .button-flow-choices .choice-group-option[aria-checked=true] { color:var(--accent); background:var(--accent-soft); }
+.studio-app .button-workbench .button-flow-choices .choice-group-option[aria-checked=true] .choice-group-label { color:inherit; }
+.studio-app .button-workbench .button-flow-choices .choice-group-option:focus-visible { box-shadow:inset 0 0 0 2px var(--ink); }
+.button-flow-entry { display: grid; grid-template-columns: minmax(0,1fr) 15px; grid-template-rows: 20px 40px; align-items: center; gap: 4px 8px; width: min(176px,100%); min-height: 80px; padding: 8px; border: 0; border-radius: 8px; background: var(--surface); color: var(--ink); text-align: left; font: inherit; font-size: 14px; line-height: 20px; }
+.button-flow-entry-visual { grid-area: 2/1/3/3; display: grid; place-items: center; }
+.button-flow-entry:is(:hover,:focus-visible) { background: var(--surface-2); }
+
+/* Representative stills use the actual button face. Play each sample once on inspection. */
+.designed-button-surface[data-demo=feedback] .designed-button-spin { animation: none; }
+.designed-button-surface[data-demo=feedback][data-playing] > .designed-button-content:not(.designed-button-measure) .designed-button-spin { animation: designed-button-spin 760ms linear 1; }
+.designed-button-surface[data-demo=light][data-light=pointer]::before { opacity: 1; }
+.designed-button-surface[data-demo=light][data-light=sweep]::before { display: none; }
+.designed-button-sweep, .button-swatch-sweep { position: absolute; inset: 0; border-radius: inherit; background: var(--btn-sweep); transform: translateX(-15%); pointer-events: none; }
+.designed-button-sweep { animation: button-swatch-sweep 600ms ease-out both paused; }
+[data-playing] > .button-swatch-sweep { animation: button-swatch-sweep 600ms ease-out both; }
+@keyframes button-swatch-sweep { from { transform: translateX(-120%); } to { transform: translateX(120%); } }
+.button-swatch-ripple { left: var(--btn-x, 50%); top: var(--btn-y, 50%); opacity: .18; }
+[data-playing] > .button-swatch-ripple { animation: button-swatch-ripple 650ms cubic-bezier(.16,1,.3,1) both; }
+@keyframes button-swatch-ripple { from { transform: scale(0); opacity: .26; } to { transform: scale(8); opacity: 0; } }
+.designed-button-surface[data-reduced=true], .designed-button-surface[data-reduced=true] *, .designed-button-surface[data-reduced=true]::before { transform: none !important; animation: none !important; transition: none !important; }
+.designed-button-surface[data-reduced=true][data-light=sweep]::before,
+.designed-button-surface[data-reduced=true] :is(.designed-button-ripple,.button-swatch-sweep,.designed-button-sweep) { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .designed-button-surface, .designed-button-surface *, .designed-button-surface::before { transform: none !important; animation: none !important; transition: none !important; }
+  .designed-button-surface[data-light=sweep]::before, .designed-button-surface :is(.designed-button-ripple,.button-swatch-sweep,.designed-button-sweep) { display: none; }
+}
+/* These controls paint a focus indicator inside the visible surface. */
+@layer prescription-focus {
+  @media (forced-colors: active) {
+    .designed-button-hit[data-slot=button]:focus-visible { outline: none !important; }
+    .studio-app .button-workbench .button-flow-choices .choice-group-option:focus-visible,
+    .button-preview-modes > button:focus-visible { outline: 2px dotted currentColor !important; outline-offset: -4px !important; }
+  }
+}
+@media (forced-colors: active) {
+  .designed-button-surface { border-color: ButtonText; }
+  /* The option owns the highlight. Its sample keeps a legible button face over either row colour. */
+  .button-workbench .choice-group-visual { forced-color-adjust: auto; }
+  .button-workbench .designed-button-surface[data-mini] { color: ButtonText; background-color: ButtonFace; }
+  .designed-button-surface[data-selected=true] {
+    forced-color-adjust: none;
+    color: HighlightText;
+    background: Highlight;
+    border-color: Highlight;
+    box-shadow: none;
+    --btn-focus-ink: HighlightText;
+  }
+  .designed-button-surface[data-selected=true]::before,
+  .designed-button-surface[data-selected=true] > .designed-button-sweep { display: none; }
+  .designed-button-hit:focus-visible > .designed-button-surface::after,
+  .designed-button-surface[data-state=focus]::after { border-color: var(--btn-focus-ink, Highlight); }
+}
+
+.button-system-preview { display: flex; flex-direction: column; align-self: stretch; width: 100%; min-width: 0; max-width: 620px; }
+.button-preview-modes { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px; padding: 12px 0; flex: none; }
+.button-preview-modes > button { background: transparent; color: var(--btn-muted-ink, #58645c); font-family: inherit; font-weight: 500; font-size: 14px; line-height: 1.4; padding: 7px 12px; min-height: 44px; border: 0; border-radius: 7px; box-shadow: none; }
+.button-preview-modes > button { position: relative; isolation: isolate; -webkit-tap-highlight-color: transparent; }
+.button-preview-modes > button[aria-pressed=true] { color: var(--btn-view-ink, #376447); }
+.button-preview-modes .selection-surface { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: var(--btn-view-surface, #ddebdc); pointer-events: none; }
+@media (hover: hover) {
+  .button-preview-modes > button[aria-pressed=false]:hover { background: var(--surface-2, #edf0ec); color: var(--ink, #28332e); }
+}
+@media (forced-colors: active) {
+  .button-preview-modes > button[aria-pressed=true] { forced-color-adjust: none; color: HighlightText; }
+  .button-preview-modes .selection-surface { forced-color-adjust: none; background: Highlight; }
+}
+.button-preview-modes > button:focus-visible,
+.button-workbench .asset-flow-directory:focus-visible,
+.button-flow-entry:focus-visible { box-shadow: inset 0 0 0 2px currentColor; }
+@media (pointer: coarse) {
+  .button-workbench :is(.asset-flow-toolbar button,.asset-flow-tabs button) { min-width: 44px; min-height: 44px; }
+}
+.button-system-canvas { display: flex; justify-content: center; min-width: 0; padding: clamp(24px,6cqw,44px) 0; }
+.button-canvas-states { flex-direction: column; align-items: center; gap: 28px; }
+.button-asset-grid,.button-state-grid,.button-toggle-states { display: grid; width: 100%; gap: 28px 12px; align-content: start; }
+.button-asset-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.button-state-grid { grid-template-columns: repeat(4,minmax(0,1fr)); margin: 0; }
+.button-toggle-states { grid-template-columns: repeat(2,minmax(0,1fr)); max-width: 280px; margin: 0; }
+:is(.button-asset-grid,.button-state-grid,.button-toggle-states) > div { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 0; }
+:is(.button-state-grid,.button-toggle-states) dd { display: grid; place-items: center; min-height: 44px; max-width: 100%; margin: 0; }
+.button-asset-grid > div > span,:is(.button-state-grid,.button-toggle-states) dt,.button-removal-status { color: var(--btn-muted-ink, #59665d); font-size: 14px; line-height: 1.5; }
+.button-removal-status { position: absolute; inset-block-start: 100%; }
+.button-parameter-summary dl {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(130px,100%),1fr));gap:14px 18px;margin:0;padding:16px 4px;border-top:1px solid var(--line,#d9ded9)}
+.button-parameter-summary dt {color:var(--btn-muted-ink,#59665d);font-size:12px}
+.button-parameter-summary dd {margin:3px 0 0;font-size:14px}
+.button-composition { display: flex; align-items: center; justify-content: center; gap: clamp(6px, 2cqw, 12px); flex-wrap: wrap; max-width: 100%; }
+.button-composition > .designed-button-hit:first-child .designed-button-surface { font-weight: 650; }
+.button-composition > .designed-button-hit:not(:first-child) .designed-button-surface[data-emphasis=ghost]:where(:not([data-state=error],[data-selected=true])) { color: var(--btn-muted-ink, #59665d); }
+.component-preview-stage[data-family=button]:has(.button-system-preview) { align-items: stretch; padding: 0 20px; min-width: 0; }
+.component-preview-stage[data-family=button]:has(.button-system-preview) .component-live-specimen { width: 100%; display: flex; justify-content: center; align-items: stretch; max-width: 100%; }
+.component-preview-stage[data-family=button]:has(.button-system-preview) .native-specimen { display: flex; justify-content: center; align-items: stretch; width: 100%; }
+@container component-preview (max-width:540px) { .button-state-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@container component-preview (max-width:440px) { .button-asset-grid,.button-state-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@container component-preview (max-width:290px) { .button-asset-grid,.button-state-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,18 @@
+{
+  "source": "magicuidesign/magicui",
+  "repository": "https://github.com/magicuidesign/magicui",
+  "license": "MIT",
+  "adopted": [
+    "RippleButton",
+    "ShimmerButton",
+    "InteractiveHoverButton"
+  ],
+  "original": "src/data/source-vault.json",
+  "css": "Published registry cssVars and keyframes",
+  "changes": [
+    "cn import path",
+    "keyboard click ripple center",
+    "reduced-motion CSS",
+    "Chinese sample content"
+  ]
+}

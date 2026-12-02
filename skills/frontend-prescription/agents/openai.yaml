@@ -1,0 +1,5 @@
+interface:
+  display_name: "前端处方"
+  short_description: "把布局、组件与交互规范用于业务项目，构建页面并复验真实操作"
+  icon_large: "./assets/prescription-mark.svg"
+  default_prompt: "用 $frontend-prescription 按我的业务需求完善当前项目的界面，验证关键操作；如附有处方，采用其中已选方案。"

@@ -1,0 +1,59 @@
+{
+  "id": "origin-ui",
+  "repository": "https://github.com/cosscom/ui",
+  "commit": "890a79a5368b3cdebbdd860aa1908f2843fd7ddc",
+  "commitDate": "2026-10-28T14:11:28Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/origin-ui/apps/origin/registry/default/ui/multiselect.tsx.source",
+      "originalPath": "apps/origin/registry/default/ui/multiselect.tsx",
+      "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/origin/registry/default/ui/multiselect.tsx",
+      "bytes": 19755,
+      "sha256": "3738fbdec5b2a15cfac2c30169ba9bc3676c30bdba5382249a5ed578f198d99a",
+      "gitBlob": "1ab53c76490db2a69b790fafe9768be2c9c87293",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/origin-ui/apps/origin/registry/default/hooks/use-file-upload.ts.source",
+      "originalPath": "apps/origin/registry/default/hooks/use-file-upload.ts",
+      "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/origin/registry/default/hooks/use-file-upload.ts",
+      "bytes": 10889,
+      "sha256": "97a52af015e1150526d451919bd88e06dc875604ec414df4dda160de88469d58",
+      "gitBlob": "87c09a1e23a5bb27f96fc0b081969f87b201560c",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/origin-ui/apps/ui/registry/default/ui/combobox.tsx.source",
+      "originalPath": "apps/ui/registry/default/ui/combobox.tsx",
+      "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/ui/registry/default/ui/combobox.tsx",
+      "bytes": 15217,
+      "sha256": "dd8d7cfaa60c0e9b9a0ffa3f2334d43fbed05aaa67d0259fd4d89f2814c4689b",
+      "gitBlob": "671900a7ee4517b06d8fbbc3a27f48eb499562bb",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/origin-ui/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/LICENSE",
+      "bytes": 1105,
+      "sha256": "4fe705509418993f1ad677f91108c2df676228d7b0a758b42ebe79e8b5ad5a4b",
+      "gitBlob": "efa4dcc84c18cebe01f9d3c1b53d92fc5e9c0bec",
+      "kind": "license"
+    },
+    {
+      "path": "src/vendor/curated/origin-ui/apps/origin/LICENSE.md",
+      "originalPath": "apps/origin/LICENSE.md",
+      "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/origin/LICENSE.md",
+      "bytes": 1105,
+      "sha256": "4fe705509418993f1ad677f91108c2df676228d7b0a758b42ebe79e8b5ad5a4b",
+      "gitBlob": "efa4dcc84c18cebe01f9d3c1b53d92fc5e9c0bec",
+      "kind": "license"
+    }
+  ]
+}

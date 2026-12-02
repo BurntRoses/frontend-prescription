@@ -1,0 +1,11 @@
+import {useId,useState} from 'react';
+import * as Dialog from '@radix-ui/react-dialog';
+import {X} from '@phosphor-icons/react';
+import {chartDefinitions,type ChartKind,type ChartRow} from './data';
+import {validChartRows} from './model';
+export function ChartEditor({kind,row,rows,onSave,onClose}:{kind:ChartKind;row:ChartRow;rows:ChartRow[];onSave:(row:ChartRow)=>void;onClose:()=>void}){
+ const errorId=useId();
+ const [label,setLabel]=useState(row.label),[values,setValues]=useState(Object.fromEntries(Object.entries(row.values).map(([key,value])=>[key,String(value)]))),[error,setError]=useState(''),definition=chartDefinitions[kind];
+ const save=()=>{const next={...row,label:label.trim(),values:Object.fromEntries(Object.entries(values).map(([key,value])=>[key,value.trim()?Number(value):NaN]))};if(!next.label)return setError('请填写'+definition.dimension);if(rows.some(current=>current.id!==row.id&&current.label===next.label))return setError(definition.dimension+'已存在');if(!validChartRows(rows.map(current=>current.id===row.id?next:current),kind))return setError(kind==='bar'?'请输入有效净额':'请输入有效数值');onSave(next);};
+ return <Dialog.Root open onOpenChange={open=>{if(!open)onClose();}}><Dialog.Portal container={document.querySelector('.app-root')??document.body}><Dialog.Overlay className="chart-dialog-overlay"/><Dialog.Content className="chart-dialog" aria-describedby={undefined}><header><Dialog.Title>编辑数据</Dialog.Title><Dialog.Close aria-label="关闭编辑"><X size={20}/></Dialog.Close></header><form noValidate onSubmit={event=>{event.preventDefault();save();}}><label>{definition.dimension}<input value={label} readOnly={kind==='area'} onChange={event=>{setLabel(event.target.value);setError('');}} maxLength={80} required/></label>{definition.series.map(series=><label key={series.id}>{series.label}（{series.unit}）<input type="number" aria-label={series.label} aria-invalid={!!error||undefined} aria-describedby={error?errorId:undefined} step={10**-series.decimals} min={kind==='bar'?undefined:0} value={values[series.id]} onChange={event=>{setValues(current=>({...current,[series.id]:event.target.value}));setError('');}} required/></label>)}{error&&<div id={errorId} role="alert" className="chart-form-error">{error}</div>}<footer><Dialog.Close>取消</Dialog.Close><button type="submit">保存</button></footer></form></Dialog.Content></Dialog.Portal></Dialog.Root>;
+}

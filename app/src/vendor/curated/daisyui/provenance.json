@@ -1,0 +1,59 @@
+{
+  "id": "daisyui",
+  "repository": "https://github.com/saadeghi/daisyui",
+  "commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec",
+  "commitDate": "2026-10-13T11:44:04Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/breadcrumbs.css.source",
+      "originalPath": "packages/daisyui/src/components/breadcrumbs.css",
+      "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/breadcrumbs.css",
+      "bytes": 859,
+      "sha256": "926566371ac12124fd11dc8706979f432378cdb584d83f2e15b03b8dd09d6627",
+      "gitBlob": "ff764746fabdb6b49e2378fff314a08c8de2d553",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/select.css.source",
+      "originalPath": "packages/daisyui/src/components/select.css",
+      "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/select.css",
+      "bytes": 7599,
+      "sha256": "02b15912f3c49162939fd9bc112a2d1d973ed7d3aa452a8f44792e38ab6bb809",
+      "gitBlob": "f0ab670178cb1c8fbfba0e18472281b89bdb7d11",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/steps.css.source",
+      "originalPath": "packages/daisyui/src/components/steps.css",
+      "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/steps.css",
+      "bytes": 3851,
+      "sha256": "8a1ee60f5e7dd590ed44389215b1454b499692e0b31e7a24aaac7b1873470065",
+      "gitBlob": "c283d0da4d662a671197ab0da98dbda1a5068609",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/daisyui/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/LICENSE",
+      "bytes": 1071,
+      "sha256": "8709e3ac65c84637c422dc8082b893d9997fce093751c77b2f1983bf29dbf9ea",
+      "gitBlob": "232b9a3f6fe8ccf533576c7e39b2ab31ce699c67",
+      "kind": "license"
+    },
+    {
+      "path": "src/vendor/curated/daisyui/packages/daisyui/LICENSE",
+      "originalPath": "packages/daisyui/LICENSE",
+      "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/LICENSE",
+      "bytes": 1071,
+      "sha256": "8709e3ac65c84637c422dc8082b893d9997fce093751c77b2f1983bf29dbf9ea",
+      "gitBlob": "232b9a3f6fe8ccf533576c7e39b2ab31ce699c67",
+      "kind": "license"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+.scroll-lab{--scroll-paper:#eeeae2;--scroll-ink:#242523;--scroll-rule:#24252324;position:relative;display:flex;flex-direction:column;width:100%;height:clamp(430px,66vh,780px);overflow:hidden;border:0;border-radius:0;background:var(--scroll-paper);color:var(--scroll-ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;container-type:inline-size}
+.scroll-lab[data-appearance=ink]{--scroll-paper:#1d201f;--scroll-ink:#ede9df;--scroll-rule:#ede9df30}
+.scroll-lab *, .scroll-playground *{box-sizing:border-box}
+.scroll-lab-header{height:64px;min-height:64px;padding:0 28px;display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--scroll-paper);border-bottom:1px solid var(--scroll-rule);z-index:3}
+.scroll-lab-header>strong{font-size:16px;font-weight:600;letter-spacing:.08em;white-space:nowrap}
+.scroll-lab-header nav{display:flex;gap:6px}
+.scroll-lab button{color:inherit;font:inherit;border:0;cursor:pointer}
+.scroll-lab-header nav>button{padding:8px 10px;background:transparent;border-radius:4px;opacity:.48;font-size:14px;transition:opacity .18s,background .18s}
+.scroll-lab-header nav>button[aria-current=step]{opacity:1;background:var(--scroll-rule)}
+.scroll-lab-header nav>button:hover{opacity:1}
+.scroll-progress{height:2px;transform-origin:left;position:absolute;top:62px;left:0;right:0;z-index:4;background:var(--scroll-ink);pointer-events:none}
+.scroll-lab-viewport{position:relative;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;overflow-anchor:none;container-type:size;scrollbar-width:thin;scrollbar-color:#8886 transparent}
+.scroll-lab img{width:100%;height:100%;display:block;object-fit:cover}
+.scroll-lab figure{margin:0}
+.scroll-caption{font-size:13px;font-weight:500;letter-spacing:.1em;line-height:1.6}
+.scroll-spread{position:relative;min-height:max(100cqh,var(--chapter-length));overflow:hidden;padding:7cqw 7cqw 8cqw;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.scroll-reveal-image{height:clamp(140px,calc(100cqh - 15cqw - 190px),58cqh);min-height:140px;width:100%;overflow:hidden}
+.scroll-spread-copy{position:relative;z-index:1}
+.scroll-spread h2,.scroll-opening h2,.scroll-closing h2{margin:12px 0 0;font-weight:500;font-size:clamp(36px,8cqw,96px);line-height:1.08;letter-spacing:-.055em}
+.scroll-spread p{margin:16px 0 0;font-size:15px;line-height:1.6;opacity:.65}
+.scroll-next{position:absolute;right:7cqw;bottom:7cqw;z-index:2;display:grid;place-items:center;width:40px;height:40px;background:var(--scroll-ink);color:var(--scroll-paper)!important;border-radius:50%;transition:transform .2s cubic-bezier(.2,.8,.3,1)}
+.scroll-next:hover{transform:translateY(3px)}
+.scroll-next:active{transform:scale(.92)}
+.scroll-spread-reveal:nth-child(2){background:var(--scroll-ink);color:var(--scroll-paper)}
+.scroll-spread-reveal:nth-child(2) .scroll-next{background:var(--scroll-paper);color:var(--scroll-ink)!important}
+.scroll-spread-parallax{justify-content:flex-end;min-height:max(112cqh,var(--chapter-length));padding-bottom:11cqw;color:#fff}
+.scroll-parallax-image{position:absolute;inset:0;overflow:hidden}
+.scroll-parallax-image img{position:absolute;inset:-24% 0;width:100%;height:148%;object-fit:cover;will-change:transform}
+.scroll-spread-parallax:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000a,transparent 75%);pointer-events:none}
+.scroll-spread-parallax h2{font-size:clamp(44px,11cqw,128px)}
+.scroll-spread-parallax p{opacity:.84}
+.scroll-spread-parallax .scroll-next{background:#fff;color:#222!important}
+.scroll-opening{position:relative;min-height:max(100cqh,var(--chapter-length));padding:8cqw 7cqw;display:grid;grid-template-columns:1fr .8fr;gap:30px;align-items:center}
+.scroll-opening h2{font-size:clamp(48px,10cqw,124px);line-height:1.12;white-space:nowrap}
+.scroll-opening-image{height:58cqh;min-height:200px;overflow:hidden}
+.scroll-reading-chapter,.scroll-velocity-chapter{height:max(160cqh,var(--reading-length));position:relative}
+.scroll-reading-pin,.scroll-velocity-pin{height:100cqh;position:sticky;top:0;overflow:hidden}
+.scroll-reading-chapter{height:auto;min-height:max(160cqh,var(--reading-length))}
+.scroll-reading-pin{height:auto;min-height:100cqh;overflow:visible;display:grid;grid-template-columns:1fr 28%;align-items:center;gap:6cqw;padding:7cqw}
+.scroll-reading-pin figure{height:64cqh;overflow:hidden}
+.scroll-reading-text{margin:24px 0 0;font-size:clamp(23px,3.8cqw,44px);font-weight:500;line-height:1.65;letter-spacing:-.035em;white-space:pre-wrap;overflow-wrap:anywhere}
+.scroll-velocity-pin{display:flex;flex-direction:column;justify-content:center;gap:32px;background:var(--scroll-ink);color:var(--scroll-paper);padding-block:40px}
+.scroll-velocity-pin>.scroll-caption,.scroll-velocity-credit{padding-inline:7cqw}
+.scroll-velocity-credit{font-size:14px;letter-spacing:.08em}
+.scroll-velocity-lines{display:flex;flex-direction:column;gap:14px}
+.scroll-velocity-row{width:100%;overflow:hidden;white-space:nowrap}
+.scroll-velocity-track{display:flex;width:max-content;font-size:clamp(56px,13cqw,160px);line-height:1.1;font-weight:650;letter-spacing:-.06em}
+.scroll-velocity-track>span{display:inline-flex;flex-shrink:0;gap:.32em;align-items:center;padding-right:.32em}
+.scroll-velocity-track i{font-style:normal;font-size:.8em;font-weight:400}
+.scroll-velocity-row[data-outline=true] .scroll-velocity-track{color:transparent;-webkit-text-stroke:1px var(--scroll-paper)}
+.scroll-closing{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:max(100cqh,var(--chapter-length));padding:9cqw 7cqw;gap:18px}
+.scroll-closing-images{height:45cqh;display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:12px;margin-bottom:30px}
+.scroll-closing-images figure{overflow:hidden;min-width:0}
+.scroll-closing-images figure:nth-child(2){padding-top:40px}
+.scroll-closing h2{font-size:clamp(30px,6cqw,70px);margin:0 0 40px}
+.scroll-playground{display:grid;grid-template-columns:minmax(0,1fr) 320px;min-height:100dvh;color:#29332d;background:#f7f8f5;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.scroll-playground>main{min-width:0;position:sticky;top:0;height:100dvh}
+.scroll-playground>main>.scroll-lab{height:100%}
+.scroll-playground>aside{padding:28px 24px;display:flex;flex-direction:column;gap:28px;align-self:start}
+.scroll-playground h1{font-size:20px;font-weight:600;margin:0}
+.scroll-playground .choice-group{display:flex;flex-wrap:wrap;gap:6px}
+.scroll-playground button{font:inherit;border:0;cursor:pointer}
+.scroll-playground .choice-group>button{padding:8px 12px;background:transparent;color:#66736b;border-radius:6px}
+.scroll-playground .choice-group>button[aria-checked=true]{background:#e5ebe4;color:#25392d}
+.scroll-text-edit{display:flex;flex-direction:column;gap:12px;font-size:14px}
+.scroll-text-edit textarea{resize:vertical;min-height:140px;width:100%;padding:12px;background:var(--surface-2,#eceee9);color:var(--ink,#27352d);font:inherit;line-height:1.7;border:0;border-radius:6px}
+@container (max-width:520px){.scroll-lab-header{padding:0 18px;height:56px;min-height:56px}.scroll-progress{top:54px}.scroll-lab-header nav>button{font-size:13px;padding:8px}.scroll-spread{padding:7cqw 7cqw 84px;gap:24px}.scroll-reveal-image{height:clamp(140px,calc(100cqh - 15cqw - 190px),58cqh)}.scroll-spread-copy p{max-width:78%;font-size:14px}.scroll-opening{grid-template-columns:1fr;align-content:center;gap:28px;padding:7cqw 7cqw 84px}.scroll-opening h2{font-size:clamp(44px,14cqw,74px)}.scroll-opening-image{height:38cqh;min-height:120px}.scroll-reading-pin{grid-template-columns:1fr;padding:8cqw;gap:0}.scroll-reading-pin figure{display:none}.scroll-reading-text{font-size:clamp(22px,6.2cqw,32px);line-height:1.75}.scroll-velocity-track{font-size:16cqw}.scroll-closing-images{gap:8px;height:42cqh}.scroll-closing h2{font-size:8cqw}}
+@media (max-width:800px){.scroll-playground{grid-template-columns:minmax(0,1fr)}.scroll-playground>main{position:relative;height:75dvh}.scroll-playground>aside{padding:24px}}
+@media (prefers-reduced-motion:reduce){.scroll-lab button{transition:none}.scroll-parallax-image img{will-change:auto}}

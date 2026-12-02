@@ -1,0 +1,27 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table-column-header.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table-column-header.tsx
+@@ -2,2 +2,2 @@
+-import { cn } from "cn"
+-import { ArrowDown, ArrowUp, ChevronsUpDown, EyeOff } from "lucide-react"
++import { cn } from "../../lib/utils"
++import { ArrowDown, ArrowUp, ChevronsUpDown, EyeOff } from "../task-icons"
+@@ -5 +5 @@
+-import { Button } from "@/registry/new-york-v4/ui/button"
++import { Button } from "../../ui/button"
+@@ -12 +12 @@
+-} from "@/registry/new-york-v4/ui/dropdown-menu"
++} from "../../ui/dropdown-menu"
+@@ -14 +13,0 @@
+-import { type TasksTableFeatures } from "./data-table-features"
+@@ -18 +17 @@
+-  column: Column<TasksTableFeatures, TData, TValue>
++  column: Column<TData, TValue>
+@@ -53 +52 @@
+-            Asc
++            升序
+@@ -57 +56 @@
+-            Desc
++            降序
+@@ -62 +61 @@
+-            Hide
++            隐藏此列

@@ -1,0 +1,238 @@
+{
+  "repository": "https://github.com/mui/material-ui",
+  "commit": "403986ae957cea6959358fb8dbefc2178b62f2d5",
+  "license": "MIT",
+  "source": "GitHub contents API",
+  "originals": [
+    "blog/original/components/AppAppBar.tsx.source",
+    "blog/original/components/Footer.tsx.source",
+    "blog/original/components/Latest.tsx.source",
+    "blog/original/components/MainContent.tsx.source",
+    "blog/original/components/SitemarkIcon.tsx.source",
+    "blog/original/Blog.tsx.source",
+    "marketing-page/original/components/AppAppBar.tsx.source",
+    "marketing-page/original/components/FAQ.tsx.source",
+    "marketing-page/original/components/Features.tsx.source",
+    "marketing-page/original/components/Footer.tsx.source",
+    "marketing-page/original/components/Hero.tsx.source",
+    "marketing-page/original/components/Highlights.tsx.source",
+    "marketing-page/original/components/LogoCollection.tsx.source",
+    "marketing-page/original/components/Pricing.tsx.source",
+    "marketing-page/original/components/SitemarkIcon.tsx.source",
+    "marketing-page/original/components/Testimonials.tsx.source",
+    "marketing-page/original/MarketingPage.tsx.source",
+    "LICENSE",
+    "shared/ColorModeIconDropdown.tsx.source",
+    "shared/ColorModeSelect.tsx.source"
+  ],
+  "runtimeMappings": [
+    {
+      "original": "blog/original/Blog.tsx.source",
+      "runtime": "BlogPreset.tsx"
+    },
+    {
+      "original": "blog/original/components/MainContent.tsx.source",
+      "runtime": "blog/ArticleCards.tsx"
+    },
+    {
+      "original": "blog/original/components/Latest.tsx.source",
+      "runtime": "blog/Latest.tsx"
+    },
+    {
+      "original": "marketing-page/original/MarketingPage.tsx.source",
+      "runtime": "MarketingPreset.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/Hero.tsx.source",
+      "runtime": "marketing/Hero.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/Features.tsx.source",
+      "runtime": "marketing/Features.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/Highlights.tsx.source",
+      "runtime": "marketing/Highlights.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/Pricing.tsx.source",
+      "runtime": "marketing/Pricing.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/FAQ.tsx.source",
+      "runtime": "marketing/FAQ.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/Testimonials.tsx.source",
+      "runtime": "marketing/TeamStories.tsx"
+    },
+    {
+      "original": "marketing-page/original/components/LogoCollection.tsx.source",
+      "runtime": "marketing/TeamStories.tsx (WorkflowStrip)"
+    },
+    {
+      "original": "blog/original/components/AppAppBar.tsx.source; marketing-page/original/components/AppAppBar.tsx.source",
+      "runtime": "SiteHeader.tsx"
+    }
+  ],
+  "runtimeRoot": "src/components/upstream/expanded-presets",
+  "presets": [
+    {
+      "id": "material-editorial",
+      "applicationPreset": {
+        "file": "src/components/upstream/expanded-presets/BlogPreset.tsx",
+        "name": "BlogPreset",
+        "family": "material",
+        "vendor": [
+          "expanded-presets",
+          "material-presets"
+        ]
+      },
+      "styleEntry": {
+        "id": "material-editorial",
+        "name": "编辑期刊",
+        "english": "Material Blog",
+        "category": "应用界面",
+        "tags": [
+          "官方模板",
+          "编辑布局",
+          "分类搜索",
+          "全文阅读",
+          "收藏清单"
+        ],
+        "palette": "neutral",
+        "material": "matte",
+        "font": "system",
+        "geometry": "balanced",
+        "motion": "precise",
+        "art": "field",
+        "density": "balanced",
+        "preview": "material-editorial",
+        "sources": [
+          "mui",
+          "lucide"
+        ]
+      },
+      "origin": {
+        "kind": "upstream-template",
+        "label": "官方模板移植",
+        "project": "Material UI",
+        "repository": "https://github.com/mui/material-ui",
+        "commit": "403986ae957cea6959358fb8dbefc2178b62f2d5",
+        "originalPath": "docs/data/material/getting-started/templates/blog",
+        "runtimePath": "src/components/upstream/expanded-presets/BlogPreset.tsx",
+        "license": "MIT",
+        "adopted": [
+          "官方 Blog 首页六卡编辑网格",
+          "最新文章双栏索引与下划线交互",
+          "浮动导航与 Material 自定义主题"
+        ],
+        "changes": [
+          "中文设计与工程期刊内容",
+          "16 篇独立全文",
+          "分类与搜索真实过滤",
+          "阅读/收藏/已读状态",
+          "真实分页",
+          "移除占位 RSS、订阅、外部头像与随机图",
+          "摄影单独遵循 Unsplash License"
+        ]
+      },
+      "renderer": "lazy(()=>import('../upstream/expanded-presets/BlogPreset'))"
+    },
+    {
+      "id": "material-marketing",
+      "applicationPreset": {
+        "file": "src/components/upstream/expanded-presets/MarketingPreset.tsx",
+        "name": "MarketingPreset",
+        "family": "material",
+        "vendor": [
+          "expanded-presets",
+          "material-presets"
+        ]
+      },
+      "styleEntry": {
+        "id": "material-marketing",
+        "name": "协作产品宣传",
+        "english": "Material Marketing",
+        "category": "产品宣传",
+        "tags": [
+          "官方模板",
+          "产品叙事",
+          "功能切换",
+          "方案选择",
+          "项目试用"
+        ],
+        "palette": "neutral",
+        "material": "matte",
+        "font": "system",
+        "geometry": "balanced",
+        "motion": "precise",
+        "art": "field",
+        "density": "balanced",
+        "preview": "material-marketing",
+        "sources": [
+          "mui",
+          "lucide"
+        ]
+      },
+      "origin": {
+        "kind": "upstream-template",
+        "label": "官方模板移植",
+        "project": "Material UI",
+        "repository": "https://github.com/mui/material-ui",
+        "commit": "403986ae957cea6959358fb8dbefc2178b62f2d5",
+        "originalPath": "docs/data/material/getting-started/templates/marketing-page",
+        "runtimePath": "src/components/upstream/expanded-presets/MarketingPreset.tsx",
+        "license": "MIT",
+        "adopted": [
+          "官方 Hero 与产品截图",
+          "Features 左右选择布局和手机变体",
+          "暗色 Highlights 六卡章节",
+          "Pricing 三卡与中间深色方案",
+          "FAQ Accordion",
+          "Testimonials 六卡结构与页脚导航"
+        ],
+        "changes": [
+          "中文协作产品内容",
+          "第三方 Logo 和虚拟客户背书替换为工作阶段与团队用途",
+          "方案与计费周期持久化",
+          "真实项目创建和任务勾选新增删除撤销",
+          "项目 JSON 导出",
+          "本机状态保留",
+          "Hero 移除原稿 outline+border+halo 多层边界",
+          "离线保存 8 张 MUI 产品图"
+        ]
+      },
+      "renderer": "lazy(()=>import('../upstream/expanded-presets/MarketingPreset'))"
+    }
+  ],
+  "fileHashes": {
+    "LICENSE": "4c57cedbef546270e5648786682f633b2e6ae62c8862a45797bcb6d0bffda98d",
+    "image-assets.json": "e4e4aff54d554328fdc48fcbf6fc76c155f91dab809d35f794053080a293d0f4",
+    "MEDIA_LICENSES.md": "66a37cefa38928f35bc7efbbdd5e3f451f5a113a7c22bfaa75b52883162459d7",
+    "photography-assets.json": "14e0c272b9adfb0dfa45e32ea14cc085773248b143a736b7ecd7dd83c0355429",
+    "shared/ColorModeIconDropdown.tsx.source": "9942bb15297af27a9d81375cb5efa22d0104d042a753bfd0c73c5da084121bd0",
+    "shared/ColorModeSelect.tsx.source": "48e57ae6cce514073b49189ffda078dc3482acff07b95814cfea370455856008",
+    "marketing-page/original/MarketingPage.tsx.source": "359f84c6b3166b5dd5a23c64eb0d385a73f113c6a8ac9b02a5a57f220f1404ee",
+    "marketing-page/original/components/LogoCollection.tsx.source": "76ff3cd9ac8664434b3605f4b0f55ab388b3f466418ca91dd52735a56a795a35",
+    "marketing-page/original/components/FAQ.tsx.source": "18adf9389d94e5c7bdd1cbf033be38fa4916f789737ced073b6e9d9153745270",
+    "marketing-page/original/components/AppAppBar.tsx.source": "b8e2f8e24fec914e30019d2c94a5ffabfbf45c5ae5c4af373d0d84cedf9fd4c0",
+    "marketing-page/original/components/Footer.tsx.source": "6abc3d230d144d6e22e9980c7ed5e6be16f77ac1abe5e5513fd41d6909bc3ccb",
+    "marketing-page/original/components/SitemarkIcon.tsx.source": "f2630b0083cbbe586aa0bd7d09c4a9c1d7e1ba1cdd8d8f719018c91748dbd599",
+    "marketing-page/original/components/Features.tsx.source": "240882e2d41e3015f4fed079edd7f767d2929115fef9ed930c6c9e290adf6836",
+    "marketing-page/original/components/Pricing.tsx.source": "8fe10ccaae0d4c0deaa6645a0e302858510b54339f6db21f132347781667af84",
+    "marketing-page/original/components/Highlights.tsx.source": "656f67914b6612193e46f19b3fb337f2263127c1c09e075b129d60d67a71463a",
+    "marketing-page/original/components/Testimonials.tsx.source": "0d83d3f5df056d34541434448daf2c4149f9f069708e8a43770dddbedd051dd4",
+    "marketing-page/original/components/Hero.tsx.source": "7e58b28ea110ec9a67703c14cc603b1c9eda1851449c6d33447ce515bace9dbc",
+    "blog/original/Blog.tsx.source": "133d235b1c42b965f1e4460023cf6b5f968bb7f9c8c40d957387180e60a29d9d",
+    "blog/original/components/AppAppBar.tsx.source": "ab75d154c0fa2e01a4932d791038a0cb78908433faaf68cc940b261e8cf7de83",
+    "blog/original/components/Footer.tsx.source": "1dafe75f90475257e68c9381145e773359f7c5c9cc86f2449224c96a2ca072cb",
+    "blog/original/components/SitemarkIcon.tsx.source": "f2630b0083cbbe586aa0bd7d09c4a9c1d7e1ba1cdd8d8f719018c91748dbd599",
+    "blog/original/components/MainContent.tsx.source": "66bb01c5066abcae668925d0e0030b69c0f487567a9f7d04c207dac0ef3d8d9c",
+    "blog/original/components/Latest.tsx.source": "b0b23d9a3061da236cd26a24c3b311a4ac256cb359b80e9336591d74625d742c"
+  },
+  "assetLicenses": {
+    "image-assets.json": "MUI generated product screenshots; MIT at pinned commit",
+    "photography-assets.json": "Unsplash License; each image lists original source URL and SHA256, separate from MUI MIT license"
+  }
+}

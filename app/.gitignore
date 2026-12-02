@@ -1,0 +1,22 @@
+node_modules/
+/dist/
+.portable/
+.verify/
+*.tsbuildinfo
+.DS_Store
+
+# 由仓库原件和锁定依赖生成
+/work/
+/public/site-previews/
+/src/generated/
+/src/data/component-live.json
+/src/data/design-contract.json
+/src/data/notices.json
+/src/data/package-metadata.json
+/src/data/resource-framework-meta.json
+/src/data/source-vault.json
+/src/components/atlas/system-runtime/*-runtime.js
+/src/components/atlas/system-runtime/*-notices.json
+/src/styles/upstream-shadcn.css
+
+/前端处方.html

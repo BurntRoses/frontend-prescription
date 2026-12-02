@@ -1,0 +1,37 @@
+{
+  "id": "tanstack-query",
+  "name": "TanStack Query",
+  "repository": "https://github.com/TanStack/query",
+  "commit": "56d98b0d480f425cf8e03754c8cd850ef585a347",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "async-resource"
+  ],
+  "adoption": "请求取消、信号传播与查询状态",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/tanstack-query/LICENSE",
+      "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/LICENSE",
+      "bytes": 1079,
+      "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+    },
+    {
+      "originalPath": "docs/framework/react/guides/query-cancellation.md",
+      "localPath": "src/vendor/frameworks/tanstack-query/docs/framework/react/guides/query-cancellation.md",
+      "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/docs/framework/react/guides/query-cancellation.md",
+      "bytes": 6136,
+      "sha256": "fc73340be44796b9bc3fddc7c41118a199ede9749cddad2dd21c728f5a403e2b"
+    },
+    {
+      "originalPath": "examples/react/simple/src/index.tsx",
+      "localPath": "src/vendor/frameworks/tanstack-query/examples/react/simple/src/index.tsx",
+      "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/examples/react/simple/src/index.tsx",
+      "bytes": 1337,
+      "sha256": "e3f05d7f65309571155f27cdeb4e55e7967fd2c44d534316e622709fc5022b2b"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:12.093978+00:00"
+}

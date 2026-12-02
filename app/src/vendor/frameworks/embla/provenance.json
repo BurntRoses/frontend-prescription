@@ -1,0 +1,37 @@
+{
+  "id": "embla",
+  "name": "Embla Carousel",
+  "repository": "https://github.com/davidjerleke/embla-carousel",
+  "commit": "0423b61463dd6f095d7aca810a49bbf194d6c291",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "media-sequence"
+  ],
+  "adoption": "轮播滚动、React生命周期和自动播放暂停",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/embla/LICENSE",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/LICENSE",
+      "bytes": 1066,
+      "sha256": "992490064b90ec94c302fe5f29dcc14cb44145857064e46f9ffe6c8f511c1093"
+    },
+    {
+      "originalPath": "packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+      "localPath": "src/vendor/frameworks/embla/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+      "bytes": 2170,
+      "sha256": "c4d3f3cba426ba7d96ecc731e1fe9196a37bb108cb99bf0e411b294f334de5d2"
+    },
+    {
+      "originalPath": "packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+      "localPath": "src/vendor/frameworks/embla/packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+      "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+      "bytes": 8353,
+      "sha256": "07a7361085e7110cda318a9d8bc89bb38f84958ccbd398e33d9e7b61b3df6a59"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:08.975681+00:00"
+}

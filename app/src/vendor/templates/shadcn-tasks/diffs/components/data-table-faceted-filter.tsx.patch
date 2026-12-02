@@ -1,0 +1,37 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table-faceted-filter.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table-faceted-filter.tsx
+@@ -3,2 +3,2 @@
+-import { cn } from "cn"
+-import { Check, PlusCircle } from "lucide-react"
++import { cn } from "../../lib/utils"
++import { Check, PlusCircle } from "../task-icons"
+@@ -6,2 +6,2 @@
+-import { Badge } from "@/registry/new-york-v4/ui/badge"
+-import { Button } from "@/registry/new-york-v4/ui/button"
++import { Badge } from "../../ui/badge"
++import { Button } from "../../ui/button"
+@@ -16 +16 @@
+-} from "@/registry/new-york-v4/ui/command"
++} from "../../ui/command"
+@@ -21,2 +21,2 @@
+-} from "@/registry/new-york-v4/ui/popover"
+-import { Separator } from "@/registry/new-york-v4/ui/separator"
++} from "../../ui/popover"
++import { Separator } from "../../ui/separator"
+@@ -24 +23,0 @@
+-import { type TasksTableFeatures } from "./data-table-features"
+@@ -27 +26 @@
+-  column?: Column<TasksTableFeatures, TData, TValue>
++  column?: Column<TData, TValue>
+@@ -65 +64 @@
+-                    {selectedValues.size} selected
++                    已选 {selectedValues.size} 项
+@@ -89 +88 @@
+-            <CommandEmpty>No results found.</CommandEmpty>
++            <CommandEmpty>没有匹配的选项</CommandEmpty>
+@@ -123 +122 @@
+-                      <span className="ml-auto flex size-4 items-center justify-center font-mono text-xs text-muted-foreground">
++                      <span className="ml-auto flex size-4 items-center justify-center font-mono text-sm text-muted-foreground">
+@@ -139 +138 @@
+-                    Clear filters
++                    清除筛选

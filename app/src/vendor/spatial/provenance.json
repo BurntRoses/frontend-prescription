@@ -1,0 +1,95 @@
+{
+  "schema": "frontend-prescription/spatial-composition-v1",
+  "classification": "library-composition",
+  "label": "原库材质组合",
+  "repository": "https://github.com/pmndrs/drei",
+  "commit": "66b9bda91eee0ae98837e16c053888c34341421e",
+  "version": "10.7.9",
+  "license": "MIT",
+  "runtime": "src/components/materials/SpatialSpecimen.tsx",
+  "adopted": [
+    "MeshTransmissionMaterial 真实场景透射",
+    "Environment 与 Lightformer 程序化环境反射",
+    "ContactShadows 深度柔影",
+    "OrbitControls 视角拖动",
+    "Three.js 物理材质"
+  ],
+  "localComposition": [
+    "三种材质与统一参数解析",
+    "环结、圆环与卵石几何组合",
+    "色面、细线与字形折射参照",
+    "渐变环境、柔光箱与釉面微纹理",
+    "相机与投影通道分离",
+    "暂停、视口释放与视角恢复",
+    "方向键旋转与 Home 归位",
+    "独立源码项目的材质切换、调参与本地保存",
+    "单个透射物体共用 Three.js transmissionSampler，厚度与折射率实际作用于背景采样",
+    "每种材质独立色泽与草稿"
+  ],
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "three": "0.186.1"
+  },
+  "sources": [
+    {
+      "upstreamPath": "src/core/MeshTransmissionMaterial.tsx",
+      "archive": "src/vendor/spatial/upstream/MeshTransmissionMaterial.tsx.source",
+      "sha256": "a3c92804e55051e543a11f1c4e836ccc8535a2e80c5049b8034df5f4bc26b286",
+      "format": "repository-source",
+      "adopted": "通过发布包运行"
+    },
+    {
+      "upstreamPath": "src/core/Environment.tsx",
+      "archive": "src/vendor/spatial/upstream/Environment.tsx.source",
+      "sha256": "62ef88738dbe5bcf116c4604c3c11cd111a08eb1d2df2d9fe2d1b99065bfea28",
+      "format": "repository-source",
+      "adopted": "通过发布包运行"
+    },
+    {
+      "upstreamPath": "src/core/Lightformer.tsx",
+      "archive": "src/vendor/spatial/upstream/Lightformer.tsx.source",
+      "sha256": "7894d27d73d67eda44a3c09865f1a20b125f9965cb05669b8582bac8ced7bd1a",
+      "format": "repository-source",
+      "adopted": "通过发布包运行"
+    },
+    {
+      "upstreamPath": "src/core/OrbitControls.tsx",
+      "archive": "src/vendor/spatial/upstream/OrbitControls.tsx.source",
+      "sha256": "1d27e2028c5b9553c6dccc9ffde3e5227f9dfdfa08118c9819d5a65cd0dde641",
+      "format": "repository-source",
+      "adopted": "通过发布包运行"
+    },
+    {
+      "upstreamPath": "src/core/ContactShadows.tsx",
+      "archive": "src/vendor/spatial/upstream/ContactShadows.tsx.source",
+      "sha256": "4fd0d796b807f6e824416aae47d508bd6f745058489cc60a6949bdac5309a7fa",
+      "format": "repository-source",
+      "adopted": "通过发布包运行；透明清屏与背景隔离由本地组合配置"
+    }
+  ],
+  "references": [
+    "https://drei.docs.pmnd.rs/shaders/mesh-transmission-material",
+    "https://drei.docs.pmnd.rs/staging/environment",
+    "https://drei.docs.pmnd.rs/staging/lightformer",
+    "https://drei.docs.pmnd.rs/controls/introduction",
+    "https://r3f.docs.pmnd.rs/advanced/scaling-performance",
+    "https://drei.docs.pmnd.rs/staging/contact-shadows"
+  ],
+  "runtimeFiles": [
+    "src/components/materials/SpatialSpecimen.tsx",
+    "src/components/materials/spatial/SpatialStudio.tsx",
+    "src/components/materials/spatial/textures.ts",
+    "src/components/materials/SpatialPlayground.tsx",
+    "src/data/spatial-presets.ts",
+    "src/styles/spatial-lab.css"
+  ],
+  "runtimeHashes": {
+    "src/components/materials/SpatialSpecimen.tsx": "f3601b6dacfb9b436daa20f9b6110d9963a2e39d4970e31cacafe6c2f7552dc2",
+    "src/components/materials/spatial/SpatialStudio.tsx": "3f0a7ff1de2fb516d5591cc8a0146885b19fc162938d71f4a1755dd5c17a5818",
+    "src/components/materials/spatial/textures.ts": "76c8fb36164218937332eacae85c71be356d6708d786482f2c67ceae82255b24",
+    "src/components/materials/SpatialPlayground.tsx": "33ea19976a880ef0a8b9d57c533dfd4efef80f4aad0aca593eb6c66fbefa734b",
+    "src/data/spatial-presets.ts": "7850e14c399ebf4b69ba733d5d385a31587f32dc6093e54729c9b67ef25fb997",
+    "src/styles/spatial-lab.css": "783ac70cacd4a2c7443a455fe42b216908e5d2518ba24dce969e8d2698941175"
+  }
+}

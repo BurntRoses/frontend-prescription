@@ -1,0 +1,20 @@
+export type ButtonRelease = 'smooth' | 'spring';
+export type EffectId = 'liquidGlass' | 'grain' | 'lightField' | 'spatial' | 'reveal';
+export type SurfaceScope = 'navigation' | 'overlay' | 'container' | 'control' | 'background' | 'visual';
+export type EffectConfig = {
+  enabled: boolean;
+  amount?: number;
+  variant?: string;
+  shape?: 'ring' | 'knot' | 'pebble';
+  speed?: number;
+  scale?: number;
+  scopes?: SurfaceScope[];
+  frost?: number;
+  thickness?: number;
+  dispersion?: number;
+  roughness?: number;
+  ior?: number;
+  environment?: 'studio' | 'warm' | 'contrast';
+  duration?: number;
+  stagger?: number;
+};

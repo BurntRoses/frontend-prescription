@@ -1,0 +1,14 @@
+[
+  {
+    "name": "tailwindcss",
+    "version": "4.3.3",
+    "license": "MIT",
+    "adopted": "静态编译的样本CSS，无需在导出项目重新编译"
+  },
+  {
+    "name": "tw-animate-css",
+    "version": "1.4.0",
+    "license": "MIT",
+    "adopted": "静态编译的样本CSS，无需在导出项目重新编译"
+  }
+]

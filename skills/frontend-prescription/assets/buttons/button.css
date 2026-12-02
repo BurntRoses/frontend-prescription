@@ -1,0 +1,174 @@
+.rx-button {
+  --rx-bg: #ffffff;
+  --rx-ink: #242925;
+  --rx-edge: #707871;
+  --rx-hover: #eef1ee;
+  --rx-down: #dfe5e0;
+  --rx-selected: #d5e5d8;
+  display: inline-grid;
+  box-sizing: border-box;
+  min-block-size: var(--rx-control-size, 40px);
+  min-inline-size: var(--rx-control-size, 40px);
+  max-inline-size: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--rx-control-radius, 8px);
+  color: var(--rx-ink);
+  background: transparent;
+  font: inherit;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.rx-button[data-variant="primary"] {
+  --rx-bg: #253b2e;
+  --rx-ink: #ffffff;
+  --rx-edge: transparent;
+  --rx-hover: #304e3c;
+  --rx-down: #16281d;
+  --rx-selected: #16281d;
+}
+
+.rx-button[data-variant="quiet"] {
+  --rx-bg: transparent;
+  --rx-edge: transparent;
+}
+
+.rx-button[data-variant="danger"] {
+  --rx-bg: #8e2424;
+  --rx-ink: #ffffff;
+  --rx-edge: transparent;
+  --rx-hover: #a12e2e;
+  --rx-down: #701818;
+  --rx-selected: #701818;
+}
+
+.rx-button-face {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-inline-size: 0;
+  gap: .45em;
+  padding: .3em .85em;
+  border: 1px solid var(--rx-edge);
+  border-radius: inherit;
+  background: var(--rx-bg);
+  font-weight: 550;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+
+.rx-button[data-icon-only] .rx-button-face {
+  padding-inline: .35em;
+}
+
+.rx-button-icon {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+}
+
+@media (hover: hover) {
+  .rx-button:not(:disabled, [aria-disabled="true"]):hover .rx-button-face {
+    background: var(--rx-hover);
+  }
+}
+
+.rx-button-selection {
+  flex: none;
+  visibility: hidden;
+}
+
+.rx-button[aria-pressed="true"] .rx-button-selection {
+  visibility: visible;
+}
+
+.rx-button[aria-pressed="true"] .rx-button-face {
+  background: var(--rx-selected);
+}
+
+.rx-button:not(:disabled, [aria-disabled="true"]):active .rx-button-face {
+  background: var(--rx-down);
+}
+
+.rx-button:focus-visible {
+  outline: none;
+}
+
+.rx-button:focus-visible .rx-button-face::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 3px;
+  inset-inline-end: 4px;
+  inline-size: 4px;
+  block-size: 4px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.rx-button:disabled {
+  cursor: default;
+  opacity: .5;
+}
+
+.rx-button[aria-busy="true"] {
+  cursor: progress;
+}
+
+.rx-action {
+  display: inline-grid;
+  max-inline-size: 100%;
+  justify-items: start;
+  gap: .25em;
+  vertical-align: top;
+}
+
+.rx-action-feedback {
+  display: grid;
+  min-inline-size: 0;
+  font-size: .875em;
+  overflow-wrap: anywhere;
+}
+
+.rx-action-feedback > span {
+  grid-area: 1 / 1;
+}
+
+.rx-action-feedback > [aria-hidden] {
+  visibility: hidden;
+}
+
+.rx-action-feedback[data-feedback="error"] {
+  color: var(--rx-error-ink, #8e2424);
+}
+
+@media (any-pointer: coarse) {
+  .rx-button {
+    min-block-size: max(44px, var(--rx-control-size, 40px));
+    min-inline-size: max(44px, var(--rx-control-size, 40px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rx-button-face {
+    transform: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .rx-button:focus-visible .rx-button-face::after {
+    inset: 2px;
+    inline-size: auto;
+    block-size: auto;
+    border: 2px solid Highlight;
+    border-radius: inherit;
+    background: transparent;
+    forced-color-adjust: none;
+  }
+
+  .rx-button-face {
+    border-color: ButtonText;
+  }
+}

@@ -1,0 +1,33 @@
+/* Explicit recipe choices adapt upstream components; original defaults remain intact. */
+.upstream-experience[data-override-type=true] :is(h1,h2,h3){line-height:1.25}
+.upstream-experience[data-override-type=true] h1{font-size:var(--v-title)!important}
+.upstream-experience[data-override-type=true] h2{font-size:var(--v-heading)!important}
+.upstream-experience[data-override-type=true] :is(p,[data-slot=input],[data-slot=button],.MuiInputBase-root,.mantine-Input-input){font-size:var(--v-body)!important}
+.upstream-experience[data-override-leading=true] p{line-height:var(--v-leading)!important}
+.upstream-experience[data-override-measure=true] article p{max-inline-size:var(--v-measure)}
+.upstream-experience[data-override-spacing=true] [data-prescription-group]{gap:var(--v-group)!important}
+.upstream-experience[data-action-hierarchy=single] [data-action-role=primary]{font-weight:600}
+.upstream-experience[data-action-hierarchy=single] [data-action-role=secondary]{background:transparent!important;box-shadow:none!important;color:inherit}
+.upstream-experience[data-material-layering=true] :is(main,article,form,[data-slot=card],.MuiCard-root,.mantine-Paper-root){backdrop-filter:none;-webkit-backdrop-filter:none}
+.upstream-experience[data-state-motion=true] :is(button,input,summary,[role=tab]){transition-timing-function:cubic-bezier(.22,1,.36,1)}
+.upstream-experience[data-override-numeric=true]{font-variant-numeric:var(--v-numeric)}
+.upstream-experience[data-override-wrap=true] :is(h1,h2,h3){text-wrap:var(--v-wrap)}
+.upstream-experience[data-override-shape=true] :is([data-slot=button],.MuiButton-root,.mantine-Button-root){border-radius:var(--v-button-radius)!important}
+.upstream-experience[data-override-size=true] :is([data-slot=button],[data-slot=input],[data-slot=select-trigger],.MuiButton-root,.MuiInputBase-root:not(.MuiInputBase-multiline),.mantine-Button-root,.mantine-Input-input:not(textarea)){min-height:var(--v-control)!important;height:auto}
+.upstream-shadcn[data-override-font=true] :is(button,input,textarea,select){font-family:var(--v-font)}
+.upstream-shadcn[data-override-spacing=true]>.flex.flex-col{gap:var(--v-group)}
+.upstream-shadcn[data-override-spacing=true] [data-slot=table-cell]{padding-block:var(--v-cell-space)}
+.upstream-experience[data-override-disabled=muted] :is(button,input):disabled{filter:grayscale(1);opacity:.55}
+.upstream-experience[data-override-disabled=faded] :is(button,input):disabled{opacity:.35}
+@media(prefers-reduced-motion:reduce){.upstream-experience *{scroll-behavior:auto!important}}
+.upstream-experience[data-reduced=true] *{animation-duration:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}
+/* Touch previews reserve the hit area independently of the visible icon size. */
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) :is(button,[role=checkbox],[role=switch],[role=combobox],a[role=button],.MuiCheckbox-root,.MuiRadio-root){min-height:var(--v-hit-area,44px);min-width:var(--v-hit-area,44px)}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) :is(input,textarea,select){font-size:max(16px,var(--v-body,16px))}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) :is([data-slot=table-row],.mantine-Table-tr) button{opacity:1}
+/* Radix's button is the hit area; its own pseudo-element draws the original 16px box. */
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) [data-slot=checkbox]{position:relative;isolation:isolate;display:inline-grid;place-content:center;border:0;background:transparent!important;box-shadow:none}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) [data-slot=checkbox]::before{content:'';position:absolute;z-index:-1;inset:50% auto auto 50%;translate:-50% -50%;width:16px;height:16px;border:1px solid var(--input);border-radius:4px;background:var(--background);box-sizing:border-box}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) [data-slot=checkbox][data-state=checked]::before{background:var(--primary);border-color:var(--primary)}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) [data-slot=checkbox]:focus-visible::before{background:color-mix(in srgb,var(--primary) 15%,var(--background))}
+.upstream-experience:is([data-input=touch],[data-input=hybrid]) [data-slot=checkbox][data-state=checked]:focus-visible::before{background:color-mix(in srgb,var(--primary) 85%,var(--foreground))}

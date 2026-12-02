@@ -1,0 +1,38 @@
+{
+  "id": "fluent",
+  "name": "Fluent UI",
+  "repository": "https://github.com/microsoft/fluentui",
+  "commit": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "state-ownership",
+    "modal-task"
+  ],
+  "adoption": "受控状态与对话框上下文",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/fluent/LICENSE",
+      "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/LICENSE",
+      "bytes": 1212,
+      "sha256": "1434c6b2a8417d41e4db20ff3b772888e66a0069e20d928f83fa1390f44758c7"
+    },
+    {
+      "originalPath": "packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+      "localPath": "src/vendor/frameworks/fluent/packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+      "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+      "bytes": 5002,
+      "sha256": "13eeb96bb06d1a08756363da93973d5230dc39c4b3e6144ae569344be8508193"
+    },
+    {
+      "originalPath": "packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+      "localPath": "src/vendor/frameworks/fluent/packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+      "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+      "bytes": 3491,
+      "sha256": "251b108b1a51b0a3bd3d45875d1665dbbfabbd6fe9fa3534233decf444a1545e"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:14.927590+00:00"
+}

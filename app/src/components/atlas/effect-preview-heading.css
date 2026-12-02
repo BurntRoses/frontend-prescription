@@ -1,0 +1,13 @@
+.component-preview-heading > .component-effect-title {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+}
+
+.component-preview-heading:has(> .component-effect-title) .component-preview-actions button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.effect-title-line { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 8px; }
+.effect-interaction-hint { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }

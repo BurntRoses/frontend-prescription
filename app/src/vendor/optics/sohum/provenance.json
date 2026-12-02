@@ -1,0 +1,99 @@
+{
+  "schema": "frontend-prescription/optical-adoption/v1",
+  "project": "Liquid Glass Optics",
+  "repository": "https://github.com/sohumsuthar/liquid-glass",
+  "commit": "fb0e2dd45c1c76f2385dabffbb448c1099cd19cc",
+  "license": "MIT",
+  "compatibilityId": "rdev-glass/refraction-engine",
+  "classification": "source-optics/local-composition",
+  "designReference": "https://developer.apple.com/design/human-interface-guidelines/materials",
+  "originals": [
+    {
+      "path": "lib/glass-optics.mjs",
+      "archivePath": "src/vendor/optics/sohum/glass-optics.mjs.source",
+      "sha256": "e964f2720e40bb60d376e405456c53187d11d3333627b45c1b9e16fc942e45de"
+    },
+    {
+      "path": "css/liquid-glass-core.css",
+      "archivePath": "src/vendor/optics/sohum/liquid-glass-core.css.source",
+      "sha256": "ce95dd9ae611313c3c4493d09b26a6d64a3dd519f28519eca9dc862dbc3720a5"
+    },
+    {
+      "path": "LICENSE",
+      "archivePath": "src/vendor/optics/sohum/LICENSE",
+      "sha256": "8504dc9ac135443026d6334811ed4c9f4f2c48b83cfbd5cb925d1ccb8055df5c"
+    }
+  ],
+  "adopted": [
+    "Snell ray displacement and squircle profile",
+    "Unpolarized Fresnel reflectance",
+    "BK7 per-channel dispersion",
+    "Rounded rectangle SDF and displacement map encoding"
+  ],
+  "changes": [
+    "TypeScript annotations preserve the upstream mathematical model",
+    "Decode neutral 128 and symmetric 127 channel range to exact SVG 0.5",
+    "Render rim reflection from Fresnel profile and SDF normals",
+    "Separate actual backdrop sampling, luminance protection, reflection, lighting and sharp DOM content",
+    "Use scene-copy SVG sampling for draggable internal variants",
+    "Compose local gallery, controls, Radix Popover/Dialog and Motion state transitions",
+    "Respect reduced motion, reduced transparency, contrast, independent device/orientation/input settings",
+    "Cache geometry maps at 1.25x resolution; preserve sharp lensing at the bevel while independently scattering the interior",
+    "Press response changes actual SVG optical displacement using upstream 0xysh analytical springs; shared with workbench icon buttons",
+    "Adapt regular material luminance to sampled content; clear material is an optional media treatment",
+    "Slider knob temporarily lifts into a lens sampling the current wallpaper and actual track"
+  ],
+  "predecessor": {
+    "status": "archived",
+    "provenance": "src/vendor/optics/rdev/provenance.json"
+  },
+  "runtimeFiles": [
+    {
+      "path": "src/components/materials/LiquidGlassSystem.tsx",
+      "sha256": "14dedd1d0451974f8783b2d06a9d4f144769e0a13770fd3becc4632be431ab04"
+    },
+    {
+      "path": "src/components/materials/GlassSpecimen.tsx",
+      "sha256": "064f9892779c70367faac922b96beaa985812eb770561f4683ac4a23e3160c40"
+    },
+    {
+      "path": "src/components/materials/glass/GlassSurface.tsx",
+      "sha256": "82d13a5d131a5d666269a678245f73322decfb607b7536ca0896fb3bf8a9f57a"
+    },
+    {
+      "path": "src/components/materials/glass/optics.ts",
+      "sha256": "cd3a704272e509563e7261d77f96bc76325c8c238be7f45b567f238b3429cb87"
+    },
+    {
+      "path": "src/components/materials/glass/optical-maps.ts",
+      "sha256": "e997814f9701586c33ea99869c253f307ba4d8b53b89fc30ac9471eb5dba2bfc"
+    },
+    {
+      "path": "src/components/materials/glass/useGlassEnvironment.ts",
+      "sha256": "0bc0876b3d7b9344927278eecfcb11688fbbc5d0dd2f30de4795ed96757d8de8"
+    },
+    {
+      "path": "src/components/materials/glass/SceneArtwork.tsx",
+      "sha256": "1e722d59599da3b410cde418a6df9ff2689bd562d19645acd8c3fd2258588466"
+    },
+    {
+      "path": "src/data/glass-settings.ts",
+      "sha256": "e8aeb6fdd60f601371ef29b9a8cf7b07352fd655652da67a0361bd5ed4d23920"
+    },
+    {
+      "path": "src/styles/glass-lab.css",
+      "sha256": "7cd35e6edb702803124a34d041efe35f2cdfd7ab797c087e0479f38de6d6df51"
+    },
+    {
+      "path": "src/styles/glass-system.css",
+      "sha256": "6b63d8d1ce99c66839c7bc34aa48571bb10ee6ecfb3ce2afea2a373c104a062a"
+    }
+  ],
+  "validation": {
+    "browser": "Chromium",
+    "upstream": "LUTs and displacement buffers match the archived source at multiple geometries",
+    "optics": "Actual backdrop and SVG scene copy: edges change while flat centers remain stable",
+    "evidence": "work/verification/3.29.0/"
+  },
+  "assets": "Independently licensed, embedded Landmarks photography; procedural SVG in legacy component views"
+}

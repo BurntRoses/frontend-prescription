@@ -1,0 +1,49 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table.tsx
+@@ -5 +5,2 @@
+-  useTable,
++  useReactTable,
++  flexRender,
+@@ -8 +9 @@
+-  type ColumnVisibilityState,
++  type VisibilityState,
+@@ -20 +21 @@
+-} from "@/registry/new-york-v4/ui/table"
++} from "../../ui/table"
+@@ -22 +23 @@
+-import { features, type TasksTableFeatures } from "./data-table-features"
++import { features } from "./data-table-features"
+@@ -27 +28 @@
+-  columns: ColumnDef<TasksTableFeatures, TData>[]
++  columns: ColumnDef<TData, any>[]
+@@ -37 +38 @@
+-    React.useState<ColumnVisibilityState>({})
++    React.useState<VisibilityState>({})
+@@ -43,2 +44,11 @@
+-  const table = useTable({
+-    features,
++  React.useEffect(() => {
++    const ids = new Set(data.map((row) => String((row as { id: string }).id)))
++    setRowSelection((selected) => {
++      const remaining = Object.fromEntries(Object.entries(selected).filter(([id]) => ids.has(id)))
++      return Object.keys(remaining).length === Object.keys(selected).length ? selected : remaining
++    })
++  }, [data])
++
++  const table = useReactTable({
++    ...features<TData>(),
++    getRowId: (row) => String((row as { id: string }).id),
+@@ -77,3 +87 @@
+-                      {header.isPlaceholder ? null : (
+-                        <table.FlexRender header={header} />
+-                      )}
++                      {header.isPlaceholder ? null : flexRender(header.column.columnDef.header, header.getContext())}
+@@ -95 +103 @@
+-                      <table.FlexRender cell={cell} />
++                      {flexRender(cell.column.columnDef.cell, cell.getContext())}
+@@ -103 +111 @@
+-                  colSpan={columns.length}
++                  colSpan={table.getVisibleLeafColumns().length}
+@@ -106 +114 @@
+-                  No results.
++                  没有匹配的任务

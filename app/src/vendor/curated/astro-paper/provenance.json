@@ -1,0 +1,50 @@
+{
+  "id": "astro-paper",
+  "repository": "https://github.com/satnaing/astro-paper",
+  "commit": "3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a",
+  "commitDate": "2026-11-01T09:00:31Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/astro-paper/src/components/Card.astro.source",
+      "originalPath": "src/components/Card.astro",
+      "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/components/Card.astro",
+      "bytes": 843,
+      "sha256": "10813712df303a18bebef2fc62a266420d9cf1d7d948e8794de92f4fd73ad196",
+      "gitBlob": "323757e6d4879926c71013a4089b8efd70b9fe5e",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/astro-paper/src/components/Pagination.astro.source",
+      "originalPath": "src/components/Pagination.astro",
+      "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/components/Pagination.astro",
+      "bytes": 1317,
+      "sha256": "a2741bb4963ddef9c5f72e4a39e6389e62c41596d425afb3ecbf84c82e07bdd9",
+      "gitBlob": "810825da220c214a72c1f665b4e46741d5b64f97",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/astro-paper/src/pages/search.astro.source",
+      "originalPath": "src/pages/search.astro",
+      "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/pages/search.astro",
+      "bytes": 5295,
+      "sha256": "998a9c40c227621ac447b34c72208ee5a219543c03e9203e9a77cbac1d8cb31d",
+      "gitBlob": "6ec022d5fdd2cc67317b4f979da0bbfcc3a44bde",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/astro-paper/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/LICENSE",
+      "bytes": 1066,
+      "sha256": "23ca5f42e2e8cb508433a08f3c0793fdd4c8558d79675b358e8ebc9e0bade70d",
+      "gitBlob": "fa7c7912cbfd0dc2da335a26e7098da334349198",
+      "kind": "license"
+    }
+  ]
+}

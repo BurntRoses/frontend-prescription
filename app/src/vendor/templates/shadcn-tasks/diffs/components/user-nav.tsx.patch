@@ -1,0 +1,53 @@
+--- apps/v4/app/(app)/examples/tasks/components/user-nav.tsx
++++ src/components/upstream/shadcn/tasks/components/user-nav.tsx
+@@ -4,3 +4,2 @@
+-  AvatarImage,
+-} from "@/registry/new-york-v4/ui/avatar"
+-import { Button } from "@/registry/new-york-v4/ui/button"
++} from "../../ui/avatar"
++import { Button } from "../../ui/button"
+@@ -14 +12,0 @@
+-  DropdownMenuShortcut,
+@@ -16 +14,2 @@
+-} from "@/registry/new-york-v4/ui/dropdown-menu"
++} from "../../ui/dropdown-menu"
++import { useTaskActions } from "../task-actions"
+@@ -18,0 +18 @@
++  const { profile, favoritesOnly, setFavoritesOnly, setProfileOpen, exportTasks } = useTaskActions()
+@@ -22 +22 @@
+-        <Button variant="ghost" className="relative h-8 w-8 rounded-full">
++        <Button variant="ghost" className="relative h-8 w-8 rounded-full" aria-label={"打开" + profile.name + "的菜单"}>
+@@ -24,2 +24 @@
+-            <AvatarImage src="/avatars/03.png" alt="@shadcn" />
+-            <AvatarFallback>SC</AvatarFallback>
++            <AvatarFallback>{profile.name.slice(0, 1)}</AvatarFallback>
+@@ -32,3 +31,3 @@
+-            <p className="text-sm leading-none font-medium">shadcn</p>
+-            <p className="text-xs leading-none text-muted-foreground">
+-              m@example.com
++            <p className="text-sm leading-none font-medium">{profile.name}</p>
++            <p className="text-sm leading-none text-muted-foreground">
++              {profile.role}
+@@ -40,13 +39,3 @@
+-          <DropdownMenuItem>
+-            Profile
+-            <DropdownMenuShortcut>⇧⌘P</DropdownMenuShortcut>
+-          </DropdownMenuItem>
+-          <DropdownMenuItem>
+-            Billing
+-            <DropdownMenuShortcut>⌘B</DropdownMenuShortcut>
+-          </DropdownMenuItem>
+-          <DropdownMenuItem>
+-            Settings
+-            <DropdownMenuShortcut>⌘S</DropdownMenuShortcut>
+-          </DropdownMenuItem>
+-          <DropdownMenuItem>New Team</DropdownMenuItem>
++          <DropdownMenuItem onSelect={() => requestAnimationFrame(() => setProfileOpen(true))}>编辑成员资料</DropdownMenuItem>
++          <DropdownMenuItem onSelect={() => setFavoritesOnly(!favoritesOnly)}>{favoritesOnly ? "显示全部任务" : "仅看收藏任务"}</DropdownMenuItem>
++          <DropdownMenuItem onSelect={exportTasks}>导出任务文件</DropdownMenuItem>
+@@ -54,5 +42,0 @@
+-        <DropdownMenuSeparator />
+-        <DropdownMenuItem>
+-          Log out
+-          <DropdownMenuShortcut>⇧⌘Q</DropdownMenuShortcut>
+-        </DropdownMenuItem>

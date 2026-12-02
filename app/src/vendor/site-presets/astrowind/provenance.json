@@ -1,0 +1,1973 @@
+{
+  "schema": "frontend-prescription/website-source-v1",
+  "id": "astrowind",
+  "directory": "astrowind",
+  "repository": "https://github.com/arthelokyo/astrowind",
+  "commit": "59b7e373d87503686b81bcfb6c7d8f3923eaf698",
+  "originalPath": ".",
+  "license": "MIT",
+  "changes": [
+    "按原始 package-lock 固定直接依赖",
+    "SSR 内联 zod，修复嵌入组件的 ESM/CJS 互操作",
+    "声明 pnpm 原生构建依赖"
+  ],
+  "licenseFile": "LICENSE.md",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "originalPath": ".dockerignore",
+      "sha256": "064b9f3ffe8a729018ccf1cbc83a30f85cc64305ea251d551cafed5ef1ea71c4",
+      "originalSha256": "064b9f3ffe8a729018ccf1cbc83a30f85cc64305ea251d551cafed5ef1ea71c4",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".editorconfig",
+      "originalPath": ".editorconfig",
+      "sha256": "ecc58fed69452725a84685b05a51b086997dfa2b3b4d3af710248b0074d7bcb7",
+      "originalSha256": "ecc58fed69452725a84685b05a51b086997dfa2b3b4d3af710248b0074d7bcb7",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".gitignore",
+      "originalPath": ".gitignore",
+      "sha256": "abeff8049773e41285a648e262ab4b63136b3ff30cc633a4d2d3a890e142f8f0",
+      "originalSha256": "abeff8049773e41285a648e262ab4b63136b3ff30cc633a4d2d3a890e142f8f0",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".npmrc",
+      "originalPath": ".npmrc",
+      "sha256": "14d5d04bf256a5bdaca1ac38f60791580a15e692e77896fe8b8d2da88c9bb471",
+      "originalSha256": "14d5d04bf256a5bdaca1ac38f60791580a15e692e77896fe8b8d2da88c9bb471",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".prettierignore",
+      "originalPath": ".prettierignore",
+      "sha256": "716391583269af34bfc8f43e9a5944af35081f29c15f6a82949bfed8e29eb1ca",
+      "originalSha256": "716391583269af34bfc8f43e9a5944af35081f29c15f6a82949bfed8e29eb1ca",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".prettierrc.cjs",
+      "originalPath": ".prettierrc.cjs",
+      "sha256": "34800c28989f435f00a7c0a75e951d1aa3fc312b7c41391c2c4e1e9abe204a1d",
+      "originalSha256": "34800c28989f435f00a7c0a75e951d1aa3fc312b7c41391c2c4e1e9abe204a1d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": ".stackblitzrc",
+      "originalPath": ".stackblitzrc",
+      "sha256": "4009b40f4f5fdc8e80f85e8115b03d0407056ccda60edac994c5feb185c877f2",
+      "originalSha256": "4009b40f4f5fdc8e80f85e8115b03d0407056ccda60edac994c5feb185c877f2",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "Dockerfile",
+      "originalPath": "Dockerfile",
+      "sha256": "137305b9a6588fc91f31e303cf95cec577ba6fedbc1d187665725c30078c0842",
+      "originalSha256": "137305b9a6588fc91f31e303cf95cec577ba6fedbc1d187665725c30078c0842",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "LICENSE.md",
+      "originalPath": "LICENSE.md",
+      "sha256": "6b7e2fe59d6b85c47fd2de8cad65db3c37b84e8bbf662f37a7c7cc7fd1cfea25",
+      "originalSha256": "6b7e2fe59d6b85c47fd2de8cad65db3c37b84e8bbf662f37a7c7cc7fd1cfea25",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "README.md",
+      "originalPath": "README.md",
+      "sha256": "4e4c26eb6a9e65adcbfda4c30f02af6c6ae46480246c5932f35f4bb2038c7daf",
+      "originalSha256": "4e4c26eb6a9e65adcbfda4c30f02af6c6ae46480246c5932f35f4bb2038c7daf",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "astro.config.ts",
+      "originalPath": "astro.config.ts",
+      "sha256": "e62271b5f8288c2c2827a53a2ca892c76726c04d6593adebb2edd13ae8f2b832",
+      "originalSha256": "0e5891d1ab941685554e185bcf90f01f824d2588a76ea748496886b303849198",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "docker-compose.yml",
+      "originalPath": "docker-compose.yml",
+      "sha256": "fbf6419fc9876e3bda059fd4861b932bc4ce03fcf40822ae8dd3b7af79b4da2f",
+      "originalSha256": "fbf6419fc9876e3bda059fd4861b932bc4ce03fcf40822ae8dd3b7af79b4da2f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "eslint.config.js",
+      "originalPath": "eslint.config.js",
+      "sha256": "119d05952aaa58f73f928ff82415eb8c8c47e30180ed3a108d77d299bf48b8d5",
+      "originalSha256": "119d05952aaa58f73f928ff82415eb8c8c47e30180ed3a108d77d299bf48b8d5",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "netlify.toml",
+      "originalPath": "netlify.toml",
+      "sha256": "3aceb08280fb0a9495c25a78dc242e9d7725b28711834c8bbd84092817ce8e2f",
+      "originalSha256": "3aceb08280fb0a9495c25a78dc242e9d7725b28711834c8bbd84092817ce8e2f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "nginx/nginx.conf",
+      "originalPath": "nginx/nginx.conf",
+      "sha256": "7ea789d52bf078dec06d02b7a959e28989db5fc2746de4841f19919a22c2a0a6",
+      "originalSha256": "7ea789d52bf078dec06d02b7a959e28989db5fc2746de4841f19919a22c2a0a6",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "package-lock.json",
+      "originalPath": "package-lock.json",
+      "sha256": "56c0dccad1a29587ddd7e20148a8f691a91c50cdb33374dddf76837d4720ec25",
+      "originalSha256": "56c0dccad1a29587ddd7e20148a8f691a91c50cdb33374dddf76837d4720ec25",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "package.json",
+      "originalPath": "package.json",
+      "sha256": "9c1ebfa484faa417908f8f4aee35cabd88bd3cdf45af9d1eb388a0fa12cd32e5",
+      "originalSha256": "b8d64cfe30b10b4b1deb2508ee01a3f16392d70d2209e5653107847a783e7388",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "14b606d6bb3d2fb45194b01d81d51f4e16fd7d5898ba64195ce045229cd6c088",
+      "modified": false,
+      "added": true
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "344cdcceb49048a6369c8ef5c1ed26c8ed8c2fe4ba537da95c39f544c1b4f4ce",
+      "modified": false,
+      "added": true
+    },
+    {
+      "path": "public/_headers",
+      "originalPath": "public/_headers",
+      "sha256": "2ef2181407ab48b36ca1a747669c163cfe4414885fe7ac39ccb26e819ee8f837",
+      "originalSha256": "2ef2181407ab48b36ca1a747669c163cfe4414885fe7ac39ccb26e819ee8f837",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "public/decapcms/config.yml",
+      "originalPath": "public/decapcms/config.yml",
+      "sha256": "387fed9664155482714a4f2d73ec0a668511862ddcac63814a33cc488493fcc9",
+      "originalSha256": "387fed9664155482714a4f2d73ec0a668511862ddcac63814a33cc488493fcc9",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "public/decapcms/index.html",
+      "originalPath": "public/decapcms/index.html",
+      "sha256": "afe8d7df5072683ed7d12b85b4e56d3b46e7a30d7de25f47d7518a534f2ed38c",
+      "originalSha256": "afe8d7df5072683ed7d12b85b4e56d3b46e7a30d7de25f47d7518a534f2ed38c",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "public/robots.txt",
+      "originalPath": "public/robots.txt",
+      "sha256": "3a125e84a637dc3f5442bb6949fa200056f37db4627b4c2a3addc55bbb89b703",
+      "originalSha256": "3a125e84a637dc3f5442bb6949fa200056f37db4627b4c2a3addc55bbb89b703",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "sandbox.config.json",
+      "originalPath": "sandbox.config.json",
+      "sha256": "807594ae84cb894e63545fc733897e049198e1e16582604b48d26a8445957692",
+      "originalSha256": "807594ae84cb894e63545fc733897e049198e1e16582604b48d26a8445957692",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/favicons/apple-touch-icon.png",
+      "originalPath": "src/assets/favicons/apple-touch-icon.png",
+      "sha256": "1de27c4e5295fd0e849c32a7e03e816c1c09b82acc6dd13a2299798eb18afa71",
+      "originalSha256": "1de27c4e5295fd0e849c32a7e03e816c1c09b82acc6dd13a2299798eb18afa71",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/favicons/favicon.ico",
+      "originalPath": "src/assets/favicons/favicon.ico",
+      "sha256": "0252af4ff9334fe120a388f6a70cd8ba7dce3e2e47d19dc6a106105c32361916",
+      "originalSha256": "0252af4ff9334fe120a388f6a70cd8ba7dce3e2e47d19dc6a106105c32361916",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/favicons/favicon.svg",
+      "originalPath": "src/assets/favicons/favicon.svg",
+      "sha256": "2d7a310283d6f9cc753210d83224cd6db6348cb82a5536348884e5831d46203f",
+      "originalSha256": "2d7a310283d6f9cc753210d83224cd6db6348cb82a5536348884e5831d46203f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/images/app-store.png",
+      "originalPath": "src/assets/images/app-store.png",
+      "sha256": "4cd7a2ffddef89be53999ab475cf7ecb93c5caa18bf74d8bbde0cb2c29551126",
+      "originalSha256": "4cd7a2ffddef89be53999ab475cf7ecb93c5caa18bf74d8bbde0cb2c29551126",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/images/default.png",
+      "originalPath": "src/assets/images/default.png",
+      "sha256": "5d07e338b938a39a4163ab89d37fd62ef24449abaee6feeeebb09e2c26290ec1",
+      "originalSha256": "5d07e338b938a39a4163ab89d37fd62ef24449abaee6feeeebb09e2c26290ec1",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/images/google-play.png",
+      "originalPath": "src/assets/images/google-play.png",
+      "sha256": "2a9ea62e408d3eb7f7c62a48d112adeddc090afb0c8b69e60d256e2db06eb391",
+      "originalSha256": "2a9ea62e408d3eb7f7c62a48d112adeddc090afb0c8b69e60d256e2db06eb391",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/images/hero-image.png",
+      "originalPath": "src/assets/images/hero-image.png",
+      "sha256": "76f60d9db6dc2fced666973f36f210d4c70e16549d932e0f1c0aa4f9d2d81f4f",
+      "originalSha256": "76f60d9db6dc2fced666973f36f210d4c70e16549d932e0f1c0aa4f9d2d81f4f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/styles/tailwind.css",
+      "originalPath": "src/assets/styles/tailwind.css",
+      "sha256": "135f09b02db757c7ed75bc689b9f0aa92b1e9086031f0e2fa2bfc96d32ab102b",
+      "originalSha256": "135f09b02db757c7ed75bc689b9f0aa92b1e9086031f0e2fa2bfc96d32ab102b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/CustomStyles.astro",
+      "originalPath": "src/components/CustomStyles.astro",
+      "sha256": "31ff6ff1ffd7cb3ddeaa90a7e3610c5f68e6270cf23da2445f9f8b25a2f275c1",
+      "originalSha256": "31ff6ff1ffd7cb3ddeaa90a7e3610c5f68e6270cf23da2445f9f8b25a2f275c1",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/Favicons.astro",
+      "originalPath": "src/components/Favicons.astro",
+      "sha256": "3e76125b8bfe560e7fff12e5d0ee4ecbd0c138320502bba6e54699623739bef8",
+      "originalSha256": "3e76125b8bfe560e7fff12e5d0ee4ecbd0c138320502bba6e54699623739bef8",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/Logo.astro",
+      "originalPath": "src/components/Logo.astro",
+      "sha256": "0e7b075f0746bf7af42dc9091516e7050c97009a254826e681ca498049a4f40d",
+      "originalSha256": "0e7b075f0746bf7af42dc9091516e7050c97009a254826e681ca498049a4f40d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/Grid.astro",
+      "originalPath": "src/components/blog/Grid.astro",
+      "sha256": "51fe4793856fbf255efaaee3a68c38f27bc523d306d669a7493e39f7b017af3d",
+      "originalSha256": "51fe4793856fbf255efaaee3a68c38f27bc523d306d669a7493e39f7b017af3d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/GridItem.astro",
+      "originalPath": "src/components/blog/GridItem.astro",
+      "sha256": "027af11a5ea1a54ef396478f09d300b9feeaddc163b2f7258b545de2cf42870d",
+      "originalSha256": "027af11a5ea1a54ef396478f09d300b9feeaddc163b2f7258b545de2cf42870d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/Headline.astro",
+      "originalPath": "src/components/blog/Headline.astro",
+      "sha256": "0ead0513c05e7dca6f01e36740441d1fb1ce5c34f8eab5662d1368b8539191f9",
+      "originalSha256": "0ead0513c05e7dca6f01e36740441d1fb1ce5c34f8eab5662d1368b8539191f9",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/List.astro",
+      "originalPath": "src/components/blog/List.astro",
+      "sha256": "1f9d41c0c8962fc5b9c593f9c6236b136b4459a4c9206adc09a697f4986f2d18",
+      "originalSha256": "1f9d41c0c8962fc5b9c593f9c6236b136b4459a4c9206adc09a697f4986f2d18",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/ListItem.astro",
+      "originalPath": "src/components/blog/ListItem.astro",
+      "sha256": "eeb91cf961c4c4382e1522e76f86cb64ffa58c06a138c89e676d9d6c28c5b1ad",
+      "originalSha256": "eeb91cf961c4c4382e1522e76f86cb64ffa58c06a138c89e676d9d6c28c5b1ad",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/Pagination.astro",
+      "originalPath": "src/components/blog/Pagination.astro",
+      "sha256": "36f1358b2e0c6730f3e4f2e9224f45422b887eb196afa8cb73be747bc1287e48",
+      "originalSha256": "36f1358b2e0c6730f3e4f2e9224f45422b887eb196afa8cb73be747bc1287e48",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/RelatedPosts.astro",
+      "originalPath": "src/components/blog/RelatedPosts.astro",
+      "sha256": "ea01feba67f7a2c9fe7c5dadcf0fddb5880f99971c236ae679d7a76cb601f1ed",
+      "originalSha256": "ea01feba67f7a2c9fe7c5dadcf0fddb5880f99971c236ae679d7a76cb601f1ed",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/SinglePost.astro",
+      "originalPath": "src/components/blog/SinglePost.astro",
+      "sha256": "0804c825f051f168a22976e71ba485901765b35a7909608af0bd97c5724829b7",
+      "originalSha256": "0804c825f051f168a22976e71ba485901765b35a7909608af0bd97c5724829b7",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/Tags.astro",
+      "originalPath": "src/components/blog/Tags.astro",
+      "sha256": "fba9d937619327f0f368abdf3b90b0cee552c2bbfa6c080d07ee3b8c086bb0a2",
+      "originalSha256": "fba9d937619327f0f368abdf3b90b0cee552c2bbfa6c080d07ee3b8c086bb0a2",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/blog/ToBlogLink.astro",
+      "originalPath": "src/components/blog/ToBlogLink.astro",
+      "sha256": "90a3ab68d16f4a2722969300e153ae28dcc56e77567d5bcaaa79634662287be8",
+      "originalSha256": "90a3ab68d16f4a2722969300e153ae28dcc56e77567d5bcaaa79634662287be8",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/Analytics.astro",
+      "originalPath": "src/components/common/Analytics.astro",
+      "sha256": "5911c355568f981150858cc84977c5b70b60ed96037dd1bb3d16fc1b9ba56c13",
+      "originalSha256": "5911c355568f981150858cc84977c5b70b60ed96037dd1bb3d16fc1b9ba56c13",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/ApplyColorMode.astro",
+      "originalPath": "src/components/common/ApplyColorMode.astro",
+      "sha256": "532b6b5772d9acf6b0c50bc1600b27372f834776cbdb9efefdd2837bcb2a887a",
+      "originalSha256": "532b6b5772d9acf6b0c50bc1600b27372f834776cbdb9efefdd2837bcb2a887a",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/BasicScripts.astro",
+      "originalPath": "src/components/common/BasicScripts.astro",
+      "sha256": "e018ff118f81e5c3954a84861c24d8b2ba06016f049e43570330c910dc624409",
+      "originalSha256": "e018ff118f81e5c3954a84861c24d8b2ba06016f049e43570330c910dc624409",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/CommonMeta.astro",
+      "originalPath": "src/components/common/CommonMeta.astro",
+      "sha256": "0bd7ff2f54c287e4da858e6df26e91bb3ceba60201635b0fa5c842ec0eb4ee2b",
+      "originalSha256": "0bd7ff2f54c287e4da858e6df26e91bb3ceba60201635b0fa5c842ec0eb4ee2b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/Image.astro",
+      "originalPath": "src/components/common/Image.astro",
+      "sha256": "d047bef9463a7469749321c3a210da072491b5d47a3bac6cd6a79be84683dce1",
+      "originalSha256": "d047bef9463a7469749321c3a210da072491b5d47a3bac6cd6a79be84683dce1",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/Metadata.astro",
+      "originalPath": "src/components/common/Metadata.astro",
+      "sha256": "16c8444f25ca4dca151b31db473bb58dabdca4d593124f03ffcf00552ea27649",
+      "originalSha256": "16c8444f25ca4dca151b31db473bb58dabdca4d593124f03ffcf00552ea27649",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/SiteVerification.astro",
+      "originalPath": "src/components/common/SiteVerification.astro",
+      "sha256": "e911f23bf2adf7d7603f3095abfecd66e4c12347f90c7a12efeac5c08b48dd90",
+      "originalSha256": "e911f23bf2adf7d7603f3095abfecd66e4c12347f90c7a12efeac5c08b48dd90",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/SocialShare.astro",
+      "originalPath": "src/components/common/SocialShare.astro",
+      "sha256": "e67807fede1bb706a41c82cd2883c9e8695c1c73345d9b97aaf3677ac0c8ea3e",
+      "originalSha256": "e67807fede1bb706a41c82cd2883c9e8695c1c73345d9b97aaf3677ac0c8ea3e",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/SplitbeeAnalytics.astro",
+      "originalPath": "src/components/common/SplitbeeAnalytics.astro",
+      "sha256": "d959dc88f0e03d46723a73158763a247c544481424d02e1e8813ee83c4ca6138",
+      "originalSha256": "d959dc88f0e03d46723a73158763a247c544481424d02e1e8813ee83c4ca6138",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/ToggleMenu.astro",
+      "originalPath": "src/components/common/ToggleMenu.astro",
+      "sha256": "9f41a4c7602c67484d300c801b212869f4bf48312dacfd26a117097e399a3352",
+      "originalSha256": "9f41a4c7602c67484d300c801b212869f4bf48312dacfd26a117097e399a3352",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/common/ToggleTheme.astro",
+      "originalPath": "src/components/common/ToggleTheme.astro",
+      "sha256": "01df393c7bdaaf92bb7e822ff5eee9865819ea373a1da27f53401a2ad4edd6eb",
+      "originalSha256": "01df393c7bdaaf92bb7e822ff5eee9865819ea373a1da27f53401a2ad4edd6eb",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/Background.astro",
+      "originalPath": "src/components/ui/Background.astro",
+      "sha256": "4d6a8c76b9204b4ed9ebc58fa5bd14d28a54a89de217f0e0b35302428ff06333",
+      "originalSha256": "4d6a8c76b9204b4ed9ebc58fa5bd14d28a54a89de217f0e0b35302428ff06333",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/Button.astro",
+      "originalPath": "src/components/ui/Button.astro",
+      "sha256": "8c17841e5eb7327ae22c58d36e7a1d5aae5eb7c62bc37ab8f5cf5615cb0a47a5",
+      "originalSha256": "8c17841e5eb7327ae22c58d36e7a1d5aae5eb7c62bc37ab8f5cf5615cb0a47a5",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/DListItem.astro",
+      "originalPath": "src/components/ui/DListItem.astro",
+      "sha256": "1e2509d0aa85f310ef44ed031caa80cccc07710e1d3a2905da856a983b069a52",
+      "originalSha256": "1e2509d0aa85f310ef44ed031caa80cccc07710e1d3a2905da856a983b069a52",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/Form.astro",
+      "originalPath": "src/components/ui/Form.astro",
+      "sha256": "62d5d86e3a888edbe8a47a993dba5263cf872326b8c1578e673860cf7aa00805",
+      "originalSha256": "62d5d86e3a888edbe8a47a993dba5263cf872326b8c1578e673860cf7aa00805",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/Headline.astro",
+      "originalPath": "src/components/ui/Headline.astro",
+      "sha256": "6d6a7ea68889261294bed0ce2460ed12b3e4ccfa00e6d7ab879ed95caa762d3b",
+      "originalSha256": "6d6a7ea68889261294bed0ce2460ed12b3e4ccfa00e6d7ab879ed95caa762d3b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/ItemGrid.astro",
+      "originalPath": "src/components/ui/ItemGrid.astro",
+      "sha256": "f3ad63ca14d58f3c2f36ca275f81613f108ec240707e5843c07d21f0d4d77d70",
+      "originalSha256": "f3ad63ca14d58f3c2f36ca275f81613f108ec240707e5843c07d21f0d4d77d70",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/ItemGrid2.astro",
+      "originalPath": "src/components/ui/ItemGrid2.astro",
+      "sha256": "108bc5ae30840f3f03e5b123499989d35c1d1d3e095ab004b5eb820c25313387",
+      "originalSha256": "108bc5ae30840f3f03e5b123499989d35c1d1d3e095ab004b5eb820c25313387",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/Timeline.astro",
+      "originalPath": "src/components/ui/Timeline.astro",
+      "sha256": "81194710b27f1a850c84ba6ed238a887993de2ad2f60821b308120c92901741e",
+      "originalSha256": "81194710b27f1a850c84ba6ed238a887993de2ad2f60821b308120c92901741e",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/ui/WidgetWrapper.astro",
+      "originalPath": "src/components/ui/WidgetWrapper.astro",
+      "sha256": "43cf528b83f8ea18eb118e4a626ef3305852cf58bba24dadb9cbed43b0c1c256",
+      "originalSha256": "43cf528b83f8ea18eb118e4a626ef3305852cf58bba24dadb9cbed43b0c1c256",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Announcement.astro",
+      "originalPath": "src/components/widgets/Announcement.astro",
+      "sha256": "3db5bc763530eec7bacb8ca41eebb9e4ba44ce5d123b869c316cf1023e547b25",
+      "originalSha256": "3db5bc763530eec7bacb8ca41eebb9e4ba44ce5d123b869c316cf1023e547b25",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/BlogHighlightedPosts.astro",
+      "originalPath": "src/components/widgets/BlogHighlightedPosts.astro",
+      "sha256": "44df528a43213a76eefe751eb20346f97a74d230ed692ed7670971d2ed2cfe35",
+      "originalSha256": "44df528a43213a76eefe751eb20346f97a74d230ed692ed7670971d2ed2cfe35",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/BlogLatestPosts.astro",
+      "originalPath": "src/components/widgets/BlogLatestPosts.astro",
+      "sha256": "a5507369fb60aeeb728e24838ef68851d53160fdb6fdef0ff7bb7d4c49b6a0df",
+      "originalSha256": "a5507369fb60aeeb728e24838ef68851d53160fdb6fdef0ff7bb7d4c49b6a0df",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Brands.astro",
+      "originalPath": "src/components/widgets/Brands.astro",
+      "sha256": "e18ed8175548b6bca02f81ee09422d18e9ebdda9e6f8c1171252be8b387cbe51",
+      "originalSha256": "e18ed8175548b6bca02f81ee09422d18e9ebdda9e6f8c1171252be8b387cbe51",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/CallToAction.astro",
+      "originalPath": "src/components/widgets/CallToAction.astro",
+      "sha256": "c00e39daba8677099e946fb475b083c8eee2158934d3588fa7177e66cf68b5d4",
+      "originalSha256": "c00e39daba8677099e946fb475b083c8eee2158934d3588fa7177e66cf68b5d4",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Contact.astro",
+      "originalPath": "src/components/widgets/Contact.astro",
+      "sha256": "694cb02ff2fe6e6e86268d2fc591ef161c839bcd7750a6ffb0218513e4ca4f55",
+      "originalSha256": "694cb02ff2fe6e6e86268d2fc591ef161c839bcd7750a6ffb0218513e4ca4f55",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Content.astro",
+      "originalPath": "src/components/widgets/Content.astro",
+      "sha256": "4a468f3dbc8631fe1e60a18600222193c2fe522bfc7e8578720fa66e6fa7e1af",
+      "originalSha256": "4a468f3dbc8631fe1e60a18600222193c2fe522bfc7e8578720fa66e6fa7e1af",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/FAQs.astro",
+      "originalPath": "src/components/widgets/FAQs.astro",
+      "sha256": "1dfef2d286e09da8c4ef61778f2e74a4d5865992be40997ff78a714b11c200df",
+      "originalSha256": "1dfef2d286e09da8c4ef61778f2e74a4d5865992be40997ff78a714b11c200df",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Features.astro",
+      "originalPath": "src/components/widgets/Features.astro",
+      "sha256": "22d7e604e68ec9688376060bb720652203f4153dcd53ce3c1be71b2497aa33c4",
+      "originalSha256": "22d7e604e68ec9688376060bb720652203f4153dcd53ce3c1be71b2497aa33c4",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Features2.astro",
+      "originalPath": "src/components/widgets/Features2.astro",
+      "sha256": "d9895301897190bed790c6c63a2d9c2ea88daf2045cd250cbbd8a54a03fb7049",
+      "originalSha256": "d9895301897190bed790c6c63a2d9c2ea88daf2045cd250cbbd8a54a03fb7049",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Features3.astro",
+      "originalPath": "src/components/widgets/Features3.astro",
+      "sha256": "011d4eae42ffbe654ca0cab524da17ad9db888e24b099525e8fd844e86cac50b",
+      "originalSha256": "011d4eae42ffbe654ca0cab524da17ad9db888e24b099525e8fd844e86cac50b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Footer.astro",
+      "originalPath": "src/components/widgets/Footer.astro",
+      "sha256": "25d3e1351d7ed5e5f856a900deaac4ca8e4b07327c1645b33a20267d765affa6",
+      "originalSha256": "25d3e1351d7ed5e5f856a900deaac4ca8e4b07327c1645b33a20267d765affa6",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Header.astro",
+      "originalPath": "src/components/widgets/Header.astro",
+      "sha256": "835e4ecdab00ae3adb8114b66f15b32c3703fd87dce522baa35adb64980f5319",
+      "originalSha256": "835e4ecdab00ae3adb8114b66f15b32c3703fd87dce522baa35adb64980f5319",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Hero.astro",
+      "originalPath": "src/components/widgets/Hero.astro",
+      "sha256": "21bd0ccbef30471810f140da924f874d51c28d4befb186dbd4738c8726c383d6",
+      "originalSha256": "21bd0ccbef30471810f140da924f874d51c28d4befb186dbd4738c8726c383d6",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Hero2.astro",
+      "originalPath": "src/components/widgets/Hero2.astro",
+      "sha256": "44d1a64a420971036750e8f8da8203934f14e1ea0ba4e4076d0c2993dffe881f",
+      "originalSha256": "44d1a64a420971036750e8f8da8203934f14e1ea0ba4e4076d0c2993dffe881f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/HeroText.astro",
+      "originalPath": "src/components/widgets/HeroText.astro",
+      "sha256": "d2913798e253655a02a20db769ad22c4f29407c6277ab1f2421aee85ce928004",
+      "originalSha256": "d2913798e253655a02a20db769ad22c4f29407c6277ab1f2421aee85ce928004",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Note.astro",
+      "originalPath": "src/components/widgets/Note.astro",
+      "sha256": "c82b18d27e0aa4695bd2e7a9c3a752d9afd4c9646df1d6110c392a8aa5f0acf9",
+      "originalSha256": "c82b18d27e0aa4695bd2e7a9c3a752d9afd4c9646df1d6110c392a8aa5f0acf9",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Pricing.astro",
+      "originalPath": "src/components/widgets/Pricing.astro",
+      "sha256": "ac9c3d0621adc8fabba7ecc3c09402c869580352ea9c4d9256e0a53856a01890",
+      "originalSha256": "ac9c3d0621adc8fabba7ecc3c09402c869580352ea9c4d9256e0a53856a01890",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Stats.astro",
+      "originalPath": "src/components/widgets/Stats.astro",
+      "sha256": "5d40bb385eb7b51a13a868b2c44e0588db05a5739d4ef63d08cb276d4429804e",
+      "originalSha256": "5d40bb385eb7b51a13a868b2c44e0588db05a5739d4ef63d08cb276d4429804e",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Steps.astro",
+      "originalPath": "src/components/widgets/Steps.astro",
+      "sha256": "14c9bf30fdc24789a1e612553cf8591b0184b96c1c64803ed0173237c16bd45f",
+      "originalSha256": "14c9bf30fdc24789a1e612553cf8591b0184b96c1c64803ed0173237c16bd45f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Steps2.astro",
+      "originalPath": "src/components/widgets/Steps2.astro",
+      "sha256": "618305a83ab0b3d336c2d86b4c22df91de35a07f5ed748e801ccaefb3ac56e55",
+      "originalSha256": "618305a83ab0b3d336c2d86b4c22df91de35a07f5ed748e801ccaefb3ac56e55",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/components/widgets/Testimonials.astro",
+      "originalPath": "src/components/widgets/Testimonials.astro",
+      "sha256": "16e665d53d15d6a68e000ce5c6114c75bed4ddabf2c76ebe6e125ed8fa14206d",
+      "originalSha256": "16e665d53d15d6a68e000ce5c6114c75bed4ddabf2c76ebe6e125ed8fa14206d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/config.yaml",
+      "originalPath": "src/config.yaml",
+      "sha256": "ba7166fd1f26b258dd31b1ecdc4f54f33c7fa810f80e9ae4167e53705f4d8072",
+      "originalSha256": "ba7166fd1f26b258dd31b1ecdc4f54f33c7fa810f80e9ae4167e53705f4d8072",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/content/config.ts",
+      "originalPath": "src/content/config.ts",
+      "sha256": "4c9bddcc295c4caa7e3b9fcc2fcebf0b7f525246367c1b3fb37f2fdd936e2522",
+      "originalSha256": "4c9bddcc295c4caa7e3b9fcc2fcebf0b7f525246367c1b3fb37f2fdd936e2522",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/data/post/astrowind-template-in-depth.mdx",
+      "originalPath": "src/data/post/astrowind-template-in-depth.mdx",
+      "sha256": "8ab5b605a6f9c4c9041dce946f7e16e3f84f5fbea202c174101f3426ae1e378b",
+      "originalSha256": "aa031a1fbe7764c274325dc64cf7e1f7ec2370f28db8bad250183cda626a4864",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/data/post/get-started-website-with-astro-tailwind-css.md",
+      "originalPath": "src/data/post/get-started-website-with-astro-tailwind-css.md",
+      "sha256": "ec4d3f74869c64d6d2339228b8d3f0ec019d2ca4d392cc77334a37de81702927",
+      "originalSha256": "fc7a129d09c19a119da1c2ea69562af3d733e12301f4ea031f148a52a5305d35",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/data/post/how-to-customize-astrowind-to-your-brand.md",
+      "originalPath": "src/data/post/how-to-customize-astrowind-to-your-brand.md",
+      "sha256": "b2192401624c84994f2a5eb7778aa15d08fb058549e3b7db03b21c3ac7db2c8e",
+      "originalSha256": "cc8defffa1c407354881484251dca1d9a8a801614e9910740d51a59a8704c3b2",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/data/post/landing.md",
+      "originalPath": "src/data/post/landing.md",
+      "sha256": "924c3165c7be0e0d7d6bb326dad557a1bdbeea9fc0e7bec9ad7983d83e618fcf",
+      "originalSha256": "8245d7dfac7ce0ce46ed0eeae0fd12dd22d73a0243672f325848eafd537ebdb1",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/data/post/markdown-elements-demo-post.mdx",
+      "originalPath": "src/data/post/markdown-elements-demo-post.mdx",
+      "sha256": "d0b0957b655647588316b7bc9169437ed2208d98401ca799a1a3797072c2a815",
+      "originalSha256": "034bd023d59477f6f76245b345788b1c4caa8d828017e87d427a17dafdd37203",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/data/post/useful-resources-to-create-websites.md",
+      "originalPath": "src/data/post/useful-resources-to-create-websites.md",
+      "sha256": "216181fb622c286f1df291167b1ebd7e728fdfa93315a96a19e2e842102a5582",
+      "originalSha256": "b4cc36cb56484b2d6a74d0fa2ba7150a0e84e814d72a6eaf66f5b3776f2a351a",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/env.d.ts",
+      "originalPath": "src/env.d.ts",
+      "sha256": "bfb22a6dbe04b5f2b8dcf2335e19edf5a629c194d1416afc0daa8072c7a8e06a",
+      "originalSha256": "bfb22a6dbe04b5f2b8dcf2335e19edf5a629c194d1416afc0daa8072c7a8e06a",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/layouts/LandingLayout.astro",
+      "originalPath": "src/layouts/LandingLayout.astro",
+      "sha256": "8b6390f80ee0d25e6a67053e1102bbb1365ee2800a3d6e734c4982e641a22ce9",
+      "originalSha256": "8b6390f80ee0d25e6a67053e1102bbb1365ee2800a3d6e734c4982e641a22ce9",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/layouts/Layout.astro",
+      "originalPath": "src/layouts/Layout.astro",
+      "sha256": "283bbe16b7c10edcd25bfb4bd44c3186ec7731ca20a0be96379e107fee570c00",
+      "originalSha256": "283bbe16b7c10edcd25bfb4bd44c3186ec7731ca20a0be96379e107fee570c00",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/layouts/MarkdownLayout.astro",
+      "originalPath": "src/layouts/MarkdownLayout.astro",
+      "sha256": "557220db6dab43f3c07b912fcdd7fbab5ae55fc93beb4eb1086a9a47baa8a427",
+      "originalSha256": "557220db6dab43f3c07b912fcdd7fbab5ae55fc93beb4eb1086a9a47baa8a427",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/layouts/PageLayout.astro",
+      "originalPath": "src/layouts/PageLayout.astro",
+      "sha256": "ebe758b09e53129575b4916a7f6e3066be9385139d12fc8e2054842583c9d209",
+      "originalSha256": "ebe758b09e53129575b4916a7f6e3066be9385139d12fc8e2054842583c9d209",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/navigation.ts",
+      "originalPath": "src/navigation.ts",
+      "sha256": "820e4c503ef28e5bf29577161533c00b14c5af9c541244eedbc86dc780693046",
+      "originalSha256": "820e4c503ef28e5bf29577161533c00b14c5af9c541244eedbc86dc780693046",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/404.astro",
+      "originalPath": "src/pages/404.astro",
+      "sha256": "bc1c62c3247fdaf03cc68bead3140f25bef1f4d9d03d80a70d65ec605e4145cf",
+      "originalSha256": "bc1c62c3247fdaf03cc68bead3140f25bef1f4d9d03d80a70d65ec605e4145cf",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/[...blog]/[...page].astro",
+      "originalPath": "src/pages/[...blog]/[...page].astro",
+      "sha256": "7c0a8134af149fb7c31d52add74db65585e40ac3ce5e16244a0f028f1d7386df",
+      "originalSha256": "7c0a8134af149fb7c31d52add74db65585e40ac3ce5e16244a0f028f1d7386df",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/[...blog]/[category]/[...page].astro",
+      "originalPath": "src/pages/[...blog]/[category]/[...page].astro",
+      "sha256": "6309bf2860af7b6b67a3c22754f7871de0094d68f62d40b55bbef462050cf755",
+      "originalSha256": "6309bf2860af7b6b67a3c22754f7871de0094d68f62d40b55bbef462050cf755",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/[...blog]/[tag]/[...page].astro",
+      "originalPath": "src/pages/[...blog]/[tag]/[...page].astro",
+      "sha256": "a7682f381c94fdc1b17b75a136ab4e3b1ef57501956788973e448d3383abd6b7",
+      "originalSha256": "a7682f381c94fdc1b17b75a136ab4e3b1ef57501956788973e448d3383abd6b7",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/[...blog]/index.astro",
+      "originalPath": "src/pages/[...blog]/index.astro",
+      "sha256": "71d29cf26b1b6ea7aa2793390dcb3e125bd3f698f76c96483983fd7c459b90f6",
+      "originalSha256": "71d29cf26b1b6ea7aa2793390dcb3e125bd3f698f76c96483983fd7c459b90f6",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/about.astro",
+      "originalPath": "src/pages/about.astro",
+      "sha256": "89783e4b76b006955717698e637c6bd508d6935511888490ae51190445ed80d4",
+      "originalSha256": "d03c148e7d0f0f3682bad9fb43f33166ff905bc2ec8eca09ea7beb96e2a44ed0",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/contact.astro",
+      "originalPath": "src/pages/contact.astro",
+      "sha256": "fb9ef64138c7e6475c323569cd9925b65d0d194b2312028a856e0a12d742b15b",
+      "originalSha256": "fb9ef64138c7e6475c323569cd9925b65d0d194b2312028a856e0a12d742b15b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/homes/mobile-app.astro",
+      "originalPath": "src/pages/homes/mobile-app.astro",
+      "sha256": "150aa7fd996557b5b847ff3467ef79cd384bb75276376b51a4b74232645303e5",
+      "originalSha256": "2628696adc5247f4d5265673a548ecb653e656a97b9a8270676b528ef5ba5050",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/homes/personal.astro",
+      "originalPath": "src/pages/homes/personal.astro",
+      "sha256": "dd41d54cb4eceff3319e4a375bc8f6fd2b2124100c5bdb9bab0be0b2e0850937",
+      "originalSha256": "a13cb8a110c144f5ebf7da3b217a4a8bc397ef37c8ca61ec5ee87ea8d62d70f0",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/homes/saas.astro",
+      "originalPath": "src/pages/homes/saas.astro",
+      "sha256": "eb1cb829ec8fcee6a13c4f075f17209bf37080a1bc2d9bf098e08ac696ad953d",
+      "originalSha256": "45a1cead7526bb0113fbc3f7c152135c5883dad0f177c1b6cc47cadaf702efbd",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/homes/startup.astro",
+      "originalPath": "src/pages/homes/startup.astro",
+      "sha256": "731803f1a5a4f2fbac8281a8d1f9b96da9750ca7d3b63b05f305cc4b50287f15",
+      "originalSha256": "731803f1a5a4f2fbac8281a8d1f9b96da9750ca7d3b63b05f305cc4b50287f15",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/index.astro",
+      "originalPath": "src/pages/index.astro",
+      "sha256": "861d2d016122aeecf57fe210607b8e08406eab185c9e2fe0a7d4502cfd54c189",
+      "originalSha256": "acef96b0e5b4a00ebb8b07cff37ab70c187c880dcb489b58c49ae0512ee61c1a",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/click-through.astro",
+      "originalPath": "src/pages/landing/click-through.astro",
+      "sha256": "1c31b1fd7910d43331f993f50d9e13017a2c12c473427feabbce62f12f28fc4b",
+      "originalSha256": "2f0cc5251060a5c904766d4777d75e7359f8774d2783890212b0d990c970e7a9",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/lead-generation.astro",
+      "originalPath": "src/pages/landing/lead-generation.astro",
+      "sha256": "18824e1cb538f793bd207a1ff5539217ffd0e174e10d1d5e6d3f23dc831f2e81",
+      "originalSha256": "e7c417f444e2378cee6d179440d634e4a8eef41f301b675c83008411e22b4074",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/pre-launch.astro",
+      "originalPath": "src/pages/landing/pre-launch.astro",
+      "sha256": "d372c4c5928d75c4281ed14e5bc4ca8be768b35b2128890b4aa960e21c39b38f",
+      "originalSha256": "68a6fb85cd79cc6fbbe63320b442e5fc5b7b51b1b9418cd8c5cb91616a0f88b6",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/product.astro",
+      "originalPath": "src/pages/landing/product.astro",
+      "sha256": "350e60f2bdff99cc6efdabfadcf84129b44fdbf460da774e4a1ed781c3750b12",
+      "originalSha256": "5187911b860ff8dbd762092fbf4d1d3f4b11803dd88a58420bae4b3d57e25033",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/sales.astro",
+      "originalPath": "src/pages/landing/sales.astro",
+      "sha256": "b129620e5fb5b3dc6fddab06194b2f75c66800bac0bfcd4b2ea9c79ab04c1b72",
+      "originalSha256": "5c0244c4817161a76008b18b1ebf062c55391679ea6c3f48680a762a46e0981d",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/landing/subscription.astro",
+      "originalPath": "src/pages/landing/subscription.astro",
+      "sha256": "7235a9cfe6aa2e77630c90827bddfd0448241c10b2f1983c176b72fc172ce4fe",
+      "originalSha256": "f26a671ba546524629ce1095061aa38c907f50eddeced3be2498f6996c6d1f35",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/pricing.astro",
+      "originalPath": "src/pages/pricing.astro",
+      "sha256": "34e9ba20a62d02acd756332d43189f817aa46df3bd76a04a48c170f9bc197b43",
+      "originalSha256": "73bacb1fcdeb95b1ee5cdbbe73358f36db7cb80d70576225b233182b91546ca1",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/privacy.md",
+      "originalPath": "src/pages/privacy.md",
+      "sha256": "f6a9fb6cc577d6d0fea8af83c5aabec5c15128b966510738363d6e7882d46d7a",
+      "originalSha256": "f6a9fb6cc577d6d0fea8af83c5aabec5c15128b966510738363d6e7882d46d7a",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/rss.xml.ts",
+      "originalPath": "src/pages/rss.xml.ts",
+      "sha256": "a0eb74d5e37ac1328ccf810b6c34bfa0f5ebf06a12180d4497b1e3ca3940520e",
+      "originalSha256": "a0eb74d5e37ac1328ccf810b6c34bfa0f5ebf06a12180d4497b1e3ca3940520e",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/pages/services.astro",
+      "originalPath": "src/pages/services.astro",
+      "sha256": "3ee0d039040535c309c7da20638854a298ef37b34b623d96361fb62a1731d9ec",
+      "originalSha256": "1e401c19d5e7c42c1b25b3e8624973dbb239621f928763304c0a673e125c95b0",
+      "modified": true,
+      "added": false
+    },
+    {
+      "path": "src/pages/terms.md",
+      "originalPath": "src/pages/terms.md",
+      "sha256": "43cc8cb0b4b60f6dbf3e31852428a03d3c565361a60168bf2b888f7909694739",
+      "originalSha256": "43cc8cb0b4b60f6dbf3e31852428a03d3c565361a60168bf2b888f7909694739",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/types.d.ts",
+      "originalPath": "src/types.d.ts",
+      "sha256": "91d18f6b891c00abf48324346b0f291a507eb3710ce9a13ce8310c62bdc5dd1b",
+      "originalSha256": "91d18f6b891c00abf48324346b0f291a507eb3710ce9a13ce8310c62bdc5dd1b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/blog.ts",
+      "originalPath": "src/utils/blog.ts",
+      "sha256": "bd3d0a10f461dd93439fb959121bcbd78f9b0ce1d6175518f0cff5ba7305762a",
+      "originalSha256": "bd3d0a10f461dd93439fb959121bcbd78f9b0ce1d6175518f0cff5ba7305762a",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/directories.ts",
+      "originalPath": "src/utils/directories.ts",
+      "sha256": "75b49809612f83e6fb160ae75be0f27f3bb191f7876dc08ca7cac76e4d64cb9c",
+      "originalSha256": "75b49809612f83e6fb160ae75be0f27f3bb191f7876dc08ca7cac76e4d64cb9c",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/frontmatter.ts",
+      "originalPath": "src/utils/frontmatter.ts",
+      "sha256": "5271b3af94ce0ce0714fdbaf8fb4ff20a17c4eca37f4f85272c3709e3a15aaa5",
+      "originalSha256": "5271b3af94ce0ce0714fdbaf8fb4ff20a17c4eca37f4f85272c3709e3a15aaa5",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/images-optimization.ts",
+      "originalPath": "src/utils/images-optimization.ts",
+      "sha256": "e10c7f7b48cf887c7a29cfb4f427fa752fed863f64f6d1ed6b1b03b097ab85bc",
+      "originalSha256": "e10c7f7b48cf887c7a29cfb4f427fa752fed863f64f6d1ed6b1b03b097ab85bc",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/images.ts",
+      "originalPath": "src/utils/images.ts",
+      "sha256": "00097a7549bfcf7ca35bcbdf57aea596927e94ed552bb6c76ba8e8d36807ff6b",
+      "originalSha256": "00097a7549bfcf7ca35bcbdf57aea596927e94ed552bb6c76ba8e8d36807ff6b",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/permalinks.ts",
+      "originalPath": "src/utils/permalinks.ts",
+      "sha256": "f6b2b86615603b47d73cbcdbfba77b27b361405a6fa69b5b071197b56683cdd7",
+      "originalSha256": "f6b2b86615603b47d73cbcdbfba77b27b361405a6fa69b5b071197b56683cdd7",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/utils/utils.ts",
+      "originalPath": "src/utils/utils.ts",
+      "sha256": "e7b96e3a24e09b90221af3e0e692d76b28187e8b3e02bbaacac986fe5c14b066",
+      "originalSha256": "e7b96e3a24e09b90221af3e0e692d76b28187e8b3e02bbaacac986fe5c14b066",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "tailwind.config.js",
+      "originalPath": "tailwind.config.js",
+      "sha256": "f687c6b99d7dbc0c80c7e148f5b0b676ef159a221c6f5e1f20e94d18103b530f",
+      "originalSha256": "f687c6b99d7dbc0c80c7e148f5b0b676ef159a221c6f5e1f20e94d18103b530f",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "tsconfig.json",
+      "originalPath": "tsconfig.json",
+      "sha256": "53cc5572583d2492c9579987d14cb76dd7b06840b8976fd8af3cea52c3372f10",
+      "originalSha256": "53cc5572583d2492c9579987d14cb76dd7b06840b8976fd8af3cea52c3372f10",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vendor/README.md",
+      "originalPath": "vendor/README.md",
+      "sha256": "081b2ba6c479f60dd7d9b346a65de8d06338e656c74749585fef93e82ad784eb",
+      "originalSha256": "081b2ba6c479f60dd7d9b346a65de8d06338e656c74749585fef93e82ad784eb",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vendor/integration/index.ts",
+      "originalPath": "vendor/integration/index.ts",
+      "sha256": "098ebdfa2d4aa588d9ad8a51e71a8625c9d57c89abeaade8eda35109750dc205",
+      "originalSha256": "098ebdfa2d4aa588d9ad8a51e71a8625c9d57c89abeaade8eda35109750dc205",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vendor/integration/types.d.ts",
+      "originalPath": "vendor/integration/types.d.ts",
+      "sha256": "6f55431894bebf0d5831022b4bde93075c24b12ed588490c75a52dcd877ebf8d",
+      "originalSha256": "6f55431894bebf0d5831022b4bde93075c24b12ed588490c75a52dcd877ebf8d",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vendor/integration/utils/configBuilder.ts",
+      "originalPath": "vendor/integration/utils/configBuilder.ts",
+      "sha256": "f30b78c3ccd2a5acf5e4cb622b4c96d243895166582528391a3730d55e7d0d01",
+      "originalSha256": "f30b78c3ccd2a5acf5e4cb622b4c96d243895166582528391a3730d55e7d0d01",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vendor/integration/utils/loadConfig.ts",
+      "originalPath": "vendor/integration/utils/loadConfig.ts",
+      "sha256": "ac11f6fc785aaf7e4c4401c1571fe5b9f0d9579f2ae20e5b8611dbdb7fbd5913",
+      "originalSha256": "ac11f6fc785aaf7e4c4401c1571fe5b9f0d9579f2ae20e5b8611dbdb7fbd5913",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vercel.json",
+      "originalPath": "vercel.json",
+      "sha256": "ec7b92cd105d750870a708a6ef6d381aadc467f8a57925356bc221bce3c306a1",
+      "originalSha256": "ec7b92cd105d750870a708a6ef6d381aadc467f8a57925356bc221bce3c306a1",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "vscode.tailwind.json",
+      "originalPath": "vscode.tailwind.json",
+      "sha256": "0a19c001552992483eb5dc2367ac89e27daba57605ee2311eab2622bed5373c2",
+      "originalSha256": "0a19c001552992483eb5dc2367ac89e27daba57605ee2311eab2622bed5373c2",
+      "modified": false,
+      "added": false
+    },
+    {
+      "path": "src/assets/images/vendor/d8a9c77f40fcb43cdea8.jpg",
+      "sha256": "13172da50e547731ae93279c7ea2e68e54f45a0c218a1e306f0c5cc77ff144b9",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/595e24ef1891e45187ef.jpg",
+      "sha256": "b89f52c5fbd7cccde662d28bcf5548cc00f87befb9687f87af5678c4d89766aa",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/271d7ebae6dc9b013058.jpg",
+      "sha256": "269f56d242c85d8c8c6290ad85d5b4d7d896a05762b04d27519de407e9a9bd83",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/8c54cbe06ce4561f99db.jpg",
+      "sha256": "e2c62c041d93c3d53710ab659f42ad27596e83402c1ac19bebe1490e36e499f8",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/6ec6042826f602e4ffb0.jpg",
+      "sha256": "d36a3a4551c87c026a294d65b66ca43f55a3d0f4631f6f1d15b03977126fa59c",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1491349174775-aaafddd81942?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c9a39476fc11baec8f42.jpg",
+      "sha256": "4d6ec9890bbe90d7a1d91f2ddc68679d2391068f931d9bb94394ef27d7fc90d9",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/d2865b5027432f43720d.jpg",
+      "sha256": "a48652f9d00a2f3a7cfda3dffef69dc83dc011a7bf870f5931c7f2169a6971b3",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/596acc7f7ff0af4e6aa6.jpg",
+      "sha256": "deeabf62adf3dd5c2ba999876ae8327a8f8d3dc14630e34cefebf3c75bb98588",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/edb518e47157d7cfe2b1.jpg",
+      "sha256": "a085ff0256a1c70c6513b228785c89f518308805b40ece84254b0dfdb5c0fda4",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1514621166532-aa7eb1a3a2f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/dac938ad2f98a9e36a7d.jpg",
+      "sha256": "20d3c2f299af13ef43534a056c18ac38a8f3efba229d47829aa4766b67529897",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c15a9d5a97d456a685f5.jpg",
+      "sha256": "95c83ba597ffdf8fbe0f9f0ee49bd23f3afb21a4e3618974153281eb763eef04",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1516996087931-5ae405802f9f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/361e5e8425f5155bc3e3.jpg",
+      "sha256": "3d47e15c9f3537207c63c1458dbf1f1ab6dd7155a5a599480598301863c3ce9d",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/f2a173b4d6d1908d2e04.jpg",
+      "sha256": "c56c457c32a16a663b34dcfedef2a13f51a2e52233f9fbe92765f38c1885845e",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/32583c09d452841c2f04.jpg",
+      "sha256": "c0225f03b9e03c7d5b2807e3c01fd56109401dfafeb90ad3107ca6a234d34502",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1525909002-1b05e0c869d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/f854087ae582b1c6f5cd.jpg",
+      "sha256": "68dfd28c35af86f4a105259aa6a5be794a442d5ba71b3636502bdd82cf5c5ffc",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1531973486364-5fa64260d75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1658&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/cc5f0717b2e09967c025.jpg",
+      "sha256": "b812c810e4b433ee01e536030d084c6fc5c1e790c66ef2ef9f372afc8eb14fbf",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1534307671554-9a6d81f4d629?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1651&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/9d85a52bad781923601c.jpg",
+      "sha256": "0921dffaa52bdb510ae7a82c36c87aa4d4b66d7210b0f4aaeaf5d9974863acaf",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/44d6edb48dece044a863.jpg",
+      "sha256": "81d0101b676e81142aafadb019f6490ed30c238c255b874f1caf1e4f836272d8",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1536816579748-4ecb3f03d72a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/f9c2230e92ae63366228.jpg",
+      "sha256": "be28a795db22ea91ac7b893847d4a2ee6f1520e5ff68850e32bddcfde1b29485",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1545167622-3a6ac756afa4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=824&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c5e04f5db19731403af2.jpg",
+      "sha256": "0b165f431277b35cfb44c1d9527a3e26b689ecd48968d6db92294ae7a8dab31c",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1546984575-757f4f7c13cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/07c45142f28f2d7919dd.jpg",
+      "sha256": "2967eeb0a30fefc4b5f98855400a9744a444d6480b54dd3a7ad4e487e38f9bb1",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1548142813-c348350df52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=778&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/4f23aa62150ad9d140a1.jpg",
+      "sha256": "b7dfc46c48bb4fa1bc9b4681763298ff99e1189be355521c6ea78f0c5b16c09c",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1552664688-cf412ec27db2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/710692facad9878c24f3.jpg",
+      "sha256": "da946f3be32fc89c5c8e14ea033f88b7b36683f3261313d7a1874b3af29f7e17",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1554151228-14d9def656e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=772&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/8bc30ea3ef597c88d7d9.jpg",
+      "sha256": "3ce48da477a5253dea98465c38b7bd670f2ab289cebe4aa97c2a159e3dc82cc0",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1554727242-741c14fa561c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/0482d7dcd8652a537bf6.jpg",
+      "sha256": "12019ebd575df1621274a88707b6656e1416a00b271ecc9401fd5df5347669e5",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1558803116-c1b4ac867b31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/b349dcc9c75bba9723f3.jpg",
+      "sha256": "d9d856e1b959ef02c3a7ddba3b8b2eea1ec5d3f4564cb591cda05243f625f7e9",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/3ca7d5638ae8345f663a.jpg",
+      "sha256": "b772a25be85b69726f432a56164a3ba5e69f62041762f0050416d498d61e0884",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1561069934-eee225952461?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/2bdb90ee2660bc7a5611.jpg",
+      "sha256": "c700d902d2160e3fa757aedb01e1e32a76f56c4cab99ca70123307da5578393a",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1561406636-b80293969660?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/3ba8b69138b17dc6f447.jpg",
+      "sha256": "f2f6a730145404d65aab8ae9fa6d32e21984eb341ba37633d14a0d25c77c54dc",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1566492031773-4f4e44671857?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/419ffe41c55ba0bfd208.jpg",
+      "sha256": "971af8585f1f16bb3f456290f45c923e1131868db80a31aab2b9f6d11402d7be",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/0b11775eaa70bd6cc933.jpg",
+      "sha256": "2389b7765d3c137069f90268db0fd5f681c529e866175afaa05eb496fd78173a",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/df7e2445c2fc32af4f18.jpg",
+      "sha256": "50d5b1490ea69472e127ac35d21b042f243675c99ff98bc0dcba581d26a57c5f",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1593510987046-1f8fcfc512a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/b2e7b1cb6f16a9d45b63.jpg",
+      "sha256": "159755a18d41f4919eabbca404c4d528ffdcce682f6e4ea87af7d471e28481df",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1596008194705-2091cd6764d4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1639&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/d34b874672e7654b1671.jpg",
+      "sha256": "9f8b3af38707ed20686737a7978a6a86c52aa3968a0a08949842be7f48b9cdda",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1597423498219-04418210827d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/b116600b34a8a313a700.jpg",
+      "sha256": "7d8807e7b37c1524cc9b09e356f1a9221210cc122de1ed97c775908e988cdacb",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/011eac50ed903575dc1b.jpg",
+      "sha256": "62b775bf0faabc1b04ca4004c61ab40fe219e9de54ddb112845a734c66767ac4",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2194&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c657bae6d084191ca649.jpg",
+      "sha256": "7fe1eb5145944e5d0c682958b4161adac828e5438876e1241802c0fb24b32fbd",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c9e71187f56f51770742.jpg",
+      "sha256": "ab765076f437c8868c02712a877ccb424928326df18ff63d62c40d5184f9836f",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1616198814651-e71f960c3180?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/e29ee596245a3ec1fe0e.jpg",
+      "sha256": "c3b3087286c820a98672c5c3c46b4a05b653dabf292968202c9286d8f49362f6",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1618835962148-cf177563c6c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=930&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/23fd93d0d7da2bdabe88.jpg",
+      "sha256": "c487b37a44fb89009381efc47b418eff2b1fc7f5bd299bc50d7ddc120cd22eec",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1619983081563-430f63602796?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/529d1b2ca26305ca622f.jpg",
+      "sha256": "fc80a49ec48986e144e6f6093778c5c569eab998002d04179d7f13c7f3ea3bd4",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1620558138198-cfb9b4f3c294?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1671&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/8739a005d307d6002e7f.jpg",
+      "sha256": "4bd3f8d5d712d21e20386720e712fc7fdf630405082960a32f590243dfd10a67",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1621452773781-0f992fd1f5cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1626&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/c319b6439ea6085cb3ed.jpg",
+      "sha256": "37bfe7b98123458ccbb6e910ee97ba7024428bf0098027a44cfdcba8f4c8d8c5",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/7d74b1560e683313fb28.jpg",
+      "sha256": "255c13c90db399c2c2c20555c4d85fe29559218aac0fd12d295432c564b6fbf1",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1637144113536-9c6e917be447?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/3160d8c2706b9514a095.jpg",
+      "sha256": "f065c9ddac284dbc3bbd2d15d3e6c2268b4d2a82c285f2d712f303b5c7793fda",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1658248165252-71e116af1b34?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80"
+    },
+    {
+      "path": "src/assets/images/vendor/a7c7ef5a18c23642f8e0.jpg",
+      "sha256": "0af0f8d13b1a0fd094440eb8a071ed89d4283d6f2da6ff611a735cc2a93b65cb",
+      "modified": false,
+      "added": true,
+      "license": "Unsplash License",
+      "source": "https://images.unsplash.com/photo-1710170601257-242514895755?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    }
+  ],
+  "media": [
+    {
+      "key": "/flagged/photo-1570612861542-284f4c12e75f",
+      "filename": "d8a9c77f40fcb43cdea8.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "13172da50e547731ae93279c7ea2e68e54f45a0c218a1e306f0c5cc77ff144b9"
+    },
+    {
+      "key": "/photo-1438761681033-6461ffad8d80",
+      "filename": "595e24ef1891e45187ef.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "b89f52c5fbd7cccde662d28bcf5548cc00f87befb9687f87af5678c4d89766aa"
+    },
+    {
+      "key": "/photo-1453738773917-9c3eff1db985",
+      "filename": "271d7ebae6dc9b013058.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1453738773917-9c3eff1db985?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "269f56d242c85d8c8c6290ad85d5b4d7d896a05762b04d27519de407e9a9bd83"
+    },
+    {
+      "key": "/photo-1473188588951-666fce8e7c68",
+      "filename": "8c54cbe06ce4561f99db.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1473188588951-666fce8e7c68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2174&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "e2c62c041d93c3d53710ab659f42ad27596e83402c1ac19bebe1490e36e499f8"
+    },
+    {
+      "key": "/photo-1491349174775-aaafddd81942",
+      "filename": "6ec6042826f602e4ffb0.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1491349174775-aaafddd81942?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "d36a3a4551c87c026a294d65b66ca43f55a3d0f4631f6f1d15b03977126fa59c"
+    },
+    {
+      "key": "/photo-1500648767791-00dcc994a43e",
+      "filename": "c9a39476fc11baec8f42.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "4d6ec9890bbe90d7a1d91f2ddc68679d2391068f931d9bb94394ef27d7fc90d9"
+    },
+    {
+      "key": "/photo-1504384308090-c894fdcc538d",
+      "filename": "d2865b5027432f43720d.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "a48652f9d00a2f3a7cfda3dffef69dc83dc011a7bf870f5931c7f2169a6971b3"
+    },
+    {
+      "key": "/photo-1512361436605-a484bdb34b5f",
+      "filename": "596acc7f7ff0af4e6aa6.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1512361436605-a484bdb34b5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "deeabf62adf3dd5c2ba999876ae8327a8f8d3dc14630e34cefebf3c75bb98588"
+    },
+    {
+      "key": "/photo-1514621166532-aa7eb1a3a2f4",
+      "filename": "edb518e47157d7cfe2b1.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1514621166532-aa7eb1a3a2f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "a085ff0256a1c70c6513b228785c89f518308805b40ece84254b0dfdb5c0fda4"
+    },
+    {
+      "key": "/photo-1516321497487-e288fb19713f",
+      "filename": "dac938ad2f98a9e36a7d.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1516321497487-e288fb19713f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "20d3c2f299af13ef43534a056c18ac38a8f3efba229d47829aa4766b67529897"
+    },
+    {
+      "key": "/photo-1516996087931-5ae405802f9f",
+      "filename": "c15a9d5a97d456a685f5.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1516996087931-5ae405802f9f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "95c83ba597ffdf8fbe0f9f0ee49bd23f3afb21a4e3618974153281eb763eef04"
+    },
+    {
+      "key": "/photo-1519389950473-47ba0277781c",
+      "filename": "361e5e8425f5155bc3e3.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+        "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1740&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "3d47e15c9f3537207c63c1458dbf1f1ab6dd7155a5a599480598301863c3ce9d"
+    },
+    {
+      "key": "/photo-1521517407911-565264e7d82d",
+      "filename": "f2a173b4d6d1908d2e04.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1521517407911-565264e7d82d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "c56c457c32a16a663b34dcfedef2a13f51a2e52233f9fbe92765f38c1885845e"
+    },
+    {
+      "key": "/photo-1525909002-1b05e0c869d8",
+      "filename": "32583c09d452841c2f04.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1525909002-1b05e0c869d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=870&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "c0225f03b9e03c7d5b2807e3c01fd56109401dfafeb90ad3107ca6a234d34502"
+    },
+    {
+      "key": "/photo-1531973486364-5fa64260d75b",
+      "filename": "f854087ae582b1c6f5cd.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1531973486364-5fa64260d75b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1658&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "68dfd28c35af86f4a105259aa6a5be794a442d5ba71b3636502bdd82cf5c5ffc"
+    },
+    {
+      "key": "/photo-1534307671554-9a6d81f4d629",
+      "filename": "cc5f0717b2e09967c025.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1534307671554-9a6d81f4d629?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1651&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "b812c810e4b433ee01e536030d084c6fc5c1e790c66ef2ef9f372afc8eb14fbf"
+    },
+    {
+      "key": "/photo-1535303311164-664fc9ec6532",
+      "filename": "9d85a52bad781923601c.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1535303311164-664fc9ec6532?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "0921dffaa52bdb510ae7a82c36c87aa4d4b66d7210b0f4aaeaf5d9974863acaf"
+    },
+    {
+      "key": "/photo-1536816579748-4ecb3f03d72a",
+      "filename": "44d6edb48dece044a863.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1536816579748-4ecb3f03d72a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "81d0101b676e81142aafadb019f6490ed30c238c255b874f1caf1e4f836272d8"
+    },
+    {
+      "key": "/photo-1545167622-3a6ac756afa4",
+      "filename": "f9c2230e92ae63366228.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1545167622-3a6ac756afa4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=824&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "be28a795db22ea91ac7b893847d4a2ee6f1520e5ff68850e32bddcfde1b29485"
+    },
+    {
+      "key": "/photo-1546984575-757f4f7c13cf",
+      "filename": "c5e04f5db19731403af2.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1546984575-757f4f7c13cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "0b165f431277b35cfb44c1d9527a3e26b689ecd48968d6db92294ae7a8dab31c"
+    },
+    {
+      "key": "/photo-1548142813-c348350df52b",
+      "filename": "07c45142f28f2d7919dd.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1548142813-c348350df52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=778&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "2967eeb0a30fefc4b5f98855400a9744a444d6480b54dd3a7ad4e487e38f9bb1"
+    },
+    {
+      "key": "/photo-1552664688-cf412ec27db2",
+      "filename": "4f23aa62150ad9d140a1.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1552664688-cf412ec27db2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "b7dfc46c48bb4fa1bc9b4681763298ff99e1189be355521c6ea78f0c5b16c09c"
+    },
+    {
+      "key": "/photo-1554151228-14d9def656e4",
+      "filename": "710692facad9878c24f3.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1554151228-14d9def656e4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=772&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "da946f3be32fc89c5c8e14ea033f88b7b36683f3261313d7a1874b3af29f7e17"
+    },
+    {
+      "key": "/photo-1554727242-741c14fa561c",
+      "filename": "8bc30ea3ef597c88d7d9.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1554727242-741c14fa561c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "3ce48da477a5253dea98465c38b7bd670f2ab289cebe4aa97c2a159e3dc82cc0"
+    },
+    {
+      "key": "/photo-1558803116-c1b4ac867b31",
+      "filename": "0482d7dcd8652a537bf6.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1558803116-c1b4ac867b31?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "12019ebd575df1621274a88707b6656e1416a00b271ecc9401fd5df5347669e5"
+    },
+    {
+      "key": "/photo-1559136555-9303baea8ebd",
+      "filename": "b349dcc9c75bba9723f3.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "d9d856e1b959ef02c3a7ddba3b8b2eea1ec5d3f4564cb591cda05243f625f7e9"
+    },
+    {
+      "key": "/photo-1561069934-eee225952461",
+      "filename": "3ca7d5638ae8345f663a.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1561069934-eee225952461?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "b772a25be85b69726f432a56164a3ba5e69f62041762f0050416d498d61e0884"
+    },
+    {
+      "key": "/photo-1561406636-b80293969660",
+      "filename": "2bdb90ee2660bc7a5611.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1561406636-b80293969660?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "c700d902d2160e3fa757aedb01e1e32a76f56c4cab99ca70123307da5578393a"
+    },
+    {
+      "key": "/photo-1566492031773-4f4e44671857",
+      "filename": "3ba8b69138b17dc6f447.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1566492031773-4f4e44671857?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "f2f6a730145404d65aab8ae9fa6d32e21984eb341ba37633d14a0d25c77c54dc"
+    },
+    {
+      "key": "/photo-1576153192621-7a3be10b356e",
+      "filename": "419ffe41c55ba0bfd208.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1576153192621-7a3be10b356e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "971af8585f1f16bb3f456290f45c923e1131868db80a31aab2b9f6d11402d7be"
+    },
+    {
+      "key": "/photo-1580481072645-022f9a6dbf27",
+      "filename": "0b11775eaa70bd6cc933.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1580481072645-022f9a6dbf27?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "2389b7765d3c137069f90268db0fd5f681c529e866175afaa05eb496fd78173a"
+    },
+    {
+      "key": "/photo-1593510987046-1f8fcfc512a0",
+      "filename": "df7e2445c2fc32af4f18.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1593510987046-1f8fcfc512a0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "50d5b1490ea69472e127ac35d21b042f243675c99ff98bc0dcba581d26a57c5f"
+    },
+    {
+      "key": "/photo-1596008194705-2091cd6764d4",
+      "filename": "b2e7b1cb6f16a9d45b63.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1596008194705-2091cd6764d4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1639&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "159755a18d41f4919eabbca404c4d528ffdcce682f6e4ea87af7d471e28481df"
+    },
+    {
+      "key": "/photo-1597423498219-04418210827d",
+      "filename": "d34b874672e7654b1671.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1597423498219-04418210827d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "9f8b3af38707ed20686737a7978a6a86c52aa3968a0a08949842be7f48b9cdda"
+    },
+    {
+      "key": "/photo-1599566150163-29194dcaad36",
+      "filename": "b116600b34a8a313a700.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1599566150163-29194dcaad36?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "7d8807e7b37c1524cc9b09e356f1a9221210cc122de1ed97c775908e988cdacb"
+    },
+    {
+      "key": "/photo-1600132806370-bf17e65e942f",
+      "filename": "011eac50ed903575dc1b.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2194&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "62b775bf0faabc1b04ca4004c61ab40fe219e9de54ddb112845a734c66767ac4"
+    },
+    {
+      "key": "/photo-1611462985358-60d3498e0364",
+      "filename": "c657bae6d084191ca649.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1611462985358-60d3498e0364?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "7fe1eb5145944e5d0c682958b4161adac828e5438876e1241802c0fb24b32fbd"
+    },
+    {
+      "key": "/photo-1616198814651-e71f960c3180",
+      "filename": "c9e71187f56f51770742.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1616198814651-e71f960c3180?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "ab765076f437c8868c02712a877ccb424928326df18ff63d62c40d5184f9836f"
+    },
+    {
+      "key": "/photo-1618835962148-cf177563c6c0",
+      "filename": "e29ee596245a3ec1fe0e.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1618835962148-cf177563c6c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=930&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "c3b3087286c820a98672c5c3c46b4a05b653dabf292968202c9286d8f49362f6"
+    },
+    {
+      "key": "/photo-1619983081563-430f63602796",
+      "filename": "23fd93d0d7da2bdabe88.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1619983081563-430f63602796?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "c487b37a44fb89009381efc47b418eff2b1fc7f5bd299bc50d7ddc120cd22eec"
+    },
+    {
+      "key": "/photo-1620558138198-cfb9b4f3c294",
+      "filename": "529d1b2ca26305ca622f.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1620558138198-cfb9b4f3c294?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1671&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "fc80a49ec48986e144e6f6093778c5c569eab998002d04179d7f13c7f3ea3bd4"
+    },
+    {
+      "key": "/photo-1621452773781-0f992fd1f5cb",
+      "filename": "8739a005d307d6002e7f.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1621452773781-0f992fd1f5cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1626&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "4bd3f8d5d712d21e20386720e712fc7fdf630405082960a32f590243dfd10a67"
+    },
+    {
+      "key": "/photo-1635070041078-e363dbe005cb",
+      "filename": "c319b6439ea6085cb3ed.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "37bfe7b98123458ccbb6e910ee97ba7024428bf0098027a44cfdcba8f4c8d8c5"
+    },
+    {
+      "key": "/photo-1637144113536-9c6e917be447",
+      "filename": "7d74b1560e683313fb28.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1637144113536-9c6e917be447?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1674&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "255c13c90db399c2c2c20555c4d85fe29559218aac0fd12d295432c564b6fbf1"
+    },
+    {
+      "key": "/photo-1658248165252-71e116af1b34",
+      "filename": "3160d8c2706b9514a095.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1658248165252-71e116af1b34?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=928&q=80"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "f065c9ddac284dbc3bbd2d15d3e6c2268b4d2a82c285f2d712f303b5c7793fda"
+    },
+    {
+      "key": "/photo-1710170601257-242514895755",
+      "filename": "a7c7ef5a18c23642f8e0.jpg",
+      "originalUrls": [
+        "https://images.unsplash.com/photo-1710170601257-242514895755?q=80&w=2832&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      ],
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "sha256": "0af0f8d13b1a0fd094440eb8a071ed89d4283d6f2da6ff611a735cc2a93b65cb"
+    }
+  ],
+  "archiveSha256": "6903cbdf0ab219f0e7d6298261b5e21269699e6a4bf6e7d0df84532ad92cd1ac"
+}

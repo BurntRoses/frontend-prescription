@@ -1,0 +1,37 @@
+{
+  "id": "vaul",
+  "name": "Vaul",
+  "repository": "https://github.com/emilkowalski/vaul",
+  "commit": "3e97aac6a38e4481bade71d7233ed6002e80f9b0",
+  "license": "MIT",
+  "licenseFile": "LICENSE.md",
+  "frameworks": [
+    "context-drawer"
+  ],
+  "adoption": "触屏停靠点与抽屉交互",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE.md",
+      "localPath": "src/vendor/frameworks/vaul/LICENSE.md",
+      "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/LICENSE.md",
+      "bytes": 1070,
+      "sha256": "b09b9ccf866cc09b502d9cf4679e2461beb1469709ea0c6a30009766e10b3acf"
+    },
+    {
+      "originalPath": "src/use-snap-points.ts",
+      "localPath": "src/vendor/frameworks/vaul/src/use-snap-points.ts",
+      "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/src/use-snap-points.ts",
+      "bytes": 10133,
+      "sha256": "c763c9c613eba8579da93cad3f5878f795e8dbb5c5098cf852838cae3511ecc8"
+    },
+    {
+      "originalPath": "src/index.tsx",
+      "localPath": "src/vendor/frameworks/vaul/src/index.tsx",
+      "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/src/index.tsx",
+      "bytes": 38337,
+      "sha256": "1bc911d9909c75e475cccd7a685eae65459849941981837327367666ad5222ee"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:09.140974+00:00"
+}

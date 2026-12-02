@@ -1,0 +1,33 @@
+[
+  {
+    "id": "anti-slop",
+    "repository": "https://github.com/miqdadbadjuber/anti-slop",
+    "commit": "4520786d3dff09eb295a2c563c7fab50063f00fb",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "antislop.md",
+      "skills/antislop-ui/SKILL.md",
+      "skills/antislop-copywriting/SKILL.md",
+      "skills/antislop-human/SKILL.md"
+    ],
+    "adoption": "原则中文改写、对比样本和参数映射"
+  },
+  {
+    "id": "huashu-design",
+    "repository": "https://github.com/alchaincyf/huashu-design",
+    "commit": "e8d1148a80d5a281d4247cffe320add3df017928",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "references/typography.md",
+      "references/critique-guide.md",
+      "references/modules/web.md",
+      "references/design-styles.md",
+      "assets/style-specimens/web/01-editorial-brutalism.html",
+      "assets/style-specimens/web/15-utility-colorful-docs.html",
+      "assets/style-specimens/web/20-kenya-hara-white-gallery.html"
+    ],
+    "adoption": "排版与评审规范、原始网页样张；未使用贴纸资源"
+  }
+]

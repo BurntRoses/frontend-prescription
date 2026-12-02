@@ -1,0 +1,197 @@
+{
+  "repository": "https://github.com/paper-design/shaders",
+  "license": "Apache-2.0",
+  "version": "0.0.82",
+  "adoption": "Seven published shaders and unmodified npm preset parameters. Local controls, pointer springs and Activity playhead retention.",
+  "files": [
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/NOTICE",
+      "sha256": "06cf1515dc4628ae4a10f04f394ce746c6edba1ad0ed5d3f7df7ab1781dfe868"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/package.json",
+      "sha256": "1a60dad0f29b124088bf581da3a1972af99efcfcd260c55dfe2aed96156407b1"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/god-rays.js",
+      "sha256": "d609c1285e90c073903bc6d1fa3d9c18da7e14e9a2c606351f0527ce32baf4f0"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shader-mount.js",
+      "sha256": "6788f1b826df8cb159243df400140d22cea5a301e0c7163b73a6110c0fcbc7e3"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/use-merge-refs.js",
+      "sha256": "68e428e107984debf1bf095f2479001e91564adb106a76ff0c45d810190fb893"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/set-min-image-size.js",
+      "sha256": "443e4da1eccc0f2a017e306ff7168c8f22bfd1d46f5ce2dc69ca28911021c5b8"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/color-props-are-equal.js",
+      "sha256": "60177adcaae59bdc8cdb8dbd9035d3f69f62ad02e33b90106ff616e0f91a135a"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/liquid-metal.js",
+      "sha256": "6703cf426c9e8045bc1414fbb7080feb2ba353df88f75a8926debc09fbd8071c"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/transparent-pixel.js",
+      "sha256": "5eac8945b772c651cd2bc5bd227a0550de5ec037e34a9388f551cc77f9b2c427"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/suspend.js",
+      "sha256": "c4e61b8fcd586d7e26821feae9903b3666451ce3af69605f489209bd9f46800e"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/mesh-gradient.js",
+      "sha256": "51325a00ff8025a6753b06a79d54feb665b79fec11f1b7512e95f45ed55555ab"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/grain-gradient.js",
+      "sha256": "425e6cfa14a264c3350490f1590d24d7f767be78c2dafe0333fa52281247c3a6"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/warp.js",
+      "sha256": "90d250b15d0365737fcec1b9537b80a00227cb7984b9de3f9ab7bfb066b56673"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/metaballs.js",
+      "sha256": "368eb45be4f4a4f568e255e9eae0892489b2a8bdca4c04751543835b1e8e06cd"
+    },
+    {
+      "package": "@paper-design/shaders-react",
+      "version": "0.0.82",
+      "path": "react/dist/shaders/paper-texture.js",
+      "sha256": "e4efad5daeaa0c07541f1c885afef7d044736fd2d4374d26e16ff442fc47e0f9"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/NOTICE",
+      "sha256": "06cf1515dc4628ae4a10f04f394ce746c6edba1ad0ed5d3f7df7ab1781dfe868"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/package.json",
+      "sha256": "1017251446a31f92123af5bd72e7141a7a0c9614af0e2a81b880d6c836d4d847"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/god-rays.js",
+      "sha256": "861cd1325a9b438d8932228d537325d00ace5a4b3b91bf2f54e78ffb5c3128c3"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shader-sizing.js",
+      "sha256": "db0eb176c9a66c03653770a542adcf4cf8efc07b0929d9e257f49c05d82013fe"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shader-utils.js",
+      "sha256": "26ba187ff4b02715bd98d8ff409c508efcc3881a1f45ceeb08d00b71b145eb2e"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/liquid-metal.js",
+      "sha256": "b48c26dfe41f184e753cd523d914468ade3f19981f67a88c0c0f074e08dd645b"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/mesh-gradient.js",
+      "sha256": "aad38aed891d48c9a7f1fd0da8935492f44b657db37a66b4fdf111996c746424"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/grain-gradient.js",
+      "sha256": "0a02d7e5856c2341b8440ad3d976e225ffcac8b60482c8d0a231fc25068ae207"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/warp.js",
+      "sha256": "8faec5567786dfaeecc1a74b34eca29fc13e58f3c47a43d28570bc1e680af27d"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/metaballs.js",
+      "sha256": "4d6a75ff351ab1a227aa49e2206158ee495aa907125793d27954ec0a3797e1ed"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shaders/paper-texture.js",
+      "sha256": "4d95c3c00b2f3cb14753ce94c7b7a03225e4eef3a9e090a8361a27e8c0919acd"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/shader-mount.js",
+      "sha256": "b16cac7a0fc2cbe4b8aecc1c7c0be79a4dcc69d96ced3a3c99e69f7262c3a858"
+    },
+    {
+      "package": "@paper-design/shaders",
+      "version": "0.0.82",
+      "path": "core/dist/vertex-shader.js",
+      "sha256": "cd9856f2e071e0c18794dd9c5a1663c11d72cbc68b0403b555d190f412b3e8db"
+    }
+  ],
+  "documentation": [
+    "https://shaders.paper.design/god-rays",
+    "https://shaders.paper.design/liquid-metal",
+    "https://shaders.paper.design/mesh-gradient",
+    "https://shaders.paper.design/grain-gradient",
+    "https://shaders.paper.design/warp",
+    "https://shaders.paper.design/metaballs",
+    "https://shaders.paper.design/paper-texture"
+  ]
+}

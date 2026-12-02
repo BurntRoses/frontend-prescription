@@ -1,0 +1,48 @@
+[
+  {
+    "id": "neobrutalism",
+    "name": "neobrutalism-components",
+    "repository": "https://github.com/ekmas/neobrutalism-components",
+    "commit": "3306a802724874a85f93079702b2795370a279d4",
+    "license": "MIT",
+    "files": [
+      "registry.json",
+      "LICENSE",
+      "src/components/ui/tabs.tsx.source",
+      "src/components/ui/button.tsx.source",
+      "src/components/ui/checkbox.tsx.source",
+      "src/styling/globals.css"
+    ],
+    "registry": [
+      {
+        "file": "src/components/ui/button.tsx",
+        "sha256": "d1bf412ba924f553d73cd8d96ec56af7798b8fcf2db660f36b2ee3b8048a270b",
+        "registry": "https://www.neobrutalism.dev/r/button.json"
+      },
+      {
+        "file": "src/components/ui/checkbox.tsx",
+        "sha256": "2b864431334ef4bcc47742deb03d5b8d0b8710d3c8d17cf5174ea73ad9cc0259",
+        "registry": "https://www.neobrutalism.dev/r/checkbox.json"
+      },
+      {
+        "file": "src/components/ui/tabs.tsx",
+        "sha256": "18d6cb752813fb212e71903bd5d2be42f3df128af35602dea3ebdfd87de10486",
+        "registry": "https://www.neobrutalism.dev/r/tabs.json"
+      }
+    ],
+    "localDir": "neobrutalism-components"
+  },
+  {
+    "id": "terminalcss",
+    "name": "terminal.css",
+    "repository": "https://github.com/Gioni06/terminal.css",
+    "commit": "9f1659540ca95e2b86ea2a23d8050a0c9287d85c",
+    "license": "MIT",
+    "files": [
+      "LICENSE",
+      "lib/terminal.css"
+    ],
+    "registry": [],
+    "localDir": "terminal.css"
+  }
+]

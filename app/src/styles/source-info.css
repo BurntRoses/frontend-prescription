@@ -1,0 +1,40 @@
+/* A quiet entry; provenance appears only after an explicit request. */
+.source-info-trigger,.source-info-close {display:inline-grid;place-items:center;flex:none;width:36px;height:36px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--muted);cursor:pointer;transition:background 160ms,color 160ms,transform 160ms}
+.source-info-trigger:hover,.source-info-close:hover {background:var(--surface-2);color:var(--ink)}
+.source-info-close:active {transform:scale(.94)}
+.source-info-overlay {position:fixed;inset:0;z-index:3200;background:#17241c38;animation:source-info-fade 180ms ease-out}
+.source-info-panel {position:fixed;z-index:3201;top:50%;left:50%;transform:translate(-50%,-50%);width:min(520px,calc(100vw - 64px));max-height:min(720px,calc(100dvh - 80px));display:flex;flex-direction:column;gap:20px;padding:28px;background:var(--surface,#fff);color:var(--ink,#28322c);border-radius:18px;box-shadow:0 24px 80px #12251d24;font:15px/1.5 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;animation:source-info-arrive 220ms cubic-bezier(.22,1,.36,1)}
+.source-info-panel>header {display:flex;align-items:center;justify-content:space-between;gap:20px}
+.source-info-panel h2 {font-size:20px;font-weight:600;margin:0}
+.source-info-tabs {padding:4px;background:var(--canvas);border-radius:10px;align-self:flex-start}
+.source-info-tabs>button {font-size:14px}
+.source-info-search {display:flex;align-items:center;gap:10px;flex:none;padding:10px 12px;background:var(--canvas);color:var(--muted);border-radius:9px}
+.source-info-search input {min-width:0;width:100%;padding:0;border:0;background:transparent;font:inherit;color:var(--ink)}
+.source-info-search:focus-within {color:var(--ink)}
+.source-info-list {overflow:auto;min-height:0;overscroll-behavior:contain}
+.source-info-entry {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.source-info-entry:last-child {border:0}
+.source-info-entry>div {display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px;min-width:0}
+.source-info-entry h3 {font-size:15px;line-height:1.5;font-weight:550;margin:0}
+.source-info-entry>div>span {font-size:14px;color:var(--muted)}
+.source-info-entry nav {display:flex;gap:16px;flex:none}
+.source-info-panel a {color:var(--ink);text-decoration:none}
+.source-info-entry a {display:inline-flex;align-items:center;gap:4px;font-size:14px}
+.source-info-panel a:hover {color:var(--accent)}
+.source-info-component,.source-info-reference {display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.source-info-component {font-weight:550}
+.source-info-empty {padding:30px 0;color:var(--muted);text-align:center}
+.preset-heading-actions,.atlas-detail-actions {display:flex;align-items:center;gap:4px}
+.atlas-detail-footer {justify-content:flex-end}
+.registry-app .workspace-layout-control {padding:3px;background:var(--surface-2);border-radius:10px;margin-right:6px}
+.registry-app .workspace-layout-control>button {min-height:32px;padding:0 10px;font-size:14px}
+.workspace-layout-control .segment-content {gap:7px}
+@keyframes source-info-fade {from {opacity:0}to {opacity:1}}
+@keyframes source-info-arrive {from {opacity:0;transform:translate(-50%,calc(-50% + 8px)) scale(.98)}to {opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@media(prefers-reduced-motion:reduce) {.source-info-panel,.source-info-overlay {animation:none}.source-info-trigger,.source-info-close {transition:none}}
+.studio-app[data-reduced=true] :is(.source-info-panel,.source-info-overlay) {animation:none}
+
+.source-info-entry{flex-wrap:wrap}.source-info-provenance{width:100%;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px}.source-info-provenance a{display:inline-flex;align-items:center;gap:4px}.source-info-provenance>span{font-size:14px}
+.source-info-entry .source-preset-capabilities,.source-info-entry .source-preset-changes{flex-basis:100%;font-size:14px;line-height:1.7;color:var(--muted)}
+
+.source-info-entry>.ui-disclosure{display:block;flex-basis:100%;width:100%}

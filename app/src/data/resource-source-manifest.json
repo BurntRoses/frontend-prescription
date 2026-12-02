@@ -1,0 +1,793 @@
+[
+  {
+    "id": "floating-ui",
+    "name": "Floating UI",
+    "repository": "https://github.com/floating-ui/floating-ui",
+    "commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "anchored-panel",
+      "supplementary-hint",
+      "contextual-commands"
+    ],
+    "adoption": "定位、交互、焦点与列表导航分层",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/floating-ui/LICENSE",
+        "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/LICENSE",
+        "bytes": 1081,
+        "sha256": "46c97b198a78dc0befc1a823ba7bcdf993726a887d0215edcce575a61b947115"
+      },
+      {
+        "originalPath": "packages/react/src/hooks/useInteractions.ts",
+        "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/hooks/useInteractions.ts",
+        "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/hooks/useInteractions.ts",
+        "bytes": 3850,
+        "sha256": "24b9adaf02fa6d521de7ca074a921804194ec94336f2a41abbc1803044e91cc1"
+      },
+      {
+        "originalPath": "packages/react/src/components/FloatingFocusManager.tsx",
+        "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/components/FloatingFocusManager.tsx",
+        "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/components/FloatingFocusManager.tsx",
+        "bytes": 26933,
+        "sha256": "201d1acb29dee2aada47387f5d489b89026fb13bd7f99db31a841b2b690c81f6"
+      },
+      {
+        "originalPath": "packages/react/src/hooks/useListNavigation.ts",
+        "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/hooks/useListNavigation.ts",
+        "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/hooks/useListNavigation.ts",
+        "bytes": 31467,
+        "sha256": "a3f3d94e97f044d335f45a4c3e3fb844dc44ebd3a50e88b20e561618d79eb128"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:10.358206+00:00"
+  },
+  {
+    "id": "embla",
+    "name": "Embla Carousel",
+    "repository": "https://github.com/davidjerleke/embla-carousel",
+    "commit": "0423b61463dd6f095d7aca810a49bbf194d6c291",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "media-sequence"
+    ],
+    "adoption": "轮播滚动、React生命周期和自动播放暂停",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/embla/LICENSE",
+        "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/LICENSE",
+        "bytes": 1066,
+        "sha256": "992490064b90ec94c302fe5f29dcc14cb44145857064e46f9ffe6c8f511c1093"
+      },
+      {
+        "originalPath": "packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "localPath": "src/vendor/frameworks/embla/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "bytes": 2170,
+        "sha256": "c4d3f3cba426ba7d96ecc731e1fe9196a37bb108cb99bf0e411b294f334de5d2"
+      },
+      {
+        "originalPath": "packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+        "localPath": "src/vendor/frameworks/embla/packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+        "url": "https://github.com/davidjerleke/embla-carousel/blob/0423b61463dd6f095d7aca810a49bbf194d6c291/packages/embla-carousel-autoplay/src/components/Autoplay.ts",
+        "bytes": 8353,
+        "sha256": "07a7361085e7110cda318a9d8bc89bb38f84958ccbd398e33d9e7b61b3df6a59"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:08.975681+00:00"
+  },
+  {
+    "id": "cmdk",
+    "name": "cmdk",
+    "repository": "https://github.com/pacocoursey/cmdk",
+    "commit": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+    "license": "MIT",
+    "licenseFile": "LICENSE.md",
+    "frameworks": [
+      "contextual-commands",
+      "search-choice"
+    ],
+    "adoption": "命令集合、检索与分组",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE.md",
+        "localPath": "src/vendor/frameworks/cmdk/LICENSE.md",
+        "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md",
+        "bytes": 1069,
+        "sha256": "b5acfd21b3b61508365224c40ec1b03ec71091248baaf989d4be916551e7d532"
+      },
+      {
+        "originalPath": "cmdk/src/index.tsx",
+        "localPath": "src/vendor/frameworks/cmdk/cmdk/src/index.tsx",
+        "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/cmdk/src/index.tsx",
+        "bytes": 32341,
+        "sha256": "3ca0e61686834305043a4c5000ee0ada7322988df85340067ad1894b734820a6"
+      },
+      {
+        "originalPath": "README.md",
+        "localPath": "src/vendor/frameworks/cmdk/README.md",
+        "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/README.md",
+        "bytes": 13979,
+        "sha256": "82b87cd7e3908a3573843c54ce2d7574b66bdca426d28e8932fe5314f502cb36"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:10.413154+00:00"
+  },
+  {
+    "id": "vaul",
+    "name": "Vaul",
+    "repository": "https://github.com/emilkowalski/vaul",
+    "commit": "3e97aac6a38e4481bade71d7233ed6002e80f9b0",
+    "license": "MIT",
+    "licenseFile": "LICENSE.md",
+    "frameworks": [
+      "context-drawer"
+    ],
+    "adoption": "触屏停靠点与抽屉交互",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE.md",
+        "localPath": "src/vendor/frameworks/vaul/LICENSE.md",
+        "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/LICENSE.md",
+        "bytes": 1070,
+        "sha256": "b09b9ccf866cc09b502d9cf4679e2461beb1469709ea0c6a30009766e10b3acf"
+      },
+      {
+        "originalPath": "src/use-snap-points.ts",
+        "localPath": "src/vendor/frameworks/vaul/src/use-snap-points.ts",
+        "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/src/use-snap-points.ts",
+        "bytes": 10133,
+        "sha256": "c763c9c613eba8579da93cad3f5878f795e8dbb5c5098cf852838cae3511ecc8"
+      },
+      {
+        "originalPath": "src/index.tsx",
+        "localPath": "src/vendor/frameworks/vaul/src/index.tsx",
+        "url": "https://github.com/emilkowalski/vaul/blob/3e97aac6a38e4481bade71d7233ed6002e80f9b0/src/index.tsx",
+        "bytes": 38337,
+        "sha256": "1bc911d9909c75e475cccd7a685eae65459849941981837327367666ad5222ee"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:09.140974+00:00"
+  },
+  {
+    "id": "zag",
+    "name": "Zag",
+    "repository": "https://github.com/chakra-ui/zag",
+    "commit": "f6f33ea8dc5017baec830f71c2b835a36db196ed",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "finite-choice",
+      "search-choice",
+      "modal-task",
+      "continuous-value",
+      "drawing-input",
+      "image-transform",
+      "encoded-transfer"
+    ],
+    "adoption": "无皮肤状态机、交互连接、轨迹、裁切与编码模型",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/zag/LICENSE",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/LICENSE",
+        "bytes": 1066,
+        "sha256": "2e9d3d03c7f5bd727f8e53dda3795edc0873e6479d0cb32225b9390c1db72433"
+      },
+      {
+        "originalPath": "packages/machines/dialog/src/dialog.machine.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/dialog/src/dialog.machine.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/dialog/src/dialog.machine.ts",
+        "bytes": 8329,
+        "sha256": "dc90dbd223bd489c55410f11d1d99446ee30a65aa98611c7ca6163e242101e7e"
+      },
+      {
+        "originalPath": "packages/machines/combobox/src/combobox.machine.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/combobox/src/combobox.machine.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/combobox/src/combobox.machine.ts",
+        "bytes": 39070,
+        "sha256": "4e278bdedd0761a29ea0913f5b16b10e122ad4d270fc57447376de1168ae87b8"
+      },
+      {
+        "originalPath": "packages/machines/slider/src/slider.connect.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/slider/src/slider.connect.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/slider/src/slider.connect.ts",
+        "bytes": 11215,
+        "sha256": "5a555e163d69eed4a1007c0a40e24af67eedbe68ec6422588ce602d86ee923e1"
+      },
+      {
+        "originalPath": "packages/machines/signature-pad/src/signature-pad.machine.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/signature-pad/src/signature-pad.machine.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/signature-pad/src/signature-pad.machine.ts",
+        "bytes": 3811,
+        "sha256": "6b451964df1579c946dc0b9d071d4846173fa3dd1102a3134935a6b088b5519c"
+      },
+      {
+        "originalPath": "packages/machines/signature-pad/src/signature-pad.connect.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/signature-pad/src/signature-pad.connect.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/signature-pad/src/signature-pad.connect.ts",
+        "bytes": 4835,
+        "sha256": "e37a40554ba4449e2e3748fe65ce205e15fa450280260b2e750ebdb98c2744fe"
+      },
+      {
+        "originalPath": "packages/machines/image-cropper/src/image-cropper.machine.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/image-cropper/src/image-cropper.machine.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/image-cropper/src/image-cropper.machine.ts",
+        "bytes": 29846,
+        "sha256": "690cfc894420432497f4d432b0ef6c38161f80286440854ca7ab9d0d1db98240"
+      },
+      {
+        "originalPath": "packages/machines/image-cropper/src/image-cropper.connect.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/image-cropper/src/image-cropper.connect.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/image-cropper/src/image-cropper.connect.ts",
+        "bytes": 14417,
+        "sha256": "92698f1cc1c4f5450638a2e07707d96da71f93e0b3ded351a6ac83546c299376"
+      },
+      {
+        "originalPath": "packages/machines/qr-code/src/qr-code.machine.ts",
+        "localPath": "src/vendor/frameworks/zag/packages/machines/qr-code/src/qr-code.machine.ts",
+        "url": "https://github.com/chakra-ui/zag/blob/f6f33ea8dc5017baec830f71c2b835a36db196ed/packages/machines/qr-code/src/qr-code.machine.ts",
+        "bytes": 1597,
+        "sha256": "897adef816f84fe524c11d8ac89da1320fd7917b90c9195988b627021df32c8b"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:11.890844+00:00"
+  },
+  {
+    "id": "tanstack-virtual",
+    "name": "TanStack Virtual",
+    "repository": "https://github.com/TanStack/virtual",
+    "commit": "54a3f7d3cc32b373187b3802d81cb4b24ae08b0b",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "large-collection"
+    ],
+    "adoption": "动态测量与窗口化列表",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/tanstack-virtual/LICENSE",
+        "url": "https://github.com/TanStack/virtual/blob/54a3f7d3cc32b373187b3802d81cb4b24ae08b0b/LICENSE",
+        "bytes": 1079,
+        "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+      },
+      {
+        "originalPath": "packages/react-virtual/src/index.tsx",
+        "localPath": "src/vendor/frameworks/tanstack-virtual/packages/react-virtual/src/index.tsx",
+        "url": "https://github.com/TanStack/virtual/blob/54a3f7d3cc32b373187b3802d81cb4b24ae08b0b/packages/react-virtual/src/index.tsx",
+        "bytes": 12004,
+        "sha256": "c08d1cf7be0d7b390927be5a2331e2ee19f5fff2f2677ef4208cb4eed19ff7e8"
+      },
+      {
+        "originalPath": "examples/react/dynamic/src/main.tsx",
+        "localPath": "src/vendor/frameworks/tanstack-virtual/examples/react/dynamic/src/main.tsx",
+        "url": "https://github.com/TanStack/virtual/blob/54a3f7d3cc32b373187b3802d81cb4b24ae08b0b/examples/react/dynamic/src/main.tsx",
+        "bytes": 11984,
+        "sha256": "1e7955c6e41d25aa911760144024dc1eec56422237a109e3c8e1f762c8973aec"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:11.345653+00:00"
+  },
+  {
+    "id": "tanstack-query",
+    "name": "TanStack Query",
+    "repository": "https://github.com/TanStack/query",
+    "commit": "56d98b0d480f425cf8e03754c8cd850ef585a347",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "async-resource"
+    ],
+    "adoption": "请求取消、信号传播与查询状态",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/tanstack-query/LICENSE",
+        "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/LICENSE",
+        "bytes": 1079,
+        "sha256": "a405ee70c632bb938acb7ac5f210e814409b3760ea9d2329d8ed8ffcfd11a0e7"
+      },
+      {
+        "originalPath": "docs/framework/react/guides/query-cancellation.md",
+        "localPath": "src/vendor/frameworks/tanstack-query/docs/framework/react/guides/query-cancellation.md",
+        "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/docs/framework/react/guides/query-cancellation.md",
+        "bytes": 6136,
+        "sha256": "fc73340be44796b9bc3fddc7c41118a199ede9749cddad2dd21c728f5a403e2b"
+      },
+      {
+        "originalPath": "examples/react/simple/src/index.tsx",
+        "localPath": "src/vendor/frameworks/tanstack-query/examples/react/simple/src/index.tsx",
+        "url": "https://github.com/TanStack/query/blob/56d98b0d480f425cf8e03754c8cd850ef585a347/examples/react/simple/src/index.tsx",
+        "bytes": 1337,
+        "sha256": "e3f05d7f65309571155f27cdeb4e55e7967fd2c44d534316e622709fc5022b2b"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:12.093978+00:00"
+  },
+  {
+    "id": "react-aria",
+    "name": "React Aria / Stately",
+    "repository": "https://github.com/adobe/react-spectrum",
+    "commit": "360e35170568dfc99a2baaa78e6b7bdd36458d91",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "search-choice",
+      "multiple-choice",
+      "structured-records"
+    ],
+    "adoption": "异步集合、稳定标识与多选模型",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/react-aria/LICENSE",
+        "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/LICENSE",
+        "bytes": 11335,
+        "sha256": "7dfe6526888bac51759c99f9a51262ba2711a8c12a067f2181609dd9a4066b84"
+      },
+      {
+        "originalPath": "packages/react-stately/src/data/useAsyncList.ts",
+        "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/data/useAsyncList.ts",
+        "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/data/useAsyncList.ts",
+        "bytes": 13337,
+        "sha256": "fe8f4e852b630442b829d339d853f154a9b03c879f44fad8f7662d1bde15b8ff"
+      },
+      {
+        "originalPath": "packages/react-stately/src/data/useListData.ts",
+        "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/data/useListData.ts",
+        "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/data/useListData.ts",
+        "bytes": 12321,
+        "sha256": "a4f8f7929cb47fd8f6db58965957c8563e2053b2935f07dbaa6a478c0d91a843"
+      },
+      {
+        "originalPath": "packages/react-stately/src/selection/useMultipleSelectionState.ts",
+        "localPath": "src/vendor/frameworks/react-aria/packages/react-stately/src/selection/useMultipleSelectionState.ts",
+        "url": "https://github.com/adobe/react-spectrum/blob/360e35170568dfc99a2baaa78e6b7bdd36458d91/packages/react-stately/src/selection/useMultipleSelectionState.ts",
+        "bytes": 4995,
+        "sha256": "f7d89762f13a3718711ca8fcb5bf25d1b905e1a363bf5ea8a0e12fefe73d4f4f"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:13.652576+00:00"
+  },
+  {
+    "id": "govuk",
+    "name": "GOV.UK Frontend",
+    "repository": "https://github.com/alphagov/govuk-frontend",
+    "commit": "a11bd3316363ab4702fcef81d6ce06a947c464ef",
+    "license": "MIT",
+    "licenseFile": "LICENSE.txt",
+    "frameworks": [
+      "text-entry",
+      "guided-progression"
+    ],
+    "adoption": "字段错误定位与独立任务清单",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE.txt",
+        "localPath": "src/vendor/frameworks/govuk/LICENSE.txt",
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/LICENSE.txt",
+        "bytes": 1111,
+        "sha256": "c652f35b1f2e5b88eb49f1e8a935eec79b4761a81666ace576e1af723f4a9238"
+      },
+      {
+        "originalPath": "packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+        "localPath": "src/vendor/frameworks/govuk/packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/error-summary/error-summary.mjs",
+        "bytes": 5621,
+        "sha256": "8f4994210a7f6b8506daf2b2aa98687cb5fe7de0a29e39290a086dbc86b046e4"
+      },
+      {
+        "originalPath": "packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+        "localPath": "src/vendor/frameworks/govuk/packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+        "url": "https://github.com/alphagov/govuk-frontend/blob/a11bd3316363ab4702fcef81d6ce06a947c464ef/packages/govuk-frontend/src/govuk/components/task-list/template.njk",
+        "bytes": 1948,
+        "sha256": "9bec9f433629b6c6073889ee5f769b1456f11da8b4c047740b8db3f1aca96075"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:13.126196+00:00"
+  },
+  {
+    "id": "cloudscape",
+    "name": "Cloudscape",
+    "repository": "https://github.com/cloudscape-design/components",
+    "commit": "6bbfd94e89387d9988fec7a2920d48fbb00035b2",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "multiple-choice"
+    ],
+    "adoption": "表格选择范围与焦点转移",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/cloudscape/LICENSE",
+        "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/LICENSE",
+        "bytes": 10142,
+        "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+      },
+      {
+        "originalPath": "src/table/selection/use-selection.ts",
+        "localPath": "src/vendor/frameworks/cloudscape/src/table/selection/use-selection.ts",
+        "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/src/table/selection/use-selection.ts",
+        "bytes": 7243,
+        "sha256": "0f28619b99a904688972f2ff115bf093e91f40a65172cb598ce914f7e8ffc531"
+      },
+      {
+        "originalPath": "src/table/selection/use-selection-focus-move.ts",
+        "localPath": "src/vendor/frameworks/cloudscape/src/table/selection/use-selection-focus-move.ts",
+        "url": "https://github.com/cloudscape-design/components/blob/6bbfd94e89387d9988fec7a2920d48fbb00035b2/src/table/selection/use-selection-focus-move.ts",
+        "bytes": 2120,
+        "sha256": "ab727d0813a8f042b8c4cacb3111ed104c396026de8d08f4823818e1c921fb53"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:14.297117+00:00"
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon",
+    "repository": "https://github.com/carbon-design-system/carbon",
+    "commit": "fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "structured-records",
+      "paged-results"
+    ],
+    "adoption": "数据表状态与排序模型",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/carbon/LICENSE",
+        "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/LICENSE",
+        "bytes": 11339,
+        "sha256": "037b3e9eaff51477b270e9082f54b99175e4dd893548654f00995045b68294b8"
+      },
+      {
+        "originalPath": "packages/react/src/components/DataTable/state/sorting.ts",
+        "localPath": "src/vendor/frameworks/carbon/packages/react/src/components/DataTable/state/sorting.ts",
+        "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/packages/react/src/components/DataTable/state/sorting.ts",
+        "bytes": 3790,
+        "sha256": "acdb3ff3cfcc9bf066b138a959e7aed037b6741bb9fa87a1449b4e8d1d193f3e"
+      },
+      {
+        "originalPath": "packages/react/src/components/DataTable/DataTable.tsx",
+        "localPath": "src/vendor/frameworks/carbon/packages/react/src/components/DataTable/DataTable.tsx",
+        "url": "https://github.com/carbon-design-system/carbon/blob/fa75d78b0d4b9e78e1e76bf3e459f4fc12eabeef/packages/react/src/components/DataTable/DataTable.tsx",
+        "bytes": 29876,
+        "sha256": "f3b05dd1a80bcb4b1fc5647644108c415acc20eb725088740e313307176c3022"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:14.102790+00:00"
+  },
+  {
+    "id": "fluent",
+    "name": "Fluent UI",
+    "repository": "https://github.com/microsoft/fluentui",
+    "commit": "f9720c35ba893c9630f4c0389d07dc6d6fd6068d",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "state-ownership",
+      "modal-task"
+    ],
+    "adoption": "受控状态与对话框上下文",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/fluent/LICENSE",
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/LICENSE",
+        "bytes": 1212,
+        "sha256": "1434c6b2a8417d41e4db20ff3b772888e66a0069e20d928f83fa1390f44758c7"
+      },
+      {
+        "originalPath": "packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+        "localPath": "src/vendor/frameworks/fluent/packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-utilities/src/hooks/useControllableState.ts",
+        "bytes": 5002,
+        "sha256": "13eeb96bb06d1a08756363da93973d5230dc39c4b3e6144ae569344be8508193"
+      },
+      {
+        "originalPath": "packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+        "localPath": "src/vendor/frameworks/fluent/packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+        "url": "https://github.com/microsoft/fluentui/blob/f9720c35ba893c9630f4c0389d07dc6d6fd6068d/packages/react-components/react-dialog/library/src/components/Dialog/useDialog.ts",
+        "bytes": 3491,
+        "sha256": "251b108b1a51b0a3bd3d45875d1665dbbfabbd6fe9fa3534233decf444a1545e"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:14.927590+00:00"
+  },
+  {
+    "id": "primer",
+    "name": "Primer",
+    "repository": "https://github.com/primer/react",
+    "commit": "998b471a4ad78c7c23426038ef0c4a5261fc41cf",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "hierarchical-collection",
+      "modal-task"
+    ],
+    "adoption": "树形导航与焦点范围",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/primer/LICENSE",
+        "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/LICENSE",
+        "bytes": 1069,
+        "sha256": "bf4f127cb7d82ed5c00d7095616440211225f4ca3b0195a0ecd0051720df5c18"
+      },
+      {
+        "originalPath": "packages/react/src/TreeView/useRovingTabIndex.ts",
+        "localPath": "src/vendor/frameworks/primer/packages/react/src/TreeView/useRovingTabIndex.ts",
+        "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/packages/react/src/TreeView/useRovingTabIndex.ts",
+        "bytes": 8663,
+        "sha256": "16a762ef17be9922b83467399ebcf2a550390e1398e683b852a53783db4ea887"
+      },
+      {
+        "originalPath": "packages/react/src/hooks/useFocusTrap.ts",
+        "localPath": "src/vendor/frameworks/primer/packages/react/src/hooks/useFocusTrap.ts",
+        "url": "https://github.com/primer/react/blob/998b471a4ad78c7c23426038ef0c4a5261fc41cf/packages/react/src/hooks/useFocusTrap.ts",
+        "bytes": 4213,
+        "sha256": "fa58dc4ab168c58af5b26ce110c8eed757e59f860285fc2a3f10155d2f553a6f"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:15.657171+00:00"
+  },
+  {
+    "id": "spectrum-data",
+    "name": "Spectrum Design Data",
+    "repository": "https://github.com/adobe/spectrum-design-data",
+    "commit": "a43194299ffb281c755a7f632398d7bf32007390",
+    "license": "Apache-2.0",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "shared-token-language",
+      "content-layout"
+    ],
+    "adoption": "视觉配方、语义令牌与结构化设计数据",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/spectrum-data/LICENSE",
+        "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/LICENSE",
+        "bytes": 10233,
+        "sha256": "981250df8283f951cb49f9cdcaa405d49e0313b0d4f3cd174d25f709f802cfba"
+      },
+      {
+        "originalPath": "packages/design-data-spec/spec/component-visuals.md",
+        "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/component-visuals.md",
+        "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/component-visuals.md",
+        "bytes": 57044,
+        "sha256": "46b36bb19ff6b598bc66c4eff39344d948d9e93eb2aff79d1db468da3970d914"
+      },
+      {
+        "originalPath": "packages/design-data-spec/spec/taxonomy.md",
+        "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/taxonomy.md",
+        "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/taxonomy.md",
+        "bytes": 32750,
+        "sha256": "00cbf775651652d892b2bdc361b353dc6131b6e47c56e8cfe97e31c47deed5ce"
+      },
+      {
+        "originalPath": "packages/design-data-spec/spec/token-format.md",
+        "localPath": "src/vendor/frameworks/spectrum-data/packages/design-data-spec/spec/token-format.md",
+        "url": "https://github.com/adobe/spectrum-design-data/blob/a43194299ffb281c755a7f632398d7bf32007390/packages/design-data-spec/spec/token-format.md",
+        "bytes": 29803,
+        "sha256": "6c12f4d59fd42fabed28f46074c8c7d208aed7442cf539df5a62df7c49f012fb"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:20.568587+00:00"
+  },
+  {
+    "id": "uppy",
+    "name": "Uppy",
+    "repository": "https://github.com/transloadit/uppy",
+    "commit": "25c2f434932d1ecb2942efad81eff1969a79c85b",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "file-intake"
+    ],
+    "adoption": "独立文件队列、状态与文件名处理",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/uppy/LICENSE",
+        "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/LICENSE",
+        "bytes": 1104,
+        "sha256": "a0bceade78956c1954caa8dc9a8a665e78792ce94021baa15af72ffd6072b793"
+      },
+      {
+        "originalPath": "packages/@uppy/core/src/Uppy.ts",
+        "localPath": "src/vendor/frameworks/uppy/packages/@uppy/core/src/Uppy.ts",
+        "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/packages/@uppy/core/src/Uppy.ts",
+        "bytes": 72245,
+        "sha256": "090f11b8d4d1a6265cf6a69de21f806f1fc67405991388d7b95123e884b86091"
+      },
+      {
+        "originalPath": "packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+        "localPath": "src/vendor/frameworks/uppy/packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+        "url": "https://github.com/transloadit/uppy/blob/25c2f434932d1ecb2942efad81eff1969a79c85b/packages/@uppy/core/src/utils/getFileNameAndExtension.ts",
+        "bytes": 559,
+        "sha256": "c7009a1d3f3658197123e2021fe05a8d8deff11fe14a2ce55ae073a8d59ac298"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:16.743295+00:00"
+  },
+  {
+    "id": "dnd-kit",
+    "name": "dnd-kit",
+    "repository": "https://github.com/clauderic/dnd-kit",
+    "commit": "ccaf3d583903a5d0b68616310a24aec891ee0d69",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "reorderable-collection"
+    ],
+    "adoption": "排序状态、拖放与辅助技术公告",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/dnd-kit/LICENSE",
+        "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/LICENSE",
+        "bytes": 1074,
+        "sha256": "6fdf84a73d062925aa339ef281196dfee3bd73aa825739c7fdc349b360f46993"
+      },
+      {
+        "originalPath": "packages/react/src/sortable/useSortable.ts",
+        "localPath": "src/vendor/frameworks/dnd-kit/packages/react/src/sortable/useSortable.ts",
+        "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/packages/react/src/sortable/useSortable.ts",
+        "bytes": 4881,
+        "sha256": "4565c7679ae5a8e3fbd69524e3f3b1ee21dbc56f38129091a99ee9fbfa03bee8"
+      },
+      {
+        "originalPath": "packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+        "localPath": "src/vendor/frameworks/dnd-kit/packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+        "url": "https://github.com/clauderic/dnd-kit/blob/ccaf3d583903a5d0b68616310a24aec891ee0d69/packages/dom/src/core/plugins/accessibility/Accessibility.ts",
+        "bytes": 7021,
+        "sha256": "1a89f573a973ae83117dfd298c5854cce857199387476acb6f92a2f760f58025"
+      }
+    ],
+    "checkedAt": "2026-11-15T18:11:16.689629+00:00"
+  },
+  {
+    "id": "media-chrome",
+    "name": "Media Chrome",
+    "repository": "https://github.com/muxinc/media-chrome",
+    "commit": "8fd6cd210ed8590a8e1db78a603338ff7f78f9e2",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "media-playback"
+    ],
+    "adoption": "媒体状态、事件请求、控制器与局部快捷键分层",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/media-chrome/LICENSE",
+        "url": "https://github.com/muxinc/media-chrome/blob/8fd6cd210ed8590a8e1db78a603338ff7f78f9e2/LICENSE",
+        "bytes": 1053,
+        "sha256": "13faec6cc4820429b213665a1fff88e1bcfad5a3aff10956f90dea08bf45e808"
+      },
+      {
+        "originalPath": "src/js/media-controller.ts",
+        "localPath": "src/vendor/frameworks/media-chrome/src/js/media-controller.ts",
+        "url": "https://github.com/muxinc/media-chrome/blob/8fd6cd210ed8590a8e1db78a603338ff7f78f9e2/src/js/media-controller.ts",
+        "bytes": 41620,
+        "sha256": "7edccefe711be5f9197edd5b77e4f46a08427949735efaf930b846c768af1aa7"
+      },
+      {
+        "originalPath": "src/js/media-play-button.ts",
+        "localPath": "src/vendor/frameworks/media-chrome/src/js/media-play-button.ts",
+        "url": "https://github.com/muxinc/media-chrome/blob/8fd6cd210ed8590a8e1db78a603338ff7f78f9e2/src/js/media-play-button.ts",
+        "bytes": 3405,
+        "sha256": "d50b32f64861d3c457af95d8fbcae71f70874ce468354c653114cad0bbccb53b"
+      },
+      {
+        "originalPath": "src/js/media-store/media-store.ts",
+        "localPath": "src/vendor/frameworks/media-chrome/src/js/media-store/media-store.ts",
+        "url": "https://github.com/muxinc/media-chrome/blob/8fd6cd210ed8590a8e1db78a603338ff7f78f9e2/src/js/media-store/media-store.ts",
+        "bytes": 24400,
+        "sha256": "fcaf2ebe74e0c0b97aa7dfa0e8d1b1e08db2455d3acbb036735594145b73befa"
+      }
+    ],
+    "checkedAt": "2026-11-15T20:26:34.767667+00:00"
+  },
+  {
+    "id": "maplibre",
+    "name": "MapLibre GL JS",
+    "repository": "https://github.com/maplibre/maplibre-gl-js",
+    "commit": "23a5cbd4729c99dc7faac7ea7527550e1961d480",
+    "license": "BSD-3-Clause; third-party notices in LICENSE.txt",
+    "licenseFile": "LICENSE.txt",
+    "frameworks": [
+      "geographic-view"
+    ],
+    "adoption": "地图协同手势、键盘视角和页面滚动的边界",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE.txt",
+        "localPath": "src/vendor/frameworks/maplibre/LICENSE.txt",
+        "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/LICENSE.txt",
+        "bytes": 5984,
+        "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+      },
+      {
+        "originalPath": "src/ui/handler/cooperative_gestures.ts",
+        "localPath": "src/vendor/frameworks/maplibre/src/ui/handler/cooperative_gestures.ts",
+        "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/src/ui/handler/cooperative_gestures.ts",
+        "bytes": 4454,
+        "sha256": "4ce86c1a3fd333b58b917bb05cc4121b46901361c0a01cbaccd911d8646ef8d6"
+      },
+      {
+        "originalPath": "src/ui/handler/keyboard.ts",
+        "localPath": "src/vendor/frameworks/maplibre/src/ui/handler/keyboard.ts",
+        "url": "https://github.com/maplibre/maplibre-gl-js/blob/23a5cbd4729c99dc7faac7ea7527550e1961d480/src/ui/handler/keyboard.ts",
+        "bytes": 5317,
+        "sha256": "271ba826433842a617f9dee065f758e1ec8ec2be55b32efb88f4b2cb627753a9"
+      }
+    ],
+    "checkedAt": "2026-11-15T20:26:33.290478+00:00"
+  },
+  {
+    "id": "papaparse",
+    "name": "Papa Parse",
+    "repository": "https://github.com/mholt/PapaParse",
+    "commit": "7fe53c8c46cf00f7b59db403af4f2a91eaa54dc4",
+    "license": "MIT",
+    "licenseFile": "LICENSE",
+    "frameworks": [
+      "data-import"
+    ],
+    "adoption": "CSV格式、分隔、流式解析与逐行错误",
+    "status": "source-archive",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/frameworks/papaparse/LICENSE",
+        "url": "https://github.com/mholt/PapaParse/blob/7fe53c8c46cf00f7b59db403af4f2a91eaa54dc4/LICENSE",
+        "bytes": 1079,
+        "sha256": "99aa68e4b42758b09828a46515f70369e5463458ab7a990189f641af2b8d9b4e"
+      },
+      {
+        "originalPath": "papaparse.js",
+        "localPath": "src/vendor/frameworks/papaparse/papaparse.js",
+        "url": "https://github.com/mholt/PapaParse/blob/7fe53c8c46cf00f7b59db403af4f2a91eaa54dc4/papaparse.js",
+        "bytes": 51769,
+        "sha256": "058665da328b6a623d9993811a2c351c730f471030489bd0724881e27fee28f9"
+      },
+      {
+        "originalPath": "README.md",
+        "localPath": "src/vendor/frameworks/papaparse/README.md",
+        "url": "https://github.com/mholt/PapaParse/blob/7fe53c8c46cf00f7b59db403af4f2a91eaa54dc4/README.md",
+        "bytes": 3392,
+        "sha256": "4350af8813373400b8240ab3960084ea448d0c61f8d4e0f33081232b8d874f39"
+      }
+    ],
+    "checkedAt": "2026-11-15T20:26:33.530504+00:00"
+  }
+]

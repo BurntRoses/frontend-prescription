@@ -1,0 +1,31 @@
+{
+  "id": "radix-themes",
+  "name": "Radix Themes",
+  "role": "成套主题、排版、控件与可访问交互",
+  "license": "MIT",
+  "url": "https://www.radix-ui.com/themes/docs/overview/getting-started",
+  "repository": "https://github.com/radix-ui/themes",
+  "version": "3.3.0",
+  "commit": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+  "components": [
+    "Button",
+    "IconButton",
+    "Checkbox",
+    "Switch",
+    "Slider",
+    "RadioGroup",
+    "TextField",
+    "TextArea",
+    "Select",
+    "Tabs",
+    "Badge",
+    "Progress",
+    "Dialog",
+    "Card",
+    "System"
+  ],
+  "adopted": "发布包原生组件、主题和令牌；界面内容与交互由项目适配层组合",
+  "runtime": "src/components/atlas/ThemesSpecimen.tsx",
+  "packageLicense": "MIT",
+  "referenceOnly": "官方demo布局作为参考，原稿单独归档"
+}

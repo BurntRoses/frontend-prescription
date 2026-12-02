@@ -1,0 +1,46 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table-row-actions.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table-row-actions.tsx
+@@ -4 +4 @@
+-import { MoreHorizontal } from "lucide-react"
++import { MoreHorizontal } from "../task-icons"
+@@ -6 +6 @@
+-import { Button } from "@/registry/new-york-v4/ui/button"
++import { Button } from "../../ui/button"
+@@ -14 +13,0 @@
+-  DropdownMenuShortcut,
+@@ -19 +18 @@
+-} from "@/registry/new-york-v4/ui/dropdown-menu"
++} from "../../ui/dropdown-menu"
+@@ -23 +22 @@
+-import { type TasksTableFeatures } from "./data-table-features"
++import { useTaskActions } from "../task-actions"
+@@ -26 +25 @@
+-  row: Row<TasksTableFeatures, TData>
++  row: Row<TData>
+@@ -32,0 +32,2 @@
++  const actions = useTaskActions()
++  const favorite = actions.favorites.includes(task.id)
+@@ -40,0 +42 @@
++          aria-label={"操作任务 " + task.id}
+@@ -43 +45 @@
+-          <span className="sr-only">Open menu</span>
++          <span className="sr-only">打开任务操作</span>
+@@ -47,3 +49,3 @@
+-        <DropdownMenuItem>Edit</DropdownMenuItem>
+-        <DropdownMenuItem>Make a copy</DropdownMenuItem>
+-        <DropdownMenuItem>Favorite</DropdownMenuItem>
++        <DropdownMenuItem onSelect={() => requestAnimationFrame(() => actions.setEditor({ kind: "edit", task }))}>编辑任务</DropdownMenuItem>
++        <DropdownMenuItem onSelect={() => actions.copyTask(task)}>复制任务</DropdownMenuItem>
++        <DropdownMenuItem onSelect={() => actions.toggleFavorite(task)}>{favorite ? "取消收藏" : "收藏任务"}</DropdownMenuItem>
+@@ -52 +54 @@
+-          <DropdownMenuSubTrigger>Labels</DropdownMenuSubTrigger>
++          <DropdownMenuSubTrigger>标签</DropdownMenuSubTrigger>
+@@ -54 +56 @@
+-            <DropdownMenuRadioGroup value={task.label}>
++            <DropdownMenuRadioGroup value={task.label} onValueChange={(label) => actions.changeLabel(task, label)}>
+@@ -64,3 +66,2 @@
+-        <DropdownMenuItem variant="destructive">
+-          Delete
+-          <DropdownMenuShortcut>⌘⌫</DropdownMenuShortcut>
++        <DropdownMenuItem variant="destructive" onSelect={() => requestAnimationFrame(() => actions.setDeleting([task]))}>
++          删除任务

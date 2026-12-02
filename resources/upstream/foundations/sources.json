@@ -1,0 +1,54 @@
+[
+  {
+    "name": "open-props",
+    "version": "1.7.23",
+    "license": "MIT",
+    "repository": {
+      "url": "git+https://github.com/argyleink/open-props.git",
+      "type": "git"
+    },
+    "tarball": "https://registry.npmjs.org/open-props/-/open-props-1.7.23.tgz",
+    "integrity": "sha512-+xyrJmxV9QUBFbSwPROYhOg/FLXry+uuPr4R+B5EaE4556Oc18/8ZC/fL5A+/lbRSwNvA0Alh+C0KpyFWLmLZg==",
+    "files": [
+      "LICENSE",
+      "src/props.easing.css",
+      "src/props.sizes.css"
+    ],
+    "localDir": "open-props"
+  },
+  {
+    "name": "@carbon/layout",
+    "version": "11.62.0",
+    "license": "Apache-2.0",
+    "repository": {
+      "url": "git+https://github.com/carbon-design-system/carbon.git",
+      "type": "git",
+      "directory": "packages/layout"
+    },
+    "tarball": "https://registry.npmjs.org/@carbon/layout/-/layout-11.62.0.tgz",
+    "integrity": "sha512-MBXjxBkY9DNbdDmSPhPF5t+rBUJffxk/hlLlTawX901X84BFBKVtbCYy/UfFl5IytCN8mXXuCdOJ3rPOEwEX1Q==",
+    "files": [
+      "LICENSE",
+      "scss/generated/_spacing.scss"
+    ],
+    "localDir": "carbon-layout"
+  },
+  {
+    "name": "@radix-ui/themes",
+    "version": "3.3.0",
+    "license": "MIT",
+    "repository": {
+      "url": "git+https://github.com/radix-ui/themes.git",
+      "type": "git"
+    },
+    "tarball": "https://registry.npmjs.org/@radix-ui/themes/-/themes-3.3.0.tgz",
+    "integrity": "sha512-I0/h2CRNTpYNB7Mi3xFIvSsQq5a108d7kK8dTO5zp5b9HR5QJXKag6B8tjpz2ITkVYkFdkGk45doNkSr7OxwNw==",
+    "files": [
+      "LICENSE",
+      "src/styles/tokens/typography.css",
+      "src/styles/tokens/space.css",
+      "src/styles/tokens/radius.css"
+    ],
+    "localDir": "radix-ui-themes"
+  }
+]

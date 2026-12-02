@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta name="description" content="前端处方提供 13 条可验收的前端基础约束。按项目选配布局、组件、动效与文案，交给自己的 Agent 实现。">
+  <meta property="og:title" content="前端处方 · 给 Agent 的前端规范">
+  <meta property="og:description" content="在工作台试用设计选择，将处方连同业务需求交给你的 Agent。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://burntroses.github.io/frontend-prescription/assets/layout.webp">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+  <title>前端处方 · 给 Agent 的前端规范</title>
+</head>
+<body>
+<a class="skip" href="#main">跳至正文</a>
+<header class="head shell">
+  <a class="wordmark" href="./" aria-label="前端处方首页"><img src="./assets/mark.svg" width="34" height="34" alt=""><strong>前端处方</strong></a>
+  <nav aria-label="主导航"><a class="nav-preview" href="#preview">工作台预览</a><a href="#install">安装 Skill</a><a href="https://github.com/BurntRoses/frontend-prescription" lang="en">GitHub <span class="out" aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+  <section class="hero shell" aria-labelledby="headline">
+    <div class="intro">
+      <p class="eyebrow" lang="en">Frontend Prescription</p>
+      <h1 id="headline">把前端规范<br>交给 <em lang="en">Agent</em></h1>
+      <p class="lead">从 13 条基础约束开始，为项目选定布局、组件和交互。把处方和业务需求一起交给 Agent，让它在你的项目里实现，再按条验收。</p>
+      <div class="actions"><a class="action main-btn" href="./workbench/">打开工作台 <span aria-hidden="true">↗</span></a><a class="action secondary" href="#install">安装 Skill <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <figure class="specimen" aria-labelledby="specimen-name">
+      <div class="plate">
+        <img src="./assets/teapot.webp" fetchpriority="high" width="1050" height="782" alt="梅花式茶壶，壶盖与壶身呈花瓣状，左侧为壶嘴，右侧为把手。">
+        <div class="plate-head"><span class="rule-no">C01</span> 按钮稳定性</div>
+        <div class="plate-foot"><span lang="en">The Met</span><span>1982.362a, b</span></div>
+      </div>
+      <figcaption>
+        <div><span class="meta">17 世纪初 · 宜兴炻器</span><h2 id="specimen-name">梅花式茶壶</h2></div>
+        <button class="favorite" id="favorite" type="button" aria-label="收藏梅花式茶壶" aria-pressed="false" disabled>
+          <span class="favorite-face"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" aria-hidden="true"><path d="M5 3.5h10v13l-5-3.3-5 3.3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span id="favorite-label">收藏</span></span>
+        </button>
+      </figcaption>
+    </figure>
+  </section>
+  <section class="preview shell" id="preview" aria-labelledby="preview-title">
+    <div class="section-head"><div><p class="eyebrow" lang="en">Workbench</p><h2 id="preview-title">先试效果，再选规范</h2></div><a class="text-link" href="./workbench/">进入完整工作台 <span aria-hidden="true">↗</span></a></div>
+    <div class="showcase">
+      <div class="exhibits" aria-label="工作台画面">
+        <div class="choices" id="choices" aria-label="展示内容">
+          <button class="choice" data-target="layout" aria-pressed="true" type="button">布局与间距</button>
+          <button class="choice" data-target="motion" aria-pressed="false" type="button">交互反馈</button>
+          <button class="choice" data-target="gallery" aria-pressed="false" type="button">沉浸浏览</button>
+        </div>
+      </div>
+      <figure class="screen" id="layout"><img src="./assets/layout.webp" width="1500" height="912" alt="真实工作台的三栏界面，左边是规范目录，中间选择侧置大图，右边显示茶壶图录。"><figcaption>同一份图录对照四种版式，观察图片、正文和条目如何随宽度重排。</figcaption></figure>
+      <figure class="screen" id="motion" hidden><img loading="lazy" src="./assets/motion.webp" width="1500" height="912" alt="交互反馈中选中弹簧回弹，右侧显示收藏按钮、回弹曲线和时间轴。"><figcaption>按住、松开、重播。用按钮和实际运动曲线，比较表面变色、缩放归位和弹簧回弹。</figcaption></figure>
+      <figure class="screen" id="gallery" hidden><img loading="lazy" src="./assets/gallery.webp" width="1500" height="912" alt="沉浸浏览的用途与设备设置，右侧展厅预览显示器物与导航。"><figcaption>用同一套控件浏览展厅、查看馆藏和预约，再打开独立窗口检查手机与电脑。</figcaption></figure>
+      <noscript><p class="no-js">更多交互场景可在<a href="./workbench/">完整工作台</a>中体验。</p></noscript>
+    </div>
+  </section>
+  <section class="install" id="install" aria-labelledby="install-title"><div class="shell install-inner">
+    <div><p class="eyebrow" lang="en">Agent Skill</p><h2 id="install-title">装好，<br>就能调用。</h2><p class="install-intro">通用处方随 Skill 安装。已有项目处方时，把导出的 DESIGN.md 或 JSON 一起交给 Agent。</p></div>
+    <div class="instructions">
+      <div class="step"><h3>在终端安装</h3><p>需要 Node.js。命令会为本机的 Agent 安装该 Skill。</p><div class="copy-row"><code id="install-command" tabindex="0">npx --yes skills add BurntRoses/frontend-prescription --skill frontend-prescription -g -y</code><button type="button" data-copy="install-command" aria-label="复制安装命令" disabled>复制</button></div></div>
+      <div class="step"><h3>在项目里调用</h3><p>打开目标项目，把这句话和业务需求一起发给 Agent。</p><div class="copy-row"><code id="call-example" tabindex="0">使用 $frontend-prescription，按我的业务需求实现界面，并逐条验收适用的设计规范。</code><button type="button" data-copy="call-example" aria-label="复制调用示例" disabled>复制</button></div></div>
+      <span class="sr" role="status" id="notice"></span>
+    </div>
+  </div></section>
+</main>
+<footer class="shell foot"><div><a class="wordmark" href="./"><img src="./assets/mark.svg" width="26" height="26" alt=""><strong>前端处方</strong></a><a class="credit" href="https://www.metmuseum.org/art/collection/search/42323">馆藏图像 · The Met Open Access</a></div><nav aria-label="资源"><a href="https://github.com/BurntRoses/frontend-prescription">源码 ↗</a><a href="https://github.com/BurntRoses/frontend-prescription/releases/latest">发行下载 ↗</a></nav></footer>
+</body>
+</html>

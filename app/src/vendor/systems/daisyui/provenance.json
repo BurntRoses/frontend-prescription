@@ -1,0 +1,29 @@
+{
+  "id": "daisyui",
+  "name": "daisyUI",
+  "role": "官方主题、语义色、表面与CSS组件",
+  "license": "MIT",
+  "url": "https://daisyui.com/components/",
+  "repository": "https://github.com/saadeghi/daisyui",
+  "version": "5.7.50",
+  "commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec",
+  "components": [
+    "Button",
+    "Checkbox",
+    "Toggle",
+    "Radio",
+    "Range",
+    "Input",
+    "Textarea",
+    "Tabs",
+    "Badge",
+    "Progress",
+    "Card",
+    "Modal",
+    "System"
+  ],
+  "adopted": "发布包原生组件、主题和令牌；界面内容与交互由项目适配层组合",
+  "runtime": "src/components/atlas/DaisySpecimen.tsx",
+  "packageLicense": "MIT",
+  "referenceOnly": false
+}

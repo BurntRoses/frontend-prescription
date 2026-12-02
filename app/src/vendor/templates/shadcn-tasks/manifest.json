@@ -1,0 +1,272 @@
+{
+  "name": "shadcn Tasks",
+  "repository": "https://github.com/shadcn-ui/ui",
+  "commit": "4aaea19d9cff3e0908e12a8c1d504b8c5ec34610",
+  "upstreamDirectory": "apps/v4/app/(app)/examples/tasks/",
+  "license": {
+    "id": "MIT",
+    "file": "LICENSE.md",
+    "sha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f"
+  },
+  "implementation": "source-port",
+  "compatibility": "固定提交采用TanStack Table v9；本工程逐组件回迁为既有v8.21.3 API，保留表格能力、结构与算法。",
+  "files": [
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/columns.tsx",
+      "blobSha": "2bc930667e6b9c48c0e1e00969d6666567272a2a",
+      "original": "src/vendor/templates/shadcn-tasks/components/columns.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/columns.tsx",
+      "originalSha256": "73df75a9929a5f5168f79aea498c07c82df10dba6a329e52732fe5e823ad8cf3",
+      "changes": [
+        "保留官方选择、编号、任务、状态、优先级及动作列，保留单元格结构与筛选函数。",
+        "将 v9 createColumnHelper 双泛型及 columns 包装回迁为 v8 API；本地化列名和可访问名称。"
+      ],
+      "runtimeSha256": "fcc6a7322c00baf5cf82bd53d253aeb3c5c73b4a203bcc5e15a387e8d664ff02",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/columns.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-column-header.tsx",
+      "blobSha": "7c750c46b87c836e78429a505dbdc20e33fe7af7",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-column-header.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-column-header.tsx",
+      "originalSha256": "d4080a3bae2c83f83e8439e8f10b4e5436afde749f9fc7e9e287d91f230b805f",
+      "changes": [
+        "保留官方升序、降序、隐藏列菜单及图标逻辑。",
+        "更新相对导入、v8 Column 泛型和中文操作。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "d45f026dd4426f1fb8caa9dce5d5805f661ae52f83129505e780f576941fecaf",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-column-header.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-faceted-filter.tsx",
+      "blobSha": "387f09e0404930464262ccde5fd7fbf84a541a7e",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-faceted-filter.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-faceted-filter.tsx",
+      "originalSha256": "2b962189c918d4bbb65c32c6fe8d2816d29c4f0080a63b0229291306faa41b1c",
+      "changes": [
+        "保留官方 Facet 唯一值计数、Set 多选、Command 搜索、Popover 和清空筛选算法。",
+        "更新相对导入与v8类型；中文本地化；必要计数字号由text-xs改为text-sm。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "df8b237b515076d5f1fd478f03eb68712c9931b361017006c43a29b9638ac736",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-faceted-filter.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-features.ts",
+      "blobSha": "2c54fb4f280edd783fa717420b5fb276add76a59",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-features.ts.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-features.ts",
+      "originalSha256": "d1740b7887e4e55f9f033a5901597b28a84049fb5ec9653f80eebe196fd6230f",
+      "changes": [
+        "将 v9 feature registry 回迁到 v8 的 core/faceted/filtered/pagination/sorted row-model factory。",
+        "保留同一表格能力与数据处理管线，不升级工程 TanStack 主版本。"
+      ],
+      "runtimeSha256": "e948ded265685ebcc9ed19010aa1f02840aacc4954dad88d6454044374697a97",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-features.ts.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-pagination.tsx",
+      "blobSha": "942b3340e69119d24f0e3c9f4822f7984f0dd329",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-pagination.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-pagination.tsx",
+      "originalSha256": "61dab49419a93660f4e6ed30272b083c1e21116a627a92f6125856fa625769bd",
+      "changes": [
+        "保留官方每页条数、首尾页、前后页与选择计数结构。",
+        "table.state 改为 v8 getState()，本地化文字，空数据页码为0，并允许窄屏换行。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "cd41e715d39c740fa6cb2f090e5030c3d019c26250a2deacbafdf3e0389a409c",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-pagination.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-row-actions.tsx",
+      "blobSha": "2dc92ee0e490688db53f14cdb28b5beeee053d9e",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-row-actions.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-row-actions.tsx",
+      "originalSha256": "d301603722e780b222d90ad3170d7d7d12ed613c35e53f03ce8bea21ddcff7ee",
+      "changes": [
+        "保留官方 DropdownMenu、标签子菜单和单选组结构。",
+        "编辑、复制、收藏、标签、删除接本地 TaskActions；删除须确认。",
+        "移除未绑定的键盘快捷键标注。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "f1565fae00bd26a09ce6045482e40247248d95504558847512a2cc83013d5712",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-row-actions.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-toolbar.tsx",
+      "blobSha": "7cbb2565c95121afe4bafa14d6781e149476bcfd",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-toolbar.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-toolbar.tsx",
+      "originalSha256": "dca08595446c868527e93aa8649e56910329e4302c71bdc4f7be4ade8509f388",
+      "changes": [
+        "保留官方标题搜索、状态/优先级Facet、重置筛选、视图选项和新增按钮。",
+        "新增按钮接共用编辑表单；提供真实收藏筛选与所选任务批量删除。",
+        "增加中文输入名称及窄屏换行。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。",
+        "接入已选设计原则的分组间距与主次操作标记，保留原库布局和组件状态。"
+      ],
+      "runtimeSha256": "e48e8a0c186a35ed9350f50c454da31c4639d659eb821d8143b5a8da77392ad3",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-toolbar.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-view-options.tsx",
+      "blobSha": "a5978019562e87984b8ccf335fcc3204b6a788ca",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table-view-options.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table-view-options.tsx",
+      "originalSha256": "862c1cc187d56078bfd68f55e7d61862654bea8aeac4b3f0d740ec6dba123e08",
+      "changes": [
+        "保留官方可隐藏数据列的checkbox菜单与显隐算法。",
+        "本地化列名，窄屏也提供恢复隐藏列入口。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "6f85aea0bdaa7a9df332b828d7d0d99d3b2360999da5cb0f0db8450edd6d8d4f",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table-view-options.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table.tsx",
+      "blobSha": "e97dd22715ad9b38e6fdbedf7acef9808399f99e",
+      "original": "src/vendor/templates/shadcn-tasks/components/data-table.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/data-table.tsx",
+      "originalSha256": "916d3e0263c24138e84712e2deb94853bb6882d702312082979ab3273a0eb682",
+      "changes": [
+        "保留官方受控选择、显隐、筛选、排序、默认每页25条和整套表格渲染结构。",
+        "将 useTable/table.FlexRender/v9 类型对应为 v8 useReactTable/flexRender/VisibilityState。",
+        "使用稳定任务ID，并清理已删除任务的选择状态；空结果横跨当前可见列。"
+      ],
+      "runtimeSha256": "e4715211a292fe9c32a7dc4386fd9ed34d5b6ce2ba5b7e751ee95aa695a9b3b8",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/data-table.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/user-nav.tsx",
+      "blobSha": "378054f9ffaabe7ab908a4254fb0b889d98548da",
+      "original": "src/vendor/templates/shadcn-tasks/components/user-nav.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/components/user-nav.tsx",
+      "originalSha256": "fc5d91c3075e5cedf7234305b3f5d863416b6f7bcbd69c688dfab8a110f559d6",
+      "changes": [
+        "保留官方头像触发器与成员信息菜单结构。",
+        "使用文字头像，无远程资源。",
+        "用实际成员资料编辑、收藏筛选与本地JSON导出替换原稿未实现的账户/账单/团队/退出操作。"
+      ],
+      "runtimeSha256": "9e27bcbfdb2cf741c14091ea4647a90873bb8ae9db505f26597d19bcfdfd2d94",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/components/user-nav.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/data.tsx",
+      "blobSha": "c4792ba82c20c0073dd3e341e8ca5a8ce6b4bbd0",
+      "original": "src/vendor/templates/shadcn-tasks/data/data.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/data/data.tsx",
+      "originalSha256": "1e7ea15afa1cdfc6136f58338cb8e68fe681af43717f9a8fe8912eb04310648c",
+      "changes": [
+        "保留官方标签、状态、优先级值与对应Lucide图标；显示标签中文化。",
+        "3.23：基础版保留原图标，协作组合按语义切换至 Phosphor。"
+      ],
+      "runtimeSha256": "99659f179e864359d06b212b91e45d57b2c27038624dd9a0275d025d50cfe52e",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/data/data.tsx.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/schema.ts",
+      "blobSha": "72000c0ec9a7d6ef43e37721436c1fc9af38994f",
+      "original": "src/vendor/templates/shadcn-tasks/data/schema.ts.source",
+      "runtime": "src/components/upstream/shadcn/tasks/data/schema.ts",
+      "originalSha256": "18572d6f57525a5cd9060178932331ac95e84708870871b639d9927f5608bc0c",
+      "changes": [
+        "原样采用官方 Zod schema。"
+      ],
+      "runtimeSha256": "18572d6f57525a5cd9060178932331ac95e84708870871b639d9927f5608bc0c",
+      "status": "unchanged"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/seed.ts",
+      "blobSha": "f77630856ed35904d75c51dcffd31849e7915b7b",
+      "original": "src/vendor/templates/shadcn-tasks/data/seed.ts.source",
+      "runtime": null,
+      "originalSha256": "48b01a6f0a51c73b6eeec7ba9632de1f4ae522d402710cd9b02f7b4fc25ba4df",
+      "changes": [
+        "完整收录原稿供追溯；随机种子生成器不进入运行包。"
+      ],
+      "status": "source-only"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/tasks.json",
+      "blobSha": "433e35373eea35d7bce0d7aed165275d6be4e92f",
+      "original": "src/vendor/templates/shadcn-tasks/data/tasks.json.source",
+      "runtime": "src/components/upstream/shadcn/tasks/data/tasks.json",
+      "originalSha256": "4b87d00afcec42bfc2d5908e59b48c00fc20c98e23d2cad8b78fa146acbfe99a",
+      "changes": [
+        "以48条独立中文产品/研发任务替换上游随机英文演示数据；字段与取值符合官方schema。"
+      ],
+      "runtimeSha256": "c65348bb140fed8851b59c8683c3c9d499dd4c4838728730b8a5f564d74d4e67",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/data/tasks.json.patch"
+    },
+    {
+      "upstreamPath": "apps/v4/app/(app)/examples/tasks/page.tsx",
+      "blobSha": "79692b7bac43c4829744423f80398b7dd92f9a5d",
+      "original": "src/vendor/templates/shadcn-tasks/page.tsx.source",
+      "runtime": "src/components/upstream/shadcn/tasks/page.tsx",
+      "originalSha256": "be5290055ce3f89acc3189d774f343724f364953bbf00bdfbcbe7133e02388e6",
+      "changes": [
+        "保留官方标题、成员菜单和 DataTable 页面组合。",
+        "移除 Next.js metadata、fs/path 服务端读取与移动端截图占位，改为浏览器本地数据和真实响应式表格。",
+        "新增 TasksProvider 与实际动作对话框。",
+        "保留单一主标题；移除常驻说明；成功通知使用aria-live，保存错误就地展示。",
+        "3.23：共享组件组合与处方适配，原稿和固定提交保留。",
+        "接入已选设计原则的分组间距与主次操作标记，保留原库布局和组件状态。"
+      ],
+      "runtimeSha256": "d98decab8f8c1aac17654836eeec1c0e1d0f2444467d5c281787ede7f2892a23",
+      "status": "adapted",
+      "diff": "src/vendor/templates/shadcn-tasks/diffs/page.tsx.patch"
+    }
+  ],
+  "extensions": [
+    {
+      "runtime": "src/components/upstream/shadcn/tasks/task-actions.tsx",
+      "purpose": "本地Zod校验/持久状态，新增编辑共用表单，删除确认，成员编辑与JSON导出。",
+      "storageKey": "prescription-shadcn-tasks-v1",
+      "sha256": "08b5d2440d6f99484bc416422478686ecedb07a89aeb8c64e5ab31cd2b5b709c",
+      "presentationReference": {
+        "upstreamPath": "apps/v4/registry/new-york-v4/ui/dialog.tsx",
+        "original": "src/vendor/templates/shadcn-tasks/supporting/dialog.tsx.source"
+      }
+    }
+  ],
+  "runtimeDependencies": [
+    "react",
+    "react-dom",
+    "@tanstack/react-table",
+    "lucide-react",
+    "zod",
+    "@radix-ui/react-dialog"
+  ],
+  "sharedUi": [
+    "avatar",
+    "badge",
+    "button",
+    "checkbox",
+    "command",
+    "dropdown-menu",
+    "input",
+    "label",
+    "popover",
+    "select",
+    "separator",
+    "table"
+  ],
+  "validation": {
+    "typecheck": "通过限定入口严格TypeScript检查；未运行服务或全项目build。",
+    "blobVerification": "15个任务原始文件的Git blob SHA与固定提交tree逐一相等。"
+  }
+}

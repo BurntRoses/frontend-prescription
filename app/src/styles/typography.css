@@ -1,0 +1,15 @@
+.typography-library{display:grid;gap:20px;min-width:0;color:var(--ink);container:font-library / inline-size}
+.typography-family-filter{justify-self:start;flex-wrap:wrap;background:transparent;padding:0;gap:4px}
+.typography-family-filter>button{min-height:36px;padding:7px 11px;font-size:15px}
+.typography-font-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(var(--sample-min),100%),1fr));gap:var(--sample-gap);min-width:0}
+.typography-font-option{display:grid;grid-template-columns:minmax(0,1fr) 18px;align-items:center;gap:6px 12px;width:100%;min-width:0;min-height:76px;padding:8px 10px;border:0;border-radius:8px;background:transparent;color:var(--ink);text-align:left;cursor:pointer;transition:background-color 160ms,color 160ms}
+.typography-font-option:hover{background:var(--surface-2)}
+.typography-font-option[data-state=checked]{background:var(--accent-soft);color:var(--accent)}
+.typography-font-option:focus-visible{background:var(--ink);color:var(--surface)}
+.typography-font-name{grid-row:1;grid-column:1;font-size:14px;font-weight:500;line-height:20px;white-space:nowrap}
+.typography-row-specimen{grid-row:2;grid-column:1/-1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:22px;font-weight:400;line-height:1.45}
+.typography-choice-state{grid-row:1;grid-column:2}.typography-choice-state,.typography-choice-state>span{display:grid;place-items:center;min-height:20px}
+.typography-loading{min-height:100px;display:grid;place-items:center;font-size:15px;color:var(--muted)}
+@container font-library (max-width:380px){.typography-font-option{padding:8px}.typography-row-specimen{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.typography-font-option{transition:none}}
+.studio-app[data-reduced=true] .typography-font-option{transition:none}

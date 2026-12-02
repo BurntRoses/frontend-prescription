@@ -1,0 +1,92 @@
+[
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/columns.tsx",
+    "blobSha": "2bc930667e6b9c48c0e1e00969d6666567272a2a",
+    "original": "src/vendor/templates/shadcn-tasks/components/columns.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/columns.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-column-header.tsx",
+    "blobSha": "7c750c46b87c836e78429a505dbdc20e33fe7af7",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-column-header.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-column-header.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-faceted-filter.tsx",
+    "blobSha": "387f09e0404930464262ccde5fd7fbf84a541a7e",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-faceted-filter.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-faceted-filter.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-features.ts",
+    "blobSha": "2c54fb4f280edd783fa717420b5fb276add76a59",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-features.ts.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-features.ts"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-pagination.tsx",
+    "blobSha": "942b3340e69119d24f0e3c9f4822f7984f0dd329",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-pagination.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-pagination.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-row-actions.tsx",
+    "blobSha": "2dc92ee0e490688db53f14cdb28b5beeee053d9e",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-row-actions.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-row-actions.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-toolbar.tsx",
+    "blobSha": "7cbb2565c95121afe4bafa14d6781e149476bcfd",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-toolbar.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-toolbar.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table-view-options.tsx",
+    "blobSha": "a5978019562e87984b8ccf335fcc3204b6a788ca",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table-view-options.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table-view-options.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/data-table.tsx",
+    "blobSha": "e97dd22715ad9b38e6fdbedf7acef9808399f99e",
+    "original": "src/vendor/templates/shadcn-tasks/components/data-table.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/data-table.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/components/user-nav.tsx",
+    "blobSha": "378054f9ffaabe7ab908a4254fb0b889d98548da",
+    "original": "src/vendor/templates/shadcn-tasks/components/user-nav.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/components/user-nav.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/data.tsx",
+    "blobSha": "c4792ba82c20c0073dd3e341e8ca5a8ce6b4bbd0",
+    "original": "src/vendor/templates/shadcn-tasks/data/data.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/data/data.tsx"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/schema.ts",
+    "blobSha": "72000c0ec9a7d6ef43e37721436c1fc9af38994f",
+    "original": "src/vendor/templates/shadcn-tasks/data/schema.ts.source",
+    "runtime": "src/components/upstream/shadcn/tasks/data/schema.ts"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/seed.ts",
+    "blobSha": "f77630856ed35904d75c51dcffd31849e7915b7b",
+    "original": "src/vendor/templates/shadcn-tasks/data/seed.ts.source",
+    "runtime": null
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/data/tasks.json",
+    "blobSha": "433e35373eea35d7bce0d7aed165275d6be4e92f",
+    "original": "src/vendor/templates/shadcn-tasks/data/tasks.json.source",
+    "runtime": "src/components/upstream/shadcn/tasks/data/tasks.json"
+  },
+  {
+    "upstreamPath": "apps/v4/app/(app)/examples/tasks/page.tsx",
+    "blobSha": "79692b7bac43c4829744423f80398b7dd92f9a5d",
+    "original": "src/vendor/templates/shadcn-tasks/page.tsx.source",
+    "runtime": "src/components/upstream/shadcn/tasks/page.tsx"
+  }
+]

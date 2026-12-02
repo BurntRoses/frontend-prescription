@@ -1,0 +1,50 @@
+{
+  "id": "kibo",
+  "repository": "https://github.com/shadcnblocks/kibo",
+  "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+  "commitDate": "2026-05-04T06:00:08Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/kibo/packages/combobox/index.tsx.source",
+      "originalPath": "packages/combobox/index.tsx",
+      "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/combobox/index.tsx",
+      "bytes": 7530,
+      "sha256": "ad7e6aeeb6e7a6505878cdfe701e169a82c592101ee06f2c833362aa0eee68b8",
+      "gitBlob": "5487202dd019d5c1512fa6785f4ba0739904f9b6",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kibo/packages/choicebox/index.tsx.source",
+      "originalPath": "packages/choicebox/index.tsx",
+      "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/choicebox/index.tsx",
+      "bytes": 2679,
+      "sha256": "4795f41f7db23cd2d059d3344a4c0662e6c039a3c9424791aaef741ade9f992f",
+      "gitBlob": "75e0fa10e4eda4c2b552d37eec6a4c082f2587c9",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kibo/apps/docs/examples/pricing.tsx.source",
+      "originalPath": "apps/docs/examples/pricing.tsx",
+      "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/apps/docs/examples/pricing.tsx",
+      "bytes": 5310,
+      "sha256": "95ba737a6e20416a8b1e4e68069acd3e5be10f140b24932fd0774a6e8fcbd60d",
+      "gitBlob": "d377192486d7bfbfcf9e89edf18abc7392dc1c2d",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/kibo/license.md",
+      "originalPath": "license.md",
+      "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/license.md",
+      "bytes": 1068,
+      "sha256": "1fe9198b595ddadef7e2d99e3e1698c036db61c81e91c7b42df90d59f563b2ba",
+      "gitBlob": "e01f0f824a42e798cf03032f6f0f1e0023ae7f12",
+      "kind": "license"
+    }
+  ]
+}

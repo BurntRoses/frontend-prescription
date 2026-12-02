@@ -1,0 +1,38 @@
+{
+  "id": "cmdk",
+  "name": "cmdk",
+  "repository": "https://github.com/pacocoursey/cmdk",
+  "commit": "dd2250ed608443e8f32bafc5fa2d1d07a3746aa3",
+  "license": "MIT",
+  "licenseFile": "LICENSE.md",
+  "frameworks": [
+    "contextual-commands",
+    "search-choice"
+  ],
+  "adoption": "命令集合、检索与分组",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE.md",
+      "localPath": "src/vendor/frameworks/cmdk/LICENSE.md",
+      "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/LICENSE.md",
+      "bytes": 1069,
+      "sha256": "b5acfd21b3b61508365224c40ec1b03ec71091248baaf989d4be916551e7d532"
+    },
+    {
+      "originalPath": "cmdk/src/index.tsx",
+      "localPath": "src/vendor/frameworks/cmdk/cmdk/src/index.tsx",
+      "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/cmdk/src/index.tsx",
+      "bytes": 32341,
+      "sha256": "3ca0e61686834305043a4c5000ee0ada7322988df85340067ad1894b734820a6"
+    },
+    {
+      "originalPath": "README.md",
+      "localPath": "src/vendor/frameworks/cmdk/README.md",
+      "url": "https://github.com/pacocoursey/cmdk/blob/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3/README.md",
+      "bytes": 13979,
+      "sha256": "82b87cd7e3908a3573843c54ce2d7574b66bdca426d28e8932fe5314f502cb36"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:10.413154+00:00"
+}

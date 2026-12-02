@@ -1,0 +1,51 @@
+--- apps/v4/app/(app)/examples/tasks/components/data-table-pagination.tsx
++++ src/components/upstream/shadcn/tasks/components/data-table-pagination.tsx
+@@ -1 +1 @@
+-import { type ReactTable, type RowData } from "@tanstack/react-table"
++import { type Table, type RowData } from "@tanstack/react-table"
+@@ -7 +7 @@
+-} from "lucide-react"
++} from "../task-icons"
+@@ -9 +9 @@
+-import { Button } from "@/registry/new-york-v4/ui/button"
++import { Button } from "../../ui/button"
+@@ -16 +16 @@
+-} from "@/registry/new-york-v4/ui/select"
++} from "../../ui/select"
+@@ -18 +17,0 @@
+-import { type TasksTableFeatures } from "./data-table-features"
+@@ -21 +20 @@
+-  table: ReactTable<TasksTableFeatures, TData>
++  table: Table<TData>
+@@ -28 +27 @@
+-    <div className="flex items-center justify-between px-2">
++    <div className="flex flex-wrap items-center justify-between gap-4 px-2">
+@@ -30,2 +29,2 @@
+-        {table.getFilteredSelectedRowModel().rows.length} of{" "}
+-        {table.getFilteredRowModel().rows.length} row(s) selected.
++        已选 {table.getFilteredSelectedRowModel().rows.length} 项，共{" "}
++        {table.getFilteredRowModel().rows.length} 项任务。
+@@ -35 +34 @@
+-          <p className="text-sm font-medium">Rows per page</p>
++          <p className="text-sm font-medium">每页条数</p>
+@@ -37 +36 @@
+-            value={`${table.state.pagination.pageSize}`}
++            value={`${table.getState().pagination.pageSize}`}
+@@ -43 +42 @@
+-              <SelectValue placeholder={table.state.pagination.pageSize} />
++              <SelectValue placeholder={table.getState().pagination.pageSize} />
+@@ -55 +54 @@
+-          Page {table.state.pagination.pageIndex + 1} of {table.getPageCount()}
++          第 {table.getPageCount() ? table.getState().pagination.pageIndex + 1 : 0} / {table.getPageCount()} 页
+@@ -65 +64 @@
+-            <span className="sr-only">Go to first page</span>
++            <span className="sr-only">转到第一页</span>
+@@ -75 +74 @@
+-            <span className="sr-only">Go to previous page</span>
++            <span className="sr-only">转到上一页</span>
+@@ -85 +84 @@
+-            <span className="sr-only">Go to next page</span>
++            <span className="sr-only">转到下一页</span>
+@@ -95 +94 @@
+-            <span className="sr-only">Go to last page</span>
++            <span className="sr-only">转到最后一页</span>

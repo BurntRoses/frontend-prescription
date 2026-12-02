@@ -1,0 +1,50 @@
+[
+  {
+    "id": "stairs",
+    "archive": "public/site-previews/astrowind/vendor-images/c15a9d5a97d456a685f5.jpg",
+    "source": "https://images.unsplash.com/photo-1516996087931-5ae405802f9f",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sha256": "95c83ba597ffdf8fbe0f9f0ee49bd23f3afb21a4e3618974153281eb763eef04",
+    "runtime": {
+      "format": "WebP",
+      "quality": 88,
+      "width": 1400,
+      "height": 933,
+      "bytes": 399918,
+      "sha256": "b9f8f67d829f63070aabbd69898b13f12b0976c3d64245bac34c65579c497f00"
+    }
+  },
+  {
+    "id": "gallery",
+    "archive": "public/site-previews/astrowind/vendor-images/f854087ae582b1c6f5cd.jpg",
+    "source": "https://images.unsplash.com/photo-1531973486364-5fa64260d75b",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sha256": "68dfd28c35af86f4a105259aa6a5be794a442d5ba71b3636502bdd82cf5c5ffc",
+    "runtime": {
+      "format": "WebP",
+      "quality": 88,
+      "width": 1400,
+      "height": 1072,
+      "bytes": 90570,
+      "sha256": "5cf36145357d328b7fa015d74f13f0f384e11fcc5de35a787d4e154a4a4a4191"
+    }
+  },
+  {
+    "id": "sculpture",
+    "archive": "public/site-previews/astrowind/vendor-images/3160d8c2706b9514a095.jpg",
+    "source": "https://images.unsplash.com/photo-1658248165252-71e116af1b34",
+    "license": "Unsplash License",
+    "licenseUrl": "https://unsplash.com/license",
+    "sha256": "f065c9ddac284dbc3bbd2d15d3e6c2268b4d2a82c285f2d712f303b5c7793fda",
+    "runtime": {
+      "format": "WebP",
+      "quality": 88,
+      "width": 1152,
+      "height": 1440,
+      "bytes": 86714,
+      "sha256": "563852c60d63c0e7df89f28f791da62ff5afd03351338cf6396ea4a49550976f"
+    }
+  }
+]

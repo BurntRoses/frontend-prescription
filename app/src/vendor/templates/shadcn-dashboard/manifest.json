@@ -1,0 +1,220 @@
+{
+  "id": "shadcn-dashboard-01",
+  "kind": "complete-official-template-localized-port",
+  "upstream": {
+    "repository": "https://github.com/shadcn-ui/ui",
+    "commit": "4aaea19d9cff3e0908e12a8c1d504b8c5ec34610",
+    "path": "apps/v4/registry/new-york-v4/blocks/dashboard-01",
+    "license": "MIT",
+    "licenseFile": "src/vendor/templates/shadcn-dashboard/LICENSE.md"
+  },
+  "entry": "src/components/upstream/shadcn/dashboard/page.tsx",
+  "export": "default DashboardPreset",
+  "files": [
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/app-sidebar.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/app-sidebar.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/app-sidebar.tsx",
+      "originalSha256": "4b5d8891b26d61f651059f240a85a1294fdcea7b9f27e7ade467412a6847cf33",
+      "runtimeSha256": "6ac58162f4b30966b364546c245184da8844de81b2e7ca5f77f3d8482d5c176d",
+      "changes": [
+        "保留官方侧栏头、主导航、文档集合、次导航与用户菜单结构。",
+        "中文工作室与导航数据；删除未使用的navClouds演示数据；接入有本地作用的导航。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/chart-area-interactive.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/chart-area-interactive.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/chart-area-interactive.tsx",
+      "originalSha256": "5d6ec1ac623dbae184b63d2840cb4dc54ee7eb2ae754d5a42b319ae93a00170a",
+      "runtimeSha256": "2bd47467645d7e07fc9a645f1e4c48fe50abf1e66bc0725b1e61e95fac04719b",
+      "changes": [
+        "保留官方91天数据、双面积堆叠图、渐变、网格、日期轴、tooltip、桌面切换与窄屏Select。",
+        "中文标签与日期；演示年份改为2026；日期范围写入持久化状态；修正7/30日边界；唯一渐变ID；系统/处方strict减少动态。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/data-table.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/data-table.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/data-table.tsx",
+      "originalSha256": "d05b74af48e3585521b916bae116b32c575688b2c87bf555ec5933ff3a26ee88",
+      "runtimeSha256": "259b76c63c4417afef83183efea5e018db1b8fa158354c578878de9cafb92e1d",
+      "changes": [
+        "保留官方拖拽把手、多选列、类型/状态badge、行内数值字段、审阅人选择、行操作、四个视图、列设置、分页及含图表的编辑Drawer布局。",
+        "TanStack v9 API适配工程现有v8.21.3：useTable/tableFeatures/FlexRender改用useReactTable、v8 row models与flexRender。",
+        "原占位视图实现全部/已完成/待分配/收藏记录；增加搜索、状态过滤、真实表头排序、键盘拖拽、批量导出/删除与撤销。",
+        "行内字段执行校验与保存；编辑/复制/收藏/删除/新建均更新真实本地记录；抽屉保留草稿并校验保存；手动拖动重置冲突排序。",
+        "移除原toast.promise假延迟；分页、列设置和排序持久化；减少动态控制图表与拖拽过渡。",
+        "移除抽屉内重复说明；保留读屏描述与必要图表标题。",
+        "每行只注册一次useSortable；把手通过Context共享attributes/listeners并绑定setActivatorNodeRef，修复重复注册导致的键盘不移动。",
+        "接入已选设计原则的分组间距与主次操作标记，保留原库布局和组件状态。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-documents.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/nav-documents.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/nav-documents.tsx",
+      "originalSha256": "d28f7c121410e1e35b2bbd49be5db672e14ca5ee10feed6cf1e08101c96c2468",
+      "runtimeSha256": "6e12740af0237d6b555172ff3bf2878f96ac9de2f388ac9c47c875a4314a53c8",
+      "changes": [
+        "保留官方集合列表、每项更多菜单及恢复入口。",
+        "打开集合、导出集合JSON、从侧栏移除及撤销恢复均有真实本地作用。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-main.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/nav-main.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/nav-main.tsx",
+      "originalSha256": "215c602b782adda1b9f1a7c4a701ef8354f892ae2fe609723cea9814a74cb8ae",
+      "runtimeSha256": "74f4dbaed351d10b4a2a6c45d9b7295d241fc74dcc4dd972598bafbfaf9e0a1f",
+      "changes": [
+        "保留官方快速新建、收件提醒与图标导航。",
+        "新建打开真实记录抽屉；提醒打开待审阅面板；导航切换记录视图或滚动到分析图。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-secondary.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/nav-secondary.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/nav-secondary.tsx",
+      "originalSha256": "61dd4c2b73c0de29178595183e15283518388959cc2c636c7862df4c16e6e01b",
+      "runtimeSha256": "f9c55fcb8382275ae587002e416e9f00796d228f0a78548874234275b8a8ce61",
+      "changes": [
+        "保留官方次导航列表。",
+        "设置、帮助和搜索分别打开本地面板或聚焦表格搜索。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-user.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/nav-user.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/nav-user.tsx",
+      "originalSha256": "c2e13a8ac430387c03b746e98dea7912f1f92e8b081786a8ee89ba367d75c183",
+      "runtimeSha256": "045fe4f4b461c10255205d283f5507dec3a65334c2cc502b4b6ced1055b6a114",
+      "changes": [
+        "保留官方头像、用户信息与分组下拉菜单结构。",
+        "头像使用姓名字形，无远程图片；原账号/账单/退出演示命令替换为个人资料、工作区偏好、审阅提醒与备份导出。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/section-cards.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/section-cards.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/section-cards.tsx",
+      "originalSha256": "680e2816e3161c5d2e05eb833b6f39cb268690b2135a5303cc76fd7968d15ea1",
+      "runtimeSha256": "1473173ef5c2fcd75482b7de501a72e9d14bbdbfdc33fa15d98fdd1b88198b5a",
+      "changes": [
+        "保留官方四张指标卡的CardHeader/Action/Footer及容器查询布局。",
+        "中文指标改为从文档记录实时计算的总数、进行中、已完成及完成率，删除虚构趋势。",
+        "删除操作说明与重复统计解释，保留指标和数据。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/site-header.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/components/site-header.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/components/site-header.tsx",
+      "originalSha256": "ed1cd67ed4663f47908f64d3df288435c7e49ec24a09f0ae22adf3b2c11289a2",
+      "runtimeSha256": "14c9f02c8e667c42c0df6797969d93684d1f5c2b589d70726d78511ac2db4867",
+      "changes": [
+        "保留官方侧栏开关、分隔符与页面标题布局。",
+        "移除样本中的GitHub来源入口；改为真实搜索与记录导出。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/data.json",
+      "original": "src/vendor/templates/shadcn-dashboard/data.json.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/data.json",
+      "originalSha256": "a8dcfbe6d014ab33adb4be2ccc221313d0bbf5d1d69a06bc08527b66148e849a",
+      "runtimeSha256": "f47b11b2e59f2ce819e606259aafcc87e39a14b220a3b6bc6f8eedbe68dedacc",
+      "changes": [
+        "完整保留官方68条数据记录的字段与ID结构。",
+        "中文化全部标题、类型、状态与审阅人；保留原数字值。"
+      ]
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/page.tsx",
+      "original": "src/vendor/templates/shadcn-dashboard/page.tsx.source",
+      "runtime": "src/components/upstream/shadcn/dashboard/page.tsx",
+      "originalSha256": "042f13bbb8c0033e4546232b6767f83349ec29db3b2bcd93a07291ff549b6a65",
+      "runtimeSha256": "108c44b08a925d457ae783605a1b8a0151c19320c03cba9d0d66eb6f63d9410b",
+      "changes": [
+        "保留官方SidebarProvider、AppSidebar、SidebarInset、SiteHeader、SectionCards、ChartAreaInteractive、DataTable完整布局。",
+        "增加DashboardProvider、本地面板与Sonner回执；使用统一upstream-shadcn样式作用域。",
+        "接入已选设计原则的分组间距与主次操作标记，保留原库布局和组件状态。"
+      ]
+    }
+  ],
+  "addedRuntimeFiles": [
+    {
+      "path": "src/components/upstream/shadcn/dashboard/dashboard-context.tsx",
+      "purpose": "记录、收藏、草稿、导航、删除撤销与JSON导出的共享本地状态。"
+    },
+    {
+      "path": "src/components/upstream/shadcn/dashboard/components/workspace-panels.tsx",
+      "purpose": "个人资料、偏好、团队、帮助与审阅提醒的可用本地面板。"
+    }
+  ],
+  "runtimeDependencies": [
+    "@dnd-kit/core",
+    "@dnd-kit/modifiers",
+    "@dnd-kit/sortable",
+    "@dnd-kit/utilities",
+    "@tabler/icons-react",
+    "@tanstack/react-table",
+    "motion/react",
+    "react",
+    "recharts",
+    "sonner",
+    "zod"
+  ],
+  "sharedUIDependencies": [
+    "avatar",
+    "badge",
+    "button",
+    "card",
+    "chart",
+    "checkbox",
+    "drawer",
+    "dropdown-menu",
+    "input",
+    "label",
+    "select",
+    "separator",
+    "sidebar",
+    "table",
+    "tabs",
+    "toggle-group"
+  ],
+  "sharedSupport": [
+    "src/components/upstream/shadcn/hooks/use-mobile.ts",
+    "src/components/upstream/shadcn/lib/host.tsx",
+    "src/components/upstream/shadcn/lib/utils.ts",
+    "src/components/presets/PresetPrimitives.tsx"
+  ],
+  "persistence": {
+    "workspace": "prescription-preset-shadcn-dashboard",
+    "table": "prescription-dashboard-table",
+    "mode": "browser-local",
+    "fields": [
+      "records",
+      "favorites",
+      "drafts",
+      "name",
+      "email",
+      "notifications",
+      "hiddenCollections",
+      "view",
+      "query",
+      "chartRange",
+      "density",
+      "savedAt",
+      "column visibility",
+      "column filters",
+      "sorting",
+      "pagination"
+    ]
+  },
+  "serviceBoundary": "本移植不连接账号、支付、同步或分析服务；文档、资料、偏好与访问图表均为本地演示数据，操作保存到浏览器。",
+  "verification": {
+    "typecheck": "tsc --noEmit passed",
+    "sourceEvidence": "11 original files byte-identical to supplied fixed-commit files",
+    "browser": "Not run; Local browser disabled by Work settings, as confirmed by coordinating agent."
+  }
+}

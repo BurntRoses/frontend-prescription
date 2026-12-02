@@ -1,0 +1,52 @@
+/* Workbench controls own their focus treatment; specimens keep their source styles. */
+.studio-app .studio-search{position:relative;display:flex;align-items:center;gap:10px;min-width:0;min-height:44px;padding:0 14px;border:0;border-radius:12px;background:var(--surface);color:var(--muted);box-shadow:none;outline:0;transition:background 180ms var(--ui-ease)}
+.studio-app .studio-search:focus-within{background:var(--surface-2);box-shadow:none;color:var(--ink)}
+.studio-app .studio-search input,.studio-app .studio-search input:focus-visible{flex:1;min-width:0;width:100%;min-height:44px;padding:11px 0;border:0;border-radius:0;background:transparent;color:var(--ink);box-shadow:none;font:inherit;font-size:15px;line-height:1.5}
+.studio-app .studio-search input::-webkit-search-cancel-button{appearance:none}
+.studio-app .studio-search>button{display:grid;place-items:center;flex:none;width:28px;height:28px;border:0;border-radius:50%;padding:0;background:transparent;color:var(--muted)}
+.studio-app .studio-search>button:hover{color:var(--ink);background:var(--surface-2)}
+.studio-app .editor-pane .studio-search{min-height:44px;border-radius:12px}
+.inline-preview-slot,.preview-deck{display:flex;flex:1;min-width:0;min-height:0}
+.inline-preview-slot[hidden]{display:none}
+.preview-deck>.preview-surface-holder{display:flex;flex:1;min-width:0;min-height:0}
+.preview-deck>.preview-surface-holder[hidden]{display:none}
+.detached-window-actions{display:flex;align-items:center;gap:4px}
+.preview-merge-button,.preview-window-chrome>button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:7px 12px;border-radius:8px;font:inherit;font-size:14px;color:var(--ink);background:var(--surface-2)}
+.preview-merge-button:hover,.preview-window-chrome>button:hover{background:var(--line)}
+.studio-app .preview-detach-button[data-result=blocked]{width:auto;padding:0 10px;font-size:14px}
+.registry-app.studio-app.preview-window-root{display:flex;flex-direction:column;min-width:0!important;width:100vw;height:100dvh;min-height:0;overflow:hidden}
+.preview-window-chrome{display:flex;justify-content:space-between;align-items:center;gap:16px;height:46px;flex:none;padding:5px 16px;background:var(--canvas);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+.preview-window-chrome>button{min-height:32px;padding-block:4px;background:transparent}
+@media (pointer:coarse) {
+ .studio-app :is(.preview-tools,.foundation-preview-tools) .segmented-control>button,
+ .studio-app .preview-window-chrome>button { min-width:44px; min-height:44px; }
+ .studio-app .preview-window-chrome { height:auto; min-height:46px; padding-block:1px; }
+}
+.preview-window-root>.preview-deck{overflow:hidden}
+.preview-window-root .component-preview-panel{overflow:hidden}
+.preview-window-root .preview-canvas{min-height:0}
+.preview-window-loading{display:flex;align-items:center;justify-content:center;gap:20px;min-height:100vh;background:#f7f8f5;color:#28322c;font:16px system-ui}
+.preview-window-loading button{font:inherit;padding:10px 16px;border:0;border-radius:8px;background:#e7eae4;color:inherit}
+
+body:has(.preview-window-root){min-width:0}
+.split-workspace[data-detached=component]>.editor-pane{width:auto!important;flex:1;min-width:316px}
+.detached-configuration{display:flex;flex:none;width:clamp(316px,28vw,390px);min-height:0;border-left:1px solid var(--line);background:var(--canvas);container:component-preview / inline-size}
+.detached-configuration .component-preview-panel{flex:1;min-width:0}
+.detached-configuration .component-settings{max-height:none!important;flex:1;overflow:auto}
+/* Window controls share the menu/action scale instead of card-sized targets. */
+.preview-windows-trigger{position:relative}
+.preview-windows-trigger>span{position:absolute;right:-2px;top:-3px;font-size:11px;line-height:17px;min-width:17px;border-radius:9px;background:var(--accent);color:var(--on-accent);text-align:center}
+.preview-windows-menu{width:224px;padding:8px}
+.preview-windows-menu h2{font-size:14px;line-height:20px;font-weight:500;margin:2px 4px 8px}
+.preview-window-add{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.preview-window-add>button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:max(var(--wb-action),var(--wb-hit-min));padding:6px var(--wb-control-padding);border:0;border-radius:6px;background:var(--surface-2);font:inherit;font-size:var(--wb-control-font);line-height:20px;cursor:pointer}
+.preview-window-add>button>svg{width:var(--wb-control-icon);height:var(--wb-control-icon)}
+.preview-window-add>button:is(:hover,:focus-visible){background:var(--accent-soft)}
+.preview-window-list{margin-top:8px;padding-top:6px;border-top:1px solid var(--line)}
+.preview-window-list>div{display:flex;align-items:center;gap:4px}
+.preview-window-list>div>button{display:flex;align-items:center;gap:8px;min-height:max(var(--wb-choice),var(--wb-hit-min));padding:4px 6px;border:0;border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:var(--wb-control-font);line-height:20px;cursor:pointer}
+.preview-window-list>div>button:first-child{flex:1}
+.preview-window-list>div>button:last-child{justify-content:center;min-width:max(var(--wb-icon-button),var(--wb-hit-min))}
+.preview-window-list>div>button:is(:hover,:focus-visible){background:var(--surface-2)}
+.preview-window-list .close-all-previews,.window-retry{margin-top:6px;width:100%;min-height:max(var(--wb-choice),var(--wb-hit-min));padding:4px var(--wb-control-padding);border:0;border-radius:6px;background:var(--surface-2);color:var(--ink);font:inherit;font-size:var(--wb-control-font);line-height:20px;cursor:pointer}
+.foundation-metrics [data-pass=false] dd{color:#a33d32}

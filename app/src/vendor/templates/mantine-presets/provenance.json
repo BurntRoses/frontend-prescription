@@ -1,0 +1,221 @@
+{
+  "schema": "frontend-prescription/upstream-composition/v1",
+  "project": "Mantine UI",
+  "repository": "https://github.com/mantinedev/ui.mantine.dev",
+  "commit": "963b955c5cef4bcc6008d40a0431e46ef771c254",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "copyright": "Copyright (c) 2022 Vitaly Rtischev",
+    "sha256": "e184e978b1c031612c5486d2b9aee7d127f2f741f141bd9a957e90dc0fa90620"
+  },
+  "kind": "upstream-composition",
+  "label": "官方区块组合",
+  "presets": [
+    {
+      "id": "mantine-team",
+      "runtimePath": "src/components/upstream/mantine-presets/TeamPreset.tsx",
+      "originalBlocks": [
+        "NavbarSegmented",
+        "UsersRolesTable",
+        "SwitchesCard",
+        "UserInfoAction"
+      ]
+    },
+    {
+      "id": "mantine-contact",
+      "runtimePath": "src/components/upstream/mantine-presets/ContactPreset.tsx",
+      "originalBlocks": [
+        "GetInTouch",
+        "FaqSimple"
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "name": "NavbarSegmented",
+      "originalPath": "lib/NavbarSegmented",
+      "runtimeFiles": [
+        "TeamPreset.tsx",
+        "Navbar.module.css"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/NavbarSegmented/NavbarSegmented.module.css.source",
+          "sha256": "2373f7df8664d0cec7f5f7546a4706786139e263d4842280f8a4dd76831dab8d"
+        },
+        {
+          "path": "originals/lib/NavbarSegmented/NavbarSegmented.tsx.source",
+          "sha256": "0b1cac44079c2f86c64d18f02f47b5215c99f3a7e5ce7d8a61117c37ad80f01a"
+        }
+      ]
+    },
+    {
+      "name": "UsersRolesTable",
+      "originalPath": "lib/UsersRolesTable",
+      "runtimeFiles": [
+        "TeamPreset.tsx"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/UsersRolesTable/UsersRolesTable.tsx.source",
+          "sha256": "fae227c0daa6cb2fee5d437f13db67ca58943ea783b633875d7abf64af4b4585"
+        }
+      ]
+    },
+    {
+      "name": "SwitchesCard",
+      "originalPath": "lib/SwitchesCard",
+      "runtimeFiles": [
+        "TeamPreset.tsx",
+        "Switches.module.css"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/SwitchesCard/SwitchesCard.module.css.source",
+          "sha256": "296c43f698214842820ef0918ccd5908b9d1717edeb0495fd76fcdf219c40cff"
+        },
+        {
+          "path": "originals/lib/SwitchesCard/SwitchesCard.tsx.source",
+          "sha256": "353e431aeccc1f5bcd90c3a8951bb5c0855629381dce0394aa0934db84c60d10"
+        }
+      ]
+    },
+    {
+      "name": "UserInfoAction",
+      "originalPath": "lib/UserInfoAction",
+      "runtimeFiles": [
+        "TeamPreset.tsx"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/UserInfoAction/UserInfoAction.tsx.source",
+          "sha256": "85d8c11084da7dea7b0354d9373f75b5e387a66c76b9cae582ac30077d0c4aa3"
+        }
+      ]
+    },
+    {
+      "name": "GetInTouch",
+      "originalPath": "lib/GetInTouch",
+      "runtimeFiles": [
+        "ContactPreset.tsx",
+        "Contact.module.css",
+        "ContactIcons.module.css",
+        "ContactBackground.svg"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/GetInTouch/ContactIcons.module.css.source",
+          "sha256": "4fb3e0be65fa4630918ceb710aa8f0c16b702e1bd0ccc25eec6ab6bd33846458"
+        },
+        {
+          "path": "originals/lib/GetInTouch/ContactIcons.tsx.source",
+          "sha256": "cbc94c806be641eeb812269dca7a536f0ec14f6299090ba1cb24ac358f0c2f51"
+        },
+        {
+          "path": "originals/lib/GetInTouch/GetInTouch.module.css.source",
+          "sha256": "4d1d0db7563cc72a8f08647c6e666e8dedfd6e66b6f475973d6ae3c58db32563"
+        },
+        {
+          "path": "originals/lib/GetInTouch/GetInTouch.tsx.source",
+          "sha256": "a58fde046bd093daaf92b6f2f2921ef0861ecb7338673dc3034939762f155098"
+        },
+        {
+          "path": "originals/lib/GetInTouch/bg.svg.source",
+          "sha256": "6d128185be20ebf742d6226495d86e4a76fa3458c6a4078affe3da75956c808c"
+        }
+      ]
+    },
+    {
+      "name": "FaqSimple",
+      "originalPath": "lib/FaqSimple",
+      "runtimeFiles": [
+        "ContactPreset.tsx",
+        "Faq.module.css"
+      ],
+      "originals": [
+        {
+          "path": "originals/lib/FaqSimple/FaqSimple.module.css.source",
+          "sha256": "c769838fe86087bde7c96a1d277df67a35c13852de5d7a78493ac4013ea7e9de"
+        },
+        {
+          "path": "originals/lib/FaqSimple/FaqSimple.tsx.source",
+          "sha256": "b580616abe302262f21796d6da17e3d182f44ded2bc0b8006c6b75d3aea44473"
+        }
+      ]
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "path": "src/components/upstream/mantine-presets/Contact.module.css",
+      "sha256": "bf8cbd2237cffd73d44a101c335057822e475d2db9c18e887f49224ce0b6915b"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/ContactBackground.svg",
+      "sha256": "6d128185be20ebf742d6226495d86e4a76fa3458c6a4078affe3da75956c808c"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/ContactIcons.module.css",
+      "sha256": "4fb3e0be65fa4630918ceb710aa8f0c16b702e1bd0ccc25eec6ab6bd33846458"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/ContactPreset.tsx",
+      "sha256": "13eb0a6d05b5e638fbca8ebe1c73c4a63d3f677c39cd8ce37eb7d5546a98cbf3"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/Faq.module.css",
+      "sha256": "3500fd51e2bae3545176b7a7c3366cd24c33ffa41d2a02dfcbfb825e05652d2a"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/Navbar.module.css",
+      "sha256": "348eb494ac777a93ce5573be8c62f599098e1d09c4b31fe9e173d1adabe2a7ce"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/Scope.tsx",
+      "sha256": "466b7f5f1e04c1781a8fc5f73848294d09d9c0c6c67e231a570986c75aaf0bcd"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/Shell.module.css",
+      "sha256": "6067bee6b71ae0984491abb9fc33aea9c47317c343ea9e600ee825e91a4a631d"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/Switches.module.css",
+      "sha256": "296c43f698214842820ef0918ccd5908b9d1717edeb0495fd76fcdf219c40cff"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/TeamPreset.tsx",
+      "sha256": "8896527ccdb90ad355de31555ff4222a896209ce7ba1cafca73764624bda6f58"
+    },
+    {
+      "path": "src/components/upstream/mantine-presets/family.ts",
+      "sha256": "779ff96b6825e18c0b07b073229b5f75fdaf3a9fb1b62423ce47b6e1763cbdcb"
+    }
+  ],
+  "changes": [
+    "将官方区块组合为团队权限与客户联系两套本地预设，未将组合标为上游整页模板。",
+    "替换为中文场景数据与文案；远程头像改为 Mantine 原生 Avatar 姓氏字样。",
+    "保留原始 CSS 作为 .source；运行 CSS 将 Mantine 专用 hover mixin 和断点变量转换为原生嵌套与媒体查询。",
+    "导航支持 button 语义与容器窄屏排列；问答取消固定最小高度。",
+    "表单提供校验、短时按钮反馈和本地持久化；提交、成员管理均为本地交互，不接入外部服务。",
+    "React Portal 内联加载 Mantine 与 CSS module 样式；Modal、Select 等浮层保留在当前 iframe。",
+    "GetInTouch 官方 SVG 保持原文，显式以 raw 导入并转换 data URI；不依赖远程图片。",
+    "仅手动选择配色、字体、圆角时覆盖 Mantine 默认令牌；保留原始默认主题。",
+    "支持 prefers-reduced-motion 与处方减少动态选项。",
+    "修复 Mantine 9.7.4 原生焦点钩子跨 iframe 的 document 归属：FrameModal 适配 Tab 循环、Escape、返回焦点和当前 iframe 滚动锁，保持官方视觉与转场。"
+  ],
+  "validation": {
+    "command": "pnpm exec tsc --noEmit -p work/mantine-presets/tsconfig.json",
+    "result": "passed",
+    "browser": {
+      "harness": "work/mantine-presets/preview.html",
+      "report": "work/mantine-presets/browser-results.json",
+      "viewport": "1440x1000",
+      "screenshots": [
+        "src/assets/presets/mantine-team.jpg",
+        "src/assets/presets/mantine-contact.jpg"
+      ],
+      "pageErrors": 0,
+      "result": "passed"
+    }
+  }
+}

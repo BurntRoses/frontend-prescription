@@ -1,0 +1,9 @@
+{
+  "id": "daisyui",
+  "name": "daisyUI",
+  "license": "MIT",
+  "url": "https://daisyui.com/components/",
+  "repository": "https://github.com/saadeghi/daisyui",
+  "version": "5.7.50",
+  "commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec"
+}

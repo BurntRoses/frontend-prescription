@@ -1,0 +1,362 @@
+[
+  {
+    "id": "starlight",
+    "name": "Astro Starlight",
+    "repository": "https://github.com/withastro/starlight",
+    "website": "https://starlight.astro.build",
+    "license": "MIT",
+    "commit": "6c9ca431629bbd37d969876f5f4281b5f5a34d38",
+    "version": "0.42.8",
+    "archived": false,
+    "category": "模板",
+    "capabilities": [
+      "文档站内搜索",
+      "递归侧栏目录",
+      "当前页导航",
+      "目录展开与滚动记忆",
+      "多语言文档结构"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/starlight/packages/starlight/src/components/Search.astro.source",
+        "originalPath": "packages/starlight/src/components/Search.astro",
+        "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components/Search.astro"
+      },
+      {
+        "path": "src/vendor/curated/starlight/packages/starlight/src/components/SidebarSublist.astro.source",
+        "originalPath": "packages/starlight/src/components/SidebarSublist.astro",
+        "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components/SidebarSublist.astro"
+      },
+      {
+        "path": "src/vendor/curated/starlight/packages/starlight/src/components-internals/SidebarPersistState.ts.source",
+        "originalPath": "packages/starlight/src/components-internals/SidebarPersistState.ts",
+        "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components-internals/SidebarPersistState.ts"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/starlight/LICENSE",
+    "licenseUrl": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/LICENSE",
+    "provenancePath": "src/vendor/curated/starlight/provenance.json",
+    "notes": "原始 Astro 组件与目录状态脚本已收录。搜索依赖 Starlight 虚拟模块、Astro.locals 与构建后生成的 Pagefind 索引，不能直接在当前 React/Vite 工程渲染。可化用原生 details 递归目录、aria-current、按目录 hash 恢复 sessionStorage 状态；Search.astro 源码仍有英语取消按钮宽度的 TODO，中文化需重新验证。"
+  },
+  {
+    "id": "astro-paper",
+    "name": "AstroPaper",
+    "repository": "https://github.com/satnaing/astro-paper",
+    "website": "https://astro-paper.pages.dev",
+    "license": "MIT",
+    "commit": "3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a",
+    "version": "7.0.0",
+    "archived": false,
+    "category": "模板",
+    "capabilities": [
+      "内容列表卡片",
+      "文章分页",
+      "多语言站内搜索",
+      "搜索词与返回路径保存",
+      "编辑式内容布局"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/astro-paper/src/components/Card.astro.source",
+        "originalPath": "src/components/Card.astro",
+        "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/components/Card.astro"
+      },
+      {
+        "path": "src/vendor/curated/astro-paper/src/components/Pagination.astro.source",
+        "originalPath": "src/components/Pagination.astro",
+        "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/components/Pagination.astro"
+      },
+      {
+        "path": "src/vendor/curated/astro-paper/src/pages/search.astro.source",
+        "originalPath": "src/pages/search.astro",
+        "url": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/src/pages/search.astro"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/astro-paper/LICENSE",
+    "licenseUrl": "https://github.com/satnaing/astro-paper/blob/3d19c2dcd14ee788aaf303f380a4cd0dcb9f248a/LICENSE",
+    "provenancePath": "src/vendor/curated/astro-paper/provenance.json",
+    "notes": "固定提交的 package.json 实际版本为 7.0.0，名称仍含 astro-paper-v6；未按旧版 Fuse 搜索描述。三份 Astro 源码依赖原项目配置、翻译和组件，当前为源码收录。搜索实际采用 Pagefind，需要构建生成索引；可化用内容卡片的信息层次、分页边界和保留搜索上下文的处理。"
+  },
+  {
+    "id": "medusa-starter",
+    "name": "Medusa Next.js Starter",
+    "repository": "https://github.com/medusajs/nextjs-starter-medusa",
+    "website": "https://next.medusajs.com",
+    "license": "MIT",
+    "commit": "9818886f06e493cb2249733d114d339aa216ef00",
+    "version": "1.0.3",
+    "archived": true,
+    "category": "模板",
+    "capabilities": [
+      "商品规格与变体匹配",
+      "库存与预售状态",
+      "规格切换更新价格",
+      "变体标识写入 URL",
+      "加入购物车状态"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-actions/index.tsx.source",
+        "originalPath": "src/modules/products/components/product-actions/index.tsx",
+        "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-actions/index.tsx"
+      },
+      {
+        "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-actions/option-select.tsx.source",
+        "originalPath": "src/modules/products/components/product-actions/option-select.tsx",
+        "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-actions/option-select.tsx"
+      },
+      {
+        "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-price/index.tsx.source",
+        "originalPath": "src/modules/products/components/product-price/index.tsx",
+        "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-price/index.tsx"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/medusa-starter/LICENSE",
+    "licenseUrl": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/LICENSE",
+    "provenancePath": "src/vendor/curated/medusa-starter/provenance.json",
+    "notes": "官方仓库已于 2026-04-23 归档并声明弃用，仅收录固定版本的商品变体、库存和价格源码。依赖 Next.js、Medusa UI、地区数据与购物车服务，不是可直接运行的独立商店。原 option-select 仅用边框表示选中且缺少 aria-pressed/radio 语义；加入购物车 await 缺少 try/finally 和错误展示，化用时补齐。"
+  },
+  {
+    "id": "tremor",
+    "name": "Tremor Raw",
+    "repository": "https://github.com/tremorlabs/tremor",
+    "website": "https://tremor.so",
+    "license": "Apache-2.0",
+    "commit": "ca4d588f47820ff3d514d37fa4ee08a4222dec11",
+    "version": "0.0.0",
+    "archived": false,
+    "category": "数据",
+    "capabilities": [
+      "分类柱状图",
+      "堆叠与百分比图表",
+      "交互图例",
+      "环形图中心指标",
+      "分类颜色映射与提示"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/tremor/src/components/BarChart/BarChart.tsx.source",
+        "originalPath": "src/components/BarChart/BarChart.tsx",
+        "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/BarChart/BarChart.tsx"
+      },
+      {
+        "path": "src/vendor/curated/tremor/src/components/DonutChart/DonutChart.tsx.source",
+        "originalPath": "src/components/DonutChart/DonutChart.tsx",
+        "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/components/DonutChart/DonutChart.tsx"
+      },
+      {
+        "path": "src/vendor/curated/tremor/src/utils/chartColors.ts.source",
+        "originalPath": "src/utils/chartColors.ts",
+        "url": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/src/utils/chartColors.ts"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/tremor/LICENSE",
+    "licenseUrl": "https://github.com/tremorlabs/tremor/blob/ca4d588f47820ff3d514d37fa4ee08a4222dec11/LICENSE",
+    "provenancePath": "src/vendor/curated/tremor/provenance.json",
+    "notes": "该仓库的完整许可证是 Apache-2.0，末尾包含 MIT 子组件归属说明，已原样保留。归档 BarChart v1.0.0、DonutChart 和颜色工具，依赖 Recharts、Remix Icon、Tailwind 与未收录的原项目 hooks/utils；当前项目已有 Recharts，但未适配或运行这些原组件。可提炼图例溢出控制、数据 tooltip 和分类色映射。"
+  },
+  {
+    "id": "kibo",
+    "name": "Kibo UI",
+    "repository": "https://github.com/shadcnblocks/kibo",
+    "website": "https://www.kibo-ui.com",
+    "license": "MIT",
+    "commit": "3d63cdb15b79d972e3dc38a10997987672f9b263",
+    "version": "1.1.5",
+    "archived": false,
+    "category": "组件",
+    "capabilities": [
+      "可搜索组合选择",
+      "创建新选项",
+      "选择方案与说明",
+      "月付年付定价切换",
+      "多方案功能比较"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/kibo/packages/combobox/index.tsx.source",
+        "originalPath": "packages/combobox/index.tsx",
+        "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/combobox/index.tsx"
+      },
+      {
+        "path": "src/vendor/curated/kibo/packages/choicebox/index.tsx.source",
+        "originalPath": "packages/choicebox/index.tsx",
+        "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/packages/choicebox/index.tsx"
+      },
+      {
+        "path": "src/vendor/curated/kibo/apps/docs/examples/pricing.tsx.source",
+        "originalPath": "apps/docs/examples/pricing.tsx",
+        "url": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/apps/docs/examples/pricing.tsx"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/kibo/license.md",
+    "licenseUrl": "https://github.com/shadcnblocks/kibo/blob/3d63cdb15b79d972e3dc38a10997987672f9b263/license.md",
+    "provenancePath": "src/vendor/curated/kibo/provenance.json",
+    "notes": "kibocorp/ui 返回 404；Kibo 官方站点指向 shadcnblocks/kibo，其 license.md 为 MIT。收录公开仓库免费源码，不含 shadcnblocks 付费 Pro 资产。源码使用 @repo/shadcn-ui 与 @/ 别名、Radix、cmdk 和 @number-flow/react，不能直接粘贴运行。可化用受控选值、触发器宽度跟随、创建入口与月/年计费数据模型；接入时补真实订阅动作和中文价格文案。"
+  },
+  {
+    "id": "kokonut",
+    "name": "Kokonut UI",
+    "repository": "https://github.com/kokonut-labs/kokonutui",
+    "website": "https://kokonutui.com",
+    "license": "MIT",
+    "commit": "4d497b7b03f02ffd07225e638c0b9ace3f892dbb",
+    "version": "0.1.0",
+    "archived": false,
+    "category": "动态",
+    "capabilities": [
+      "分层命令搜索",
+      "模糊匹配与行内进度",
+      "文件拖放与粘贴",
+      "取消重试与上传校验",
+      "团队切换与减少动态"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/kokonut/components/kokonutui/action-search-bar.tsx.source",
+        "originalPath": "components/kokonutui/action-search-bar.tsx",
+        "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/action-search-bar.tsx"
+      },
+      {
+        "path": "src/vendor/curated/kokonut/components/kokonutui/file-upload.tsx.source",
+        "originalPath": "components/kokonutui/file-upload.tsx",
+        "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/file-upload.tsx"
+      },
+      {
+        "path": "src/vendor/curated/kokonut/components/kokonutui/team-selector.tsx.source",
+        "originalPath": "components/kokonutui/team-selector.tsx",
+        "url": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/components/kokonutui/team-selector.tsx"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/kokonut/LICENSE",
+    "licenseUrl": "https://github.com/kokonut-labs/kokonutui/blob/4d497b7b03f02ffd07225e638c0b9ace3f892dbb/LICENSE",
+    "provenancePath": "src/vendor/curated/kokonut/provenance.json",
+    "notes": "仅收录公开 MIT 组件源码，未收录 public/pro-showcase 付费展示资产。文件上传提供真实 onUpload 接口与 AbortSignal；未传接口时源码模拟进度，演示不能称已上传。命令搜索处理键盘列表和动作结果，但 handleKeyDown 未判断中文输入组合态，Enter 化用须检查 isComposing/keyCode 229。依赖 motion/react、lucide-react、Tailwind 与 cn 工具；未在当前项目运行原组件。"
+  },
+  {
+    "id": "flowbite",
+    "name": "Flowbite",
+    "repository": "https://github.com/themesberg/flowbite",
+    "website": "https://flowbite.com",
+    "license": "MIT",
+    "commit": "232ebdb33a9e37b31b293b9988d89b862ee121e5",
+    "version": "4.0.2",
+    "archived": false,
+    "category": "组件",
+    "capabilities": [
+      "语义面包屑",
+      "原生单选与多选表单",
+      "下拉定位与外部点击关闭",
+      "RTL 方向样式",
+      "明暗主题状态"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/flowbite/content/components/breadcrumb.md.source",
+        "originalPath": "content/components/breadcrumb.md",
+        "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/content/components/breadcrumb.md"
+      },
+      {
+        "path": "src/vendor/curated/flowbite/content/forms/select.md.source",
+        "originalPath": "content/forms/select.md",
+        "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/content/forms/select.md"
+      },
+      {
+        "path": "src/vendor/curated/flowbite/src/components/dropdown/index.ts.source",
+        "originalPath": "src/components/dropdown/index.ts",
+        "url": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/src/components/dropdown/index.ts"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/flowbite/LICENSE.md",
+    "licenseUrl": "https://github.com/themesberg/flowbite/blob/232ebdb33a9e37b31b293b9988d89b862ee121e5/LICENSE.md",
+    "provenancePath": "src/vendor/curated/flowbite/provenance.json",
+    "notes": "收录免费仓库中的面包屑与 Select 完整文档源码（含真实 HTML 片段）以及 Dropdown TypeScript，非 Flowbite Pro 模板。文档包含站点生成器 shortcode，不是可直接运行的 HTML；提取示例后需映射 Tailwind 令牌。Dropdown 依赖 Popper 和原项目实例管理，当前源文件未实现完整键盘菜单与焦点返回，不替换现有成熟行为底座。"
+  },
+  {
+    "id": "daisyui",
+    "name": "daisyUI",
+    "repository": "https://github.com/saadeghi/daisyui",
+    "website": "https://daisyui.com",
+    "license": "MIT",
+    "commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec",
+    "version": "5.7.50",
+    "archived": false,
+    "category": "组件",
+    "capabilities": [
+      "横向溢出面包屑",
+      "原生选择器的状态样式",
+      "步骤进度",
+      "逻辑方向与 RTL",
+      "CSS 主题变量"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/breadcrumbs.css.source",
+        "originalPath": "packages/daisyui/src/components/breadcrumbs.css",
+        "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/breadcrumbs.css"
+      },
+      {
+        "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/select.css.source",
+        "originalPath": "packages/daisyui/src/components/select.css",
+        "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/select.css"
+      },
+      {
+        "path": "src/vendor/curated/daisyui/packages/daisyui/src/components/steps.css.source",
+        "originalPath": "packages/daisyui/src/components/steps.css",
+        "url": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/packages/daisyui/src/components/steps.css"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/daisyui/LICENSE",
+    "licenseUrl": "https://github.com/saadeghi/daisyui/blob/bf3bac3a397b543e55641ecb2d60a2ed961f09ec/LICENSE",
+    "provenancePath": "src/vendor/curated/daisyui/provenance.json",
+    "notes": "官方源码是 saadeghi/daisyui；daisyui/daisyui 请求实际重定向至 daisyui/daisyui.github.io 文档仓库。收录 5.7.50 的三个原始组件样式及双层完整 MIT 许可证。源文件含 Tailwind @apply、嵌套层与 daisyUI 主题变量，不能直接作为浏览器独立 CSS 使用；可化用面包屑横向溢出、RTL 箭头和 focus-visible 规则。"
+  },
+  {
+    "id": "origin-ui",
+    "name": "Origin UI / coss UI",
+    "repository": "https://github.com/cosscom/ui",
+    "website": "https://coss.com",
+    "license": "MIT",
+    "commit": "890a79a5368b3cdebbdd860aa1908f2843fd7ddc",
+    "version": "0.0.1",
+    "archived": false,
+    "category": "组件",
+    "capabilities": [
+      "异步分组多选",
+      "固定与可创建选项",
+      "文件类型数量体积校验",
+      "拖放与文件预览",
+      "Base UI 组合选择"
+    ],
+    "files": [
+      {
+        "path": "src/vendor/curated/origin-ui/apps/origin/registry/default/ui/multiselect.tsx.source",
+        "originalPath": "apps/origin/registry/default/ui/multiselect.tsx",
+        "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/origin/registry/default/ui/multiselect.tsx"
+      },
+      {
+        "path": "src/vendor/curated/origin-ui/apps/origin/registry/default/hooks/use-file-upload.ts.source",
+        "originalPath": "apps/origin/registry/default/hooks/use-file-upload.ts",
+        "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/origin/registry/default/hooks/use-file-upload.ts"
+      },
+      {
+        "path": "src/vendor/curated/origin-ui/apps/ui/registry/default/ui/combobox.tsx.source",
+        "originalPath": "apps/ui/registry/default/ui/combobox.tsx",
+        "url": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/apps/ui/registry/default/ui/combobox.tsx"
+      }
+    ],
+    "integration": "source-archive",
+    "licensePath": "src/vendor/curated/origin-ui/LICENSE",
+    "licenseUrl": "https://github.com/cosscom/ui/blob/890a79a5368b3cdebbdd860aa1908f2843fd7ddc/LICENSE",
+    "provenancePath": "src/vendor/curated/origin-ui/provenance.json",
+    "notes": "origin-space/originui 已迁移至 cosscom/ui。2026-10-28 的固定提交明确将整个仓库统一为 MIT，根目录与 apps/origin 许可证一致；不沿用早期 AGPL 说法。归档旧 Origin 多选与文件逻辑、新 coss Base UI 组合选择，需选一套主要行为底座再化用。旧文件 hook 删除/清空时释放 Object URL，但没有卸载清理 effect；旧异步多选未完整处理请求失败/竞态，运行化前补齐。"
+  }
+]

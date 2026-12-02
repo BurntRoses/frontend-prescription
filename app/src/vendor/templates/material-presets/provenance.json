@@ -1,0 +1,293 @@
+{
+  "schema": "frontend-prescription/upstream-adoption/v1",
+  "repository": "https://github.com/mui/material-ui",
+  "commit": "403986ae957cea6959358fb8dbefc2178b62f2d5",
+  "license": "MIT",
+  "licenseFile": "src/vendor/templates/material-presets/LICENSE",
+  "licenseSha256": "4c57cedbef546270e5648786682f633b2e6ae62c8862a45797bcb6d0bffda98d",
+  "originalRoot": "docs/data/material/getting-started/templates",
+  "presets": [
+    "material-checkout",
+    "material-signin"
+  ],
+  "dependencies": [
+    "@mui/material",
+    "@emotion/react",
+    "@emotion/styled",
+    "@emotion/cache",
+    "lucide-react",
+    "react",
+    "react-dom"
+  ],
+  "sourceMapping": [
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/Checkout.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/Checkout.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/Checkout.tsx",
+      "originalSha256": "611e7db8a51020c3357030501b2940685c293182e6f1620554e4601251b69cd8",
+      "runtimeSha256": "4e49ad495278f1f67e84bbf036bd902b2d03c9906bc14b61bc416b4bdb370f25",
+      "modified": true,
+      "changes": [
+        "Keep official responsive split layout, summary panel and two steppers.",
+        "Replace static steps with validated address, payment choice, review and local order lifecycle.",
+        "Persist addresses and order identifier; card number and security code remain transient.",
+        "Replace false email/payment promises and third-party branding with concise Chinese local-state copy.",
+        "Use iframe-safe MaterialFrame.",
+        "Replace MUI icon package imports with local SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/AddressForm.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/AddressForm.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/components/AddressForm.tsx",
+      "originalSha256": "9806ec1a195fdaf94de84a1b1f114dc48c2d65376a82a600d697649529f2e151",
+      "runtimeSha256": "162a540006fc3f26ce1af7e6d39994663953f6250da2200d5500c8d17c1383d6",
+      "modified": true,
+      "changes": [
+        "Retain original field grid and MUI OutlinedInput composition.",
+        "Add controlled state, autocomplete and associated field errors.",
+        "Remove unused billing-address control."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/Info.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/Info.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/components/Info.tsx",
+      "originalSha256": "3c532a524e0458961943a5db811d1cd39cd0fce60cbb3d968a0a934f58e88b63",
+      "runtimeSha256": "76ccf88e70e3db04907f64b154479809a51d91687801b8cf73198d2f55c5a5ef",
+      "modified": true,
+      "changes": [
+        "Keep official list layout; bind Chinese product/order data."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/InfoMobile.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/InfoMobile.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/components/InfoMobile.tsx",
+      "originalSha256": "3ad4383b6fce6b64d4b3d7940ea95f6bdeefffd50187d688f0aa1c88acfe32dd",
+      "runtimeSha256": "faafc7bc3abfbdd24e5813137b4b08f4c34b5860fa9787834453b377e8d266cd",
+      "modified": true,
+      "changes": [
+        "Keep official MUI Drawer; translate action and accessible close label.",
+        "Replace MUI icon package imports with local SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/PaymentForm.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/PaymentForm.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/components/PaymentForm.tsx",
+      "originalSha256": "8e548064873f44cff830a0dfefed5f40290904bec36b20d5f6ee4880f7facf21",
+      "runtimeSha256": "9fd4de43a199c0379324da87a09352477636a19159f35460e9d6f1e33e946329",
+      "modified": true,
+      "changes": [
+        "Retain original styled payment cards and credit-card container.",
+        "Add controlled payment switch, field formatting, expiry validation and linked errors.",
+        "Remove invented banking details.",
+        "Replace MUI icon package imports with local SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/Review.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/Review.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/checkout/components/Review.tsx",
+      "originalSha256": "62dda22131a1c3c1fecb1a5320771df73f9243ee7050dfda929bdb6e362cd1b1",
+      "runtimeSha256": "74fea71430ce4f150e0cb647d0e9f3a29625d282930aad69ae2aa72b351c535d",
+      "modified": true,
+      "changes": [
+        "Bind order totals and shipping/payment summary to actual form state."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/AppTheme.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/AppTheme.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/AppTheme.tsx",
+      "originalSha256": "21f9f0b7b7d980e55b5aa8f3a32f6dc31dc226b07db2f0c9fe02d0efee622dea",
+      "runtimeSha256": "e9f2846f45ab5750dac7ea4a085f5d094d829db4a009644f4fb9ab73d9946b7f",
+      "modified": true,
+      "changes": [
+        "Retain all official theme customizations.",
+        "Allow explicit recipe font, palette and geometry overrides.",
+        "Bind color-scheme node, document and storage to preview iframe."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/ColorModeIconDropdown.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/ColorModeIconDropdown.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/ColorModeIconDropdown.tsx",
+      "originalSha256": "9942bb15297af27a9d81375cb5efa22d0104d042a753bfd0c73c5da084121bd0",
+      "runtimeSha256": "09ac2840564351de63c575d275d26c487c85396e2bddb42ca0cbec1b89e9d8af",
+      "modified": true,
+      "changes": [
+        "Retain real MUI Menu/theme behavior; translate labels and correct accessible menu relation.",
+        "Replace MUI icon package imports with local SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/customizations/dataDisplay.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/customizations/dataDisplay.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/customizations/dataDisplay.tsx",
+      "originalSha256": "960c445ec6be6314a8a0a9e22c46e8209332e8a0bbbc5a45e8c9b0a364b6d9b8",
+      "runtimeSha256": "960c445ec6be6314a8a0a9e22c46e8209332e8a0bbbc5a45e8c9b0a364b6d9b8",
+      "modified": false,
+      "changes": []
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/customizations/feedback.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/customizations/feedback.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/customizations/feedback.tsx",
+      "originalSha256": "0b9d9f303c0e9926a6c71cf2437b5e8496d487d77e3046f2676b4c0fc5a097c3",
+      "runtimeSha256": "0b9d9f303c0e9926a6c71cf2437b5e8496d487d77e3046f2676b4c0fc5a097c3",
+      "modified": false,
+      "changes": []
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/customizations/inputs.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/customizations/inputs.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/customizations/inputs.tsx",
+      "originalSha256": "1d7459ff7de3c849eb471bf56d6910fe230154f0c12a3ab8c45bb02eef704c9a",
+      "runtimeSha256": "4dfe09e2ed52f1d2bbe09497b234930853185a4903bad59dce1f79d49a6a42ae",
+      "modified": true,
+      "changes": [
+        "Replace @mui/icons-material import with local MUI SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/customizations/navigation.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/customizations/navigation.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/customizations/navigation.tsx",
+      "originalSha256": "f99377f88f3f69f8e0d0773794924c14aacca51a1a07196b1b818ed63ef93ae2",
+      "runtimeSha256": "01644d4a067e3fa73d1c5bd11df2f4709374230a37b3aaa5bcb89a6b9a3a8c35",
+      "modified": true,
+      "changes": [
+        "Replace @mui/icons-material import with local MUI SvgIcon/lucide adapter."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/customizations/surfaces.ts",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/customizations/surfaces.ts.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/customizations/surfaces.ts",
+      "originalSha256": "1ce52efb9a5eddcf756a336898f84be6124295d2a972561e2108fada346aaa58",
+      "runtimeSha256": "1ce52efb9a5eddcf756a336898f84be6124295d2a972561e2108fada346aaa58",
+      "modified": false,
+      "changes": []
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/themePrimitives.ts",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/themePrimitives.ts.source",
+      "runtimePath": "src/components/upstream/material-presets/shared-theme/themePrimitives.ts",
+      "originalSha256": "ac48075ada9503ca39da42b71b3ef38de68a8be924686368ef5b9516d3b77be7",
+      "runtimeSha256": "42942a1edf4d1acb092848c0d3c7eaccbb5c142540997f64c182e828e44354fd",
+      "modified": true,
+      "changes": [
+        "Extend official Inter font stack with real Chinese/system fallbacks."
+      ]
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/sign-in/SignIn.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/sign-in/SignIn.tsx.source",
+      "runtimePath": "src/components/upstream/material-presets/sign-in/SignIn.tsx",
+      "originalSha256": "0018a42866677ef8d2f45fb31b7344876c80fb3742e1e8ae2fa74bcda3012664",
+      "runtimeSha256": "44d62d0bd1d6cb428fe15a2d1e1561e9d667bf08f040de95bcae2d4c331d7d5e",
+      "modified": true,
+      "changes": [
+        "Keep official styled Card, responsive container, radial canvas and light/dark theme.",
+        "Replace static console login with local session, field errors, password visibility, remember option, editable profile and logout.",
+        "Remove unavailable OAuth actions, external registration links and simulated password-reset email.",
+        "Never persist password.",
+        "Use iframe-safe MaterialFrame.",
+        "Remove extra IconButton border inside the password field; the input owns its boundary."
+      ]
+    }
+  ],
+  "localAdditions": [
+    {
+      "path": "src/components/upstream/material-presets/CheckoutPreset.tsx",
+      "sha256": "c12ad5f5f417ac7cd96c78a8ca39dd9ac6c60d2b9b93978e0e4acbaaf1ef478b",
+      "purpose": "Default export for checkout template."
+    },
+    {
+      "path": "src/components/upstream/material-presets/MaterialFrame.tsx",
+      "sha256": "7c974d8d0416945755ed7a18afdb8d42d83af3ebadc482ae1057f9fb3e8d7475",
+      "purpose": "Iframe-safe Emotion cache, portal containers and explicit recipe overrides."
+    },
+    {
+      "path": "src/components/upstream/material-presets/SignInPreset.tsx",
+      "sha256": "3c0e8a88d175b7de2c797adf6be8ae429534a196a308597b8d44cb386afd31a7",
+      "purpose": "Default export for sign-in template."
+    },
+    {
+      "path": "src/components/upstream/material-presets/checkout/model.ts",
+      "sha256": "91b03308ee349d461550eba57a11d408f076d04f8a998103ac9038d966226976",
+      "purpose": "Typed local address/payment/order model and Chinese sample product data."
+    },
+    {
+      "path": "src/components/upstream/material-presets/family.ts",
+      "sha256": "5a15a006b95efcca0aa1f03a38a6a733bb1cc7f9244ffe814b0982c40bad8021",
+      "purpose": "Template family metadata, dependencies and adopted capability list."
+    },
+    {
+      "path": "src/components/upstream/material-presets/icons.tsx",
+      "sha256": "e9bbae0c584bdc681bce847f9f34e7206b4e5955d4dafbbb78404664b63736ca",
+      "purpose": "Shared MUI SvgIcon adapter for existing lucide icon system."
+    }
+  ],
+  "runtimeAssets": [],
+  "notes": [
+    "Source archives preserve complete original TS/TSX files before modifications.",
+    "No third-party website iframe or external demo link is needed at runtime.",
+    "Official Material layouts and shared theme remain the visual source; local changes bind working state and concise Chinese copy."
+  ],
+  "archivedOnly": [
+    {
+      "originalPath": "docs/data/material/getting-started/templates/checkout/components/SitemarkIcon.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/checkout/components/SitemarkIcon.tsx.source",
+      "originalSha256": "8afc01e5273d49e8b7fdeff489baa2fd06a224baac8235625c6bd7e445186c81",
+      "reason": "Unused upstream UI is archived only and excluded from the runtime component tree."
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/shared-theme/ColorModeSelect.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/shared-theme/ColorModeSelect.tsx.source",
+      "originalSha256": "48e57ae6cce514073b49189ffda078dc3482acff07b95814cfea370455856008",
+      "reason": "Unused upstream UI is archived only and excluded from the runtime component tree."
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/sign-in/components/CustomIcons.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/sign-in/components/CustomIcons.tsx.source",
+      "originalSha256": "8a3118343abf8bf08e180696a7d8105c63d176304eaeb60ae3be827e4220052a",
+      "reason": "Unused upstream UI is archived only and excluded from the runtime component tree."
+    },
+    {
+      "originalPath": "docs/data/material/getting-started/templates/sign-in/components/ForgotPassword.tsx",
+      "archivedPath": "src/vendor/templates/material-presets/sign-in/components/ForgotPassword.tsx.source",
+      "originalSha256": "b4a424761c4edb3371db5967b0bf6b8319dd035f56e4683ec34faad80352b345",
+      "reason": "Unused upstream UI is archived only and excluded from the runtime component tree."
+    }
+  ],
+  "validation": {
+    "typescript": "tsc --noEmit",
+    "browser": "Chromium / Playwright",
+    "evidence": [
+      "work/material-presets/qa.json",
+      "work/material-presets/qa-frame.json",
+      "work/material-presets/qa-checkout-frame.json"
+    ],
+    "screenshots": [
+      {
+        "path": "src/assets/presets/material-checkout.jpg",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "quality": 85
+      },
+      {
+        "path": "src/assets/presets/material-signin.jpg",
+        "viewport": [
+          1440,
+          1000
+        ],
+        "quality": 85
+      }
+    ]
+  }
+}

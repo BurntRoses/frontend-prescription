@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/0xysh/liquid-glass",
+  "commit": "1f2142de02225d495c41bfb75acc41a3f807f940",
+  "license": "MIT",
+  "original": "src/engine/spring.ts",
+  "sha256": "ab92272100b75ce284b176d777084db0861453732dfbb39199457503faea1a63",
+  "runtime": "src/components/materials/glass/liquid-spring.ts",
+  "adopted": [
+    "解析阻尼弹簧",
+    "按压与释放参数",
+    "共享 requestAnimationFrame 调度"
+  ],
+  "consumers": [
+    "工作台图标按钮",
+    "液态玻璃光学按压"
+  ]
+}

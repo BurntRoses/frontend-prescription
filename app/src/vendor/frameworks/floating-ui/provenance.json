@@ -1,0 +1,46 @@
+{
+  "id": "floating-ui",
+  "name": "Floating UI",
+  "repository": "https://github.com/floating-ui/floating-ui",
+  "commit": "c3042f1f37d96dfadff1d8894daa31e120d89ed4",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "frameworks": [
+    "anchored-panel",
+    "supplementary-hint",
+    "contextual-commands"
+  ],
+  "adoption": "定位、交互、焦点与列表导航分层",
+  "status": "source-archive",
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "src/vendor/frameworks/floating-ui/LICENSE",
+      "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/LICENSE",
+      "bytes": 1081,
+      "sha256": "46c97b198a78dc0befc1a823ba7bcdf993726a887d0215edcce575a61b947115"
+    },
+    {
+      "originalPath": "packages/react/src/hooks/useInteractions.ts",
+      "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/hooks/useInteractions.ts",
+      "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/hooks/useInteractions.ts",
+      "bytes": 3850,
+      "sha256": "24b9adaf02fa6d521de7ca074a921804194ec94336f2a41abbc1803044e91cc1"
+    },
+    {
+      "originalPath": "packages/react/src/components/FloatingFocusManager.tsx",
+      "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/components/FloatingFocusManager.tsx",
+      "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/components/FloatingFocusManager.tsx",
+      "bytes": 26933,
+      "sha256": "201d1acb29dee2aada47387f5d489b89026fb13bd7f99db31a841b2b690c81f6"
+    },
+    {
+      "originalPath": "packages/react/src/hooks/useListNavigation.ts",
+      "localPath": "src/vendor/frameworks/floating-ui/packages/react/src/hooks/useListNavigation.ts",
+      "url": "https://github.com/floating-ui/floating-ui/blob/c3042f1f37d96dfadff1d8894daa31e120d89ed4/packages/react/src/hooks/useListNavigation.ts",
+      "bytes": 31467,
+      "sha256": "a3f3d94e97f044d335f45a4c3e3fb844dc44ebd3a50e88b20e561618d79eb128"
+    }
+  ],
+  "checkedAt": "2026-11-15T18:11:10.358206+00:00"
+}

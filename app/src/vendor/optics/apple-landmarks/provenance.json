@@ -1,0 +1,237 @@
+{
+  "id": "apple-landmarks",
+  "kind": "official-sample-web-port",
+  "title": "Landmarks: Building an app with Liquid Glass",
+  "url": "https://developer.apple.com/documentation/swiftui/landmarks-building-an-app-with-liquid-glass",
+  "archive": "https://docs-assets.developer.apple.com/published/7cb327e44540/LandmarksBuildingAnAppWithLiquidGlass.zip",
+  "retrieved": "2026-11-13",
+  "archiveSha256": "ba48366877e0bf4106f06792a917d1069722cd47e4f3aaa9b2c4fd704941e4f3",
+  "license": "Apple Sample Code License (2026)",
+  "photographsIncluded": false,
+  "files": [
+    {
+      "originalPath": "LICENSE.txt",
+      "path": "src/vendor/optics/apple-landmarks/LICENSE.txt",
+      "sha256": "7444fcf66cc1f8ef800e07fd6fe3663ba19b3719523305cd32aad7d95d7cf5f3"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/LandmarksApp.swift",
+      "path": "src/vendor/optics/apple-landmarks/LandmarksApp.swift",
+      "sha256": "76cd6382400d1cc7da3d61956e019be12d475f9e84d4b1c38db5413ce4733466"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/Activity.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/Activity.swift",
+      "sha256": "ae055ebcf47a39fe34dfb7cfb2e61319799cf31334f2fdcbef9d78b0467c84e3"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/Badge.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/Badge.swift",
+      "sha256": "78ecc4bef45d7885ae23273dd192ec49bea8e1649375bf4211a061f42fb06b07"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/BadgeProgress.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/BadgeProgress.swift",
+      "sha256": "8ff1684822fe282dab25fa9a2b54e2bd51328444680a4f020c46277fcfdbdc82"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/Constants.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/Constants.swift",
+      "sha256": "b58b34d3c0266af0cda22fbdcd11a9a50f33dd2b5c37a187eab7faae55a20191"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/Elevation.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/Elevation.swift",
+      "sha256": "20b0bf0297840b60247af17acd29a254a6e810d06f1e62a9df58b7f35ebf7a65"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/Landmark.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/Landmark.swift",
+      "sha256": "f51223f20ad75f7df7d4b035ce77e082237d91d05d64e14b8755ed24a9d4bbd9"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/LandmarkCollection.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/LandmarkCollection.swift",
+      "sha256": "dc250c13efe287943336030674c35bb4e5aeeaeb23c5d398d6be6606b3cf8aaf"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/LandmarkCollectionData.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/LandmarkCollectionData.swift",
+      "sha256": "d781d177286587b54559154a6c96e91df8c1f3916247bfca7841cd27ad6e7053"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/LandmarkData.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/LandmarkData.swift",
+      "sha256": "578a70a29fa0a77beb461debe04d02ffc758f64decf4ff93928bcad5735e898c"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/LocationFinder.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/LocationFinder.swift",
+      "sha256": "46bcd54b76d51437854d5839c81606f29af32fe0a6c785d3f77966f8f9e2cb76"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Model/ModelData.swift",
+      "path": "src/vendor/optics/apple-landmarks/Model/ModelData.swift",
+      "sha256": "6aac4c0ca5f3c8874c58e018207ab957aff66b0bbfa11b37464952726b8fa5cf"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Badges/BadgesView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Badges/BadgesView.swift",
+      "sha256": "fbb91d95e806a71982b342ac38138930b099e8c73bccf7e4c07212380cd35ae5"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collection Detail/CollectionDetailDisplayView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collection Detail/CollectionDetailDisplayView.swift",
+      "sha256": "8cf5df19e4e25da1136c9f900735d52fc583a7490edf8c9203a07d533aee22a8"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collection Detail/CollectionDetailEditingView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collection Detail/CollectionDetailEditingView.swift",
+      "sha256": "4918a83b350899237c66440b3647a084d10e50c88d51e331b3ed374e2a5f1670"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collection Detail/CollectionDetailView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collection Detail/CollectionDetailView.swift",
+      "sha256": "21c17e64299aef63eba9f03864098c6a56068921123d17a41edffacdd1208d50"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collections/CollectionListItemView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collections/CollectionListItemView.swift",
+      "sha256": "0175dddbbda822dc79412f9b01adac57c8809f30116b6c2eadfd220111ace19a"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collections/CollectionsGrid.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collections/CollectionsGrid.swift",
+      "sha256": "d96fc4b4cf21fd7203112e82d5fae3b0cfd23b49b7ecb02ac3fdaeb711125803"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Collections/Collections/CollectionsView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Collections/Collections/CollectionsView.swift",
+      "sha256": "b8b1d9c306146d49f6232707992918bcae9cf5c4bcc48ddb38d474be5ed9766c"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks Split View/LandmarksSplitView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks Split View/LandmarksSplitView.swift",
+      "sha256": "538fbb072e68f66f7cc7dd06edab60a5dbf06957e5f938d71b5ce5542c05394d"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks Split View/NavigationOptions.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks Split View/NavigationOptions.swift",
+      "sha256": "88cc0b4634da915b769d8bae2331cd07e679c0d50a5973ba283227913f680d5f"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/FlexibleHeader.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/FlexibleHeader.swift",
+      "sha256": "174a393b44432429c7ccac6206810b38bcec421ee4d1bc120c15593a5f3d0a8c"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Detail/LandmarkCollectionsMenu.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Detail/LandmarkCollectionsMenu.swift",
+      "sha256": "e026994ac1c983173f0b34ec27c51214a93a29e2b0e99f031432c49d68e0ad26"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailInspectorView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailInspectorView.swift",
+      "sha256": "62d259f591f792d1d0b90e76e02d2a3f94e106ec1b5531e9db7a8ccc4395b8e8"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailMapView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailMapView.swift",
+      "sha256": "43a274a8e366b0c6ea62c4f8a714f0467a56e90a5f13b9360184fe523bcb256e"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Detail/LandmarkDetailView.swift",
+      "sha256": "fce48d1e7c4a019ffbb179be9916bc42779ad362dde62f381f6e9311f217b64c"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Detail/LandmarkFavoriteButton.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Detail/LandmarkFavoriteButton.swift",
+      "sha256": "dd6958c80a3225c8f4396e001173558ebc58e1de9d4635a69de7f32ee6523ab0"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Grid/LandmarkGridItemView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Grid/LandmarkGridItemView.swift",
+      "sha256": "1e75762a98a3f12213c41cb11f750d4e5902d1c21286189309a2a6c07a8686ad"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Grid/LandmarksGrid.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Grid/LandmarksGrid.swift",
+      "sha256": "24b22ca191b9f994dbca2294563099b1524f219abe28cc3bf927039b92493802"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Selection/LandmarksSelectionList.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Selection/LandmarksSelectionList.swift",
+      "sha256": "233ebc1f92d88afef982237c7899a39ddf748e44d425c2a72164cbf1cf922fbf"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmark Selection/LandmarksSelectionListItem.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmark Selection/LandmarksSelectionListItem.swift",
+      "sha256": "d84c26f731b9104f6288c13c7126b9d3ad2178ac8454b901a0238274727c0cab"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmarks View/LandmarkFeaturedItemView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmarks View/LandmarkFeaturedItemView.swift",
+      "sha256": "96deec36257ca4b8c74eca2a1136b8bd3eedc05c11232edcf4dac17efe72722a"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmarks View/LandmarkHorizontalListView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmarks View/LandmarkHorizontalListView.swift",
+      "sha256": "7f95b03cfba0df1bfd7813fc1cbb75527f2de0a65fa9c5d7bdabc12df0e84711"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmarks View/LandmarkListItemView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmarks View/LandmarkListItemView.swift",
+      "sha256": "720fd48b956ea011afc7ab46560527ed9dfaa01bb0590ef49dfaf3753dcdb84c"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmarks View/LandmarksView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmarks View/LandmarksView.swift",
+      "sha256": "6c6fd27c939561d69a34b6f70e6b1a50342da9959628263e71e17e81c835588d"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Landmarks/Landmarks View/ReadabilityRoundedRectangle.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Landmarks/Landmarks View/ReadabilityRoundedRectangle.swift",
+      "sha256": "16c47f0fda1c3266db4f6f5ba108ca116e0f5a904f20ef6e4efb2c554aab3868"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Views/Map/MapView.swift",
+      "path": "src/vendor/optics/apple-landmarks/Views/Map/MapView.swift",
+      "sha256": "f37503b54f1ea9efb0a5b66f0229e399f5509f301874a671a6db644219fd0cb0"
+    },
+    {
+      "originalPath": "README.md",
+      "path": "src/vendor/optics/apple-landmarks/README.md",
+      "sha256": "a90791170cdb4b2c5da1751e7cd8b177ad34e665ec025ce3d6618a2f4e9b85f5"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Resources/LandmarkData.xcstrings",
+      "path": "src/vendor/optics/apple-landmarks/Resources/LandmarkData.xcstrings",
+      "sha256": "6fd50d7f987476d7869d24391fb30013b7ecf42258e6ce7e13624fb7f4eaf30d"
+    },
+    {
+      "originalPath": "Landmarks/Landmarks/Resources/LandmarkCollectionData.xcstrings",
+      "path": "src/vendor/optics/apple-landmarks/Resources/LandmarkCollectionData.xcstrings",
+      "sha256": "8b4a04509ee2bfc7e5b9df1261e4f508526711ec103ca0a64e823b15a58986b8"
+    }
+  ],
+  "adopted": [
+    "LandmarksView.swift: featured landmark and continent rails",
+    "LandmarkDetailView.swift: image, description and separate toolbar actions",
+    "LandmarksSplitView.swift: sidebar / compact navigation",
+    "CollectionsView.swift: user collections"
+  ],
+  "runtime": [
+    "src/components/materials/LiquidGlassSystem.tsx",
+    "src/components/materials/glass/landmarks.ts",
+    "src/components/materials/glass/useGlassBackdrop.ts",
+    "src/styles/glass-system.css"
+  ],
+  "changes": [
+    "SwiftUI to React/Radix/Motion port",
+    "Six selected original landmark records, Chinese translation and summary",
+    "Separate licensed replacement photography, no Apple photos or SF Symbols",
+    "Web optical renderer from Sohum; native Apple glass is not distributed",
+    "Local collections, notes, favorites and JSON export"
+  ]
+}

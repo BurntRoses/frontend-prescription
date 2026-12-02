@@ -1,0 +1,50 @@
+{
+  "id": "starlight",
+  "repository": "https://github.com/withastro/starlight",
+  "commit": "6c9ca431629bbd37d969876f5f4281b5f5a34d38",
+  "commitDate": "2026-10-30T08:27:10Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": false,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/starlight/packages/starlight/src/components/Search.astro.source",
+      "originalPath": "packages/starlight/src/components/Search.astro",
+      "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components/Search.astro",
+      "bytes": 16785,
+      "sha256": "30d6549c54409a9e92ec9734901946d409a408635e8876b18940285f21c62062",
+      "gitBlob": "d8c80d826995d6c8ce598aa618ddf7ea575ecadc",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/starlight/packages/starlight/src/components/SidebarSublist.astro.source",
+      "originalPath": "packages/starlight/src/components/SidebarSublist.astro",
+      "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components/SidebarSublist.astro",
+      "bytes": 3270,
+      "sha256": "80e77d4c9790eecaddb00f7be2263e158033a9e6c472311159b9ffca5fa58f4f",
+      "gitBlob": "ebe8327c72e93f2290967606d47342a31dc3198a",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/starlight/packages/starlight/src/components-internals/SidebarPersistState.ts.source",
+      "originalPath": "packages/starlight/src/components-internals/SidebarPersistState.ts",
+      "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/packages/starlight/src/components-internals/SidebarPersistState.ts",
+      "bytes": 2676,
+      "sha256": "1144bb6efc0b8fd96d137f5b6e0637b94337b5b7a252aa8f1d0ce43d670d7eb8",
+      "gitBlob": "4c45bbdf77177eabd0dff6f025e4d6cbbd002f01",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/starlight/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/withastro/starlight/blob/6c9ca431629bbd37d969876f5f4281b5f5a34d38/LICENSE",
+      "bytes": 1137,
+      "sha256": "a0ee39c239b80f632b663fc02a44893be6c8489815a776e231a2fff17c12ef42",
+      "gitBlob": "385b09dbf084027aa08be278f255975d5fd27406",
+      "kind": "license"
+    }
+  ]
+}

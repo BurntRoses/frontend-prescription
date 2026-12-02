@@ -1,0 +1,50 @@
+{
+  "id": "medusa-starter",
+  "repository": "https://github.com/medusajs/nextjs-starter-medusa",
+  "commit": "9818886f06e493cb2249733d114d339aa216ef00",
+  "commitDate": "2026-04-23T12:19:01Z",
+  "checkedAt": "2026-11-01",
+  "license": "MIT",
+  "archived": true,
+  "integration": "source-archive",
+  "modified": false,
+  "storage": "原始字节保留，组件和模板文件追加 .source 后缀，避免被当前工程编译或加载。",
+  "files": [
+    {
+      "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-actions/index.tsx.source",
+      "originalPath": "src/modules/products/components/product-actions/index.tsx",
+      "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-actions/index.tsx",
+      "bytes": 5674,
+      "sha256": "b28125e3c39c8e526ebc29d2b17fccaf182a0e45a6008046a115b0905187ed31",
+      "gitBlob": "c16f71d0a93845022f0ba4393207bfd7dfdf202d",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-actions/option-select.tsx.source",
+      "originalPath": "src/modules/products/components/product-actions/option-select.tsx",
+      "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-actions/option-select.tsx",
+      "bytes": 1521,
+      "sha256": "28118b73f0755f2e99b2a7ba6e4c81dc0b8356b46bf7662049af32670c48befa",
+      "gitBlob": "6ccaeaec38c74a5c3150e4501ba5f12b948ec26b",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/medusa-starter/src/modules/products/components/product-price/index.tsx.source",
+      "originalPath": "src/modules/products/components/product-price/index.tsx",
+      "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/src/modules/products/components/product-price/index.tsx",
+      "bytes": 1555,
+      "sha256": "b132acc1709709d547739d3b0200d994fbf42ecd74618c95c8925ff9ff505ff5",
+      "gitBlob": "c5a7a8b20d9af9099d26a9f8c55d48d559285c14",
+      "kind": "source"
+    },
+    {
+      "path": "src/vendor/curated/medusa-starter/LICENSE",
+      "originalPath": "LICENSE",
+      "url": "https://github.com/medusajs/nextjs-starter-medusa/blob/9818886f06e493cb2249733d114d339aa216ef00/LICENSE",
+      "bytes": 1063,
+      "sha256": "770a61c897d73cdeb53ff2a367d537a80eccf57b31f81e4a5fe951fecc40c632",
+      "gitBlob": "94def62e7e4e5016c3c4af42bc426beb3ec483e8",
+      "kind": "license"
+    }
+  ]
+}

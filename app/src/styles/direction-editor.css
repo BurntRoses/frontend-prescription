@@ -1,0 +1,59 @@
+.direction-editor {display:grid; align-content:start; min-width:0; container-type:inline-size}
+.direction-contract-trigger {width:100%; display:flex; align-items:center; gap:9px; padding:9px 6px; min-height:46px; border:0; border-radius:6px; color:var(--ink); background:transparent; text-align:start; font:inherit}
+.direction-contract-trigger strong {font-size:14px; font-weight:600}
+.direction-contract-trigger>span {margin-inline-start:auto; color:var(--muted); font-size:12px}
+.direction-contract-trigger>svg:last-child {color:var(--muted)}
+.direction-contract-trigger:is(:hover,:focus-visible) {background:var(--surface-2)}
+.direction-field {min-width:0; padding:19px 0; border-top:1px solid var(--line)}
+.direction-field h2 {margin:0 0 10px; font-size:15px; line-height:1.5; font-weight:600}
+.direction-choice-group {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px}
+.direction-choice-group[data-kind=environment] {grid-template-columns:repeat(3,minmax(0,1fr))}
+.direction-choice {position:relative; display:grid; grid-template-columns:24px minmax(0,1fr) 14px; align-items:center; gap:8px; min-width:0; min-height:65px; padding:10px 9px; border:0; border-radius:8px; background:var(--surface-2); color:var(--ink); text-align:start; font:inherit; transition:background .15s ease,color .15s ease}
+.direction-choice>svg {display:block; color:var(--muted)}
+.direction-choice {-webkit-tap-highlight-color:transparent}
+.direction-choice:active {background:color-mix(in srgb,var(--accent) 10%,var(--surface-2))}
+.direction-choice strong,.direction-choice small {display:block; overflow-wrap:anywhere; text-wrap:pretty}
+.direction-choice strong {font-size:14px; font-weight:550; line-height:1.45}
+.direction-choice small {margin-top:2px; color:var(--muted); font-size:12px; line-height:1.4}
+.direction-choice-mark {display:flex; justify-content:center; opacity:0; color:var(--accent)}
+.direction-choice[data-state=checked] {background:var(--accent-soft)}
+.direction-choice[data-state=checked]>svg,.direction-choice[data-state=checked] strong {color:var(--accent)}
+.direction-choice[data-state=checked] .direction-choice-mark {opacity:1}
+.direction-choice:not([data-state=checked],:focus-visible):hover {background:color-mix(in srgb,var(--ink) 9%,var(--surface-2))}
+.direction-choice:focus-visible {box-shadow:inset 0 0 0 2px currentColor; filter:none}
+.direction-choice-group[data-kind=environment] .direction-choice {grid-template-columns:18px minmax(0,1fr) 14px; min-height:44px; gap:5px; padding:7px 8px}
+.direction-choice-group[data-kind=environment] strong {font-size:13px}
+.direction-field-note {margin:9px 0 0; color:var(--muted); font-size:13px; line-height:1.6; text-wrap:pretty}
+.direction-editor>.brief-foundation-choices {border-top:1px solid var(--line); padding-top:4px}
+.direction-rules-scrim {position:fixed; inset:0; z-index:1650; background:#0c1b1650}
+.direction-rules-sheet {position:fixed; z-index:1651; left:50%; top:50%; transform:translate(-50%,-50%); width:min(540px,calc(100vw - 24px)); max-height:min(620px,calc(100dvh - 32px)); display:flex; flex-direction:column; overflow:hidden; background:var(--surface); color:var(--ink); border:1px solid var(--line); border-radius:14px; box-shadow:0 18px 64px #10221b29}
+.direction-rules-sheet>header {display:flex; align-items:center; justify-content:space-between; padding:8px 12px 8px 20px; border-bottom:1px solid var(--line)}
+.direction-rules-sheet h2 {margin:0; font-size:19px; font-weight:600}
+.direction-rules-sheet h2 small {margin-left:4px; color:var(--muted); font-size:12px; font-weight:500}
+.direction-rules-sheet .ui-icon-button {min-width:44px; min-height:44px}
+.direction-rules-scroll {min-height:0; padding:0 20px; overflow:auto; overscroll-behavior:contain; scrollbar-width:thin}
+.direction-rules-scroll ol {list-style:none; padding:0; margin:0}
+.direction-rules-scroll li {padding:16px 0}
+.direction-rules-scroll li+li {border-top:1px solid var(--line)}
+.direction-rules-scroll li>header {display:flex; align-items:baseline; gap:9px}
+.direction-rules-scroll h3 {margin:0; font-size:15px}
+.direction-rules-scroll li>header small {color:var(--muted); font:12px ui-monospace,monospace}
+.direction-rules-scroll p {margin:5px 0 7px; font-size:14px; line-height:1.6}
+.direction-rules-scroll dl {margin:0; color:var(--muted); font-size:13px; line-height:1.6}
+.direction-rules-scroll dl>div {display:grid; grid-template-columns:auto 1fr; gap:8px}
+.direction-rules-scroll dd {margin:0}
+@container (max-width:375px) {
+  .direction-choice-group[data-kind=direction] .direction-choice {grid-template-columns:minmax(0,1fr) 14px; row-gap:6px; min-height:82px}
+  .direction-choice-group[data-kind=direction] .direction-choice>span:first-of-type {grid-column:1/-1; grid-row:2}
+  .direction-choice-group[data-kind=direction] .direction-choice-mark {grid-row:1; grid-column:2; align-self:start}
+  .direction-choice-group[data-kind=environment] .direction-choice {grid-template-columns:minmax(0,1fr) 14px; row-gap:3px; min-height:55px}
+  .direction-choice-group[data-kind=environment] .direction-choice>span:first-of-type {grid-row:2; grid-column:1/-1}
+  .direction-choice-group[data-kind=environment] .direction-choice-mark {grid-row:1; grid-column:2}
+}
+@media (max-height:720px) { .direction-field {padding-block:13px} }
+@media (prefers-reduced-motion:reduce) { .direction-choice {transition:none} }
+
+@media (forced-colors:active) {
+  .direction-choice[data-state=checked] {forced-color-adjust:none; color:HighlightText; background:Highlight}
+  .direction-choice[data-state=checked] :is(strong,small,svg,.direction-choice-mark) {color:inherit}
+}

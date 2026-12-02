@@ -1,0 +1,235 @@
+/* Workbench selection controls. Native specimens retain their own states. */
+.studio-app .choice-group:not(:where(.native-specimen, .native-specimen *)) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.studio-app .choice-group-option:not(:where(.native-specimen, .native-specimen *)) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 14px;
+  align-items: center;
+  gap: var(--wb-control-gap);
+  position: relative;
+  min-width: 0;
+  min-height: max(var(--wb-choice), var(--wb-hit-min));
+  padding: 4px var(--wb-control-padding);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--muted);
+  box-shadow: none;
+  font: inherit;
+  font-size: var(--wb-control-font);
+  font-weight: 500;
+  line-height: 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color var(--ui-fast, 160ms), color var(--ui-fast, 160ms);
+}
+.studio-app .choice-group-option:not(:where(.native-specimen, .native-specimen *)):hover {
+  color: var(--ink);
+}
+.studio-app .choice-group-option:not(:where(.native-specimen, .native-specimen *))[data-state="checked"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.studio-app .choice-group-label:not(:where(.native-specimen, .native-specimen *)) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.studio-app .choice-group-indicator:not(:where(.native-specimen, .native-specimen *)) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 18px;
+  color: currentColor;
+  visibility: hidden;
+}
+.studio-app .choice-group-indicator:not(:where(.native-specimen, .native-specimen *))[data-state="checked"] {
+  visibility: visible;
+}
+.studio-app .choice-group-visual:not(:where(.native-specimen, .native-specimen *)) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1 / -1;
+  min-width: 0;
+  min-height: 48px;
+  pointer-events: none;
+}
+.studio-app .choice-group[data-variant="visual"]:not(:where(.native-specimen, .native-specimen *)) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(var(--sample-min), 100%), 1fr));
+  gap: var(--sample-gap);
+}
+.studio-app .choice-group[data-variant="visual"] .choice-group-option:not(:where(.native-specimen, .native-specimen *)) {
+  align-content: start;
+  padding: 8px;
+  row-gap: 8px;
+}
+.studio-app .choice-group[data-variant="visual"] .choice-group-label:not(:where(.native-specimen, .native-specimen *)){grid-row:1;grid-column:1;font-size:14px;line-height:20px;text-align:left;font-weight:500}
+.studio-app .choice-group[data-variant="visual"] .choice-group-indicator:not(:where(.native-specimen, .native-specimen *)){grid-row:1;grid-column:2}
+.studio-app .choice-group[data-variant="visual"] .choice-group-visual:not(:where(.native-specimen, .native-specimen *)){grid-row:2}
+
+.studio-app .choice-group-option:not(:where(.native-specimen, .native-specimen *))[data-disabled] {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+/* One moving surface for a group of mutually exclusive view buttons. */
+.studio-app .segmented-control > button:not(:where(.native-specimen, .native-specimen *)) {
+  min-height: max(var(--wb-tab), var(--wb-hit-min));
+  padding: 4px var(--wb-control-padding);
+  font-size: var(--wb-control-font);
+  line-height: 20px;
+  transition: background-color var(--ui-fast, 160ms), color var(--ui-fast, 160ms);
+}
+.studio-app .segmented-control > button:not(:where(.native-specimen, .native-specimen *))[aria-pressed="true"] {
+  background: transparent;
+  color: var(--accent);
+}
+.studio-app .segmented-control > button:not(:where(.native-specimen, .native-specimen *)):active {
+  transform: none;
+}
+
+/* Focus remains visible on either the current view or another view. */
+.studio-app .segmented-control > button:focus-visible {
+  box-shadow: inset 0 0 0 2px currentColor;
+  filter: none;
+}
+@media (forced-colors: active) {
+  .studio-app .segmented-control > button[aria-pressed="true"] {
+    forced-color-adjust: none;
+    color: HighlightText;
+  }
+  .studio-app .segmented-control .selection-surface { background: Highlight; }
+}
+
+.studio-app .studio-select-trigger:not(:where(.native-specimen, .native-specimen *)) {
+  min-width: 0;
+  min-height: max(var(--wb-field), var(--wb-hit-min));
+  padding: 6px var(--wb-control-padding);
+  font-size: var(--wb-control-font);
+  line-height: 20px;
+  gap: var(--wb-control-gap);
+  transition: background-color var(--ui-fast, 160ms), color var(--ui-fast, 160ms);
+}
+.studio-app .studio-select-trigger:not(:where(.native-specimen, .native-specimen *)):hover,
+.studio-app .studio-select-trigger:not(:where(.native-specimen, .native-specimen *))[data-state="open"] {
+  background: var(--surface-2);
+}
+.studio-app .studio-select-trigger:not(:where(.native-specimen, .native-specimen *))[aria-invalid="true"] {
+  color: var(--danger);
+}
+.studio-app .studio-select-trigger:not(:where(.native-specimen, .native-specimen *)):disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+.studio-app .studio-select-value:not(:where(.native-specimen, .native-specimen *)) {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.studio-app .studio-select-caret:not(:where(.native-specimen, .native-specimen *)) {
+  display: inline-flex;
+  flex: none;
+  color: var(--muted);
+}
+.studio-app .studio-select-content:not(:where(.native-specimen, .native-specimen *)) {
+  z-index: 2400;
+  width: max-content;
+  min-width: min(var(--radix-select-trigger-width), calc(100vw - 24px));
+  max-width: min(420px, calc(100vw - 24px));
+  max-height: min(360px, var(--radix-select-content-available-height));
+  overflow: hidden;
+  padding: 5px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-size: var(--wb-control-font);
+  line-height: 20px;
+}
+.studio-app .studio-select-viewport:not(:where(.native-specimen, .native-specimen *)) {
+  padding: 0;
+  scroll-padding-block: 4px;
+  overscroll-behavior: contain;
+}
+.studio-app .studio-select-item:not(:where(.native-specimen, .native-specimen *)) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: var(--wb-control-gap);
+  min-height: max(var(--wb-choice), var(--wb-hit-min));
+  padding: 4px var(--wb-control-padding);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  font-size: var(--wb-control-font);
+  line-height: 20px;
+  cursor: default;
+  user-select: none;
+}
+.studio-app .studio-select-item:not(:where(.native-specimen, .native-specimen *))[data-highlighted] {
+  outline: none;
+  background: var(--surface-2);
+}
+.studio-app .studio-select-item:not(:where(.native-specimen, .native-specimen *))[data-state="checked"] {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.studio-app .studio-select-item:not(:where(.native-specimen, .native-specimen *))[data-disabled] {
+  opacity: .45;
+  pointer-events: none;
+}
+.studio-app .studio-select-text:not(:where(.native-specimen, .native-specimen *)) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.studio-app .studio-select-indicator:not(:where(.native-specimen, .native-specimen *)) {
+  display: inline-flex;
+  justify-content: center;
+  grid-column: 2;
+}
+.studio-app .studio-select-scroll:not(:where(.native-specimen, .native-specimen *)) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 23px;
+  color: var(--muted);
+}
+.studio-app .studio-select-up:not(:where(.native-specimen, .native-specimen *)) {
+  transform: rotate(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .studio-app :is(.choice-group-option, .segmented-control > button, .studio-select-trigger):not(:where(.native-specimen, .native-specimen *)) {
+    transition: none;
+  }
+}
+.studio-app[data-reduced="true"] :is(.choice-group-option, .segmented-control > button, .studio-select-trigger):not(:where(.native-specimen, .native-specimen *)) {
+  transition: none;
+}
+
+@media (forced-colors: active) {
+  .studio-app :is(.choice-group-option,.studio-select-item)[data-state="checked"]:not(:where(.native-specimen,.native-specimen *)) {
+    --accent: HighlightText;
+    --accent-soft: Highlight;
+    --muted: HighlightText;
+    forced-color-adjust: none;
+    color: HighlightText;
+    background-color: Highlight;
+  }
+}
+
+/* Full names appear on keyboard focus; compact labels keep the grid quiet. */
+.choice-full-name{position:absolute;z-index:10;left:8px;bottom:calc(100% + 4px);width:max-content;max-width:220px;padding:6px 9px;border-radius:6px;background:var(--ink);color:var(--surface);font-size:14px;line-height:20px;font-weight:400;pointer-events:none;visibility:hidden}
+.choice-group-option:focus-visible>.choice-full-name{visibility:visible}

@@ -1,0 +1,1 @@
+export type SpecimenProps={name:string;disabled?:boolean;invalid?:boolean;variant?:string;reduced?:boolean;parameters?:Record<string,string|number|boolean>;design?:{foreground:string;accent:string;radius:number;font:string}};

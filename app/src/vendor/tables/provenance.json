@@ -1,0 +1,142 @@
+{
+  "schema": 1,
+  "kind": "source-adaptation",
+  "composition": "本地业务数据、编辑和批量处理；表格、选择、筛选、分页与弹窗采用原库组件。",
+  "sources": [
+    {
+      "id": "mantine",
+      "repository": "https://github.com/mantinedev/ui.mantine.dev",
+      "ref": "963b955c5cef4bcc6008d40a0431e46ef771c254",
+      "package": "@mantine/core",
+      "version": "9.7.4",
+      "license": "MIT",
+      "runtimePath": "src/components/atlas/tables/MantineTable.tsx",
+      "adopted": [
+        "TableSelection controlled checkboxes and row background",
+        "TableSort header and search"
+      ],
+      "files": [
+        {
+          "originalPath": "lib/TableSelection/TableSelection.tsx",
+          "localPath": "src/vendor/tables/mantine/lib__TableSelection__TableSelection.tsx.source",
+          "url": "https://github.com/mantinedev/ui.mantine.dev/blob/963b955c5cef4bcc6008d40a0431e46ef771c254/lib/TableSelection/TableSelection.tsx",
+          "blob": "a7732704a04da3fd51ab50b7d4df81be7ee5309d",
+          "sha256": "ef9a5987799e6cd98143d898ef1dc97ff583318ec85eaa82c93893729c69870a"
+        },
+        {
+          "originalPath": "lib/TableSelection/TableSelection.module.css",
+          "localPath": "src/vendor/tables/mantine/lib__TableSelection__TableSelection.module.css.source",
+          "url": "https://github.com/mantinedev/ui.mantine.dev/blob/963b955c5cef4bcc6008d40a0431e46ef771c254/lib/TableSelection/TableSelection.module.css",
+          "blob": "4a1be3a955216eb8e5c0b0816814eac05568d26e",
+          "sha256": "6cd0736c4c039fb1685b4a00d8f8c3a0ec0c825dded87aea95d993fa18a6e73d"
+        },
+        {
+          "originalPath": "lib/TableSort/TableSort.tsx",
+          "localPath": "src/vendor/tables/mantine/lib__TableSort__TableSort.tsx.source",
+          "url": "https://github.com/mantinedev/ui.mantine.dev/blob/963b955c5cef4bcc6008d40a0431e46ef771c254/lib/TableSort/TableSort.tsx",
+          "blob": "41501b53ce2595a1c009e89b595eff04f3b44545",
+          "sha256": "fa5c7217555ea966468e215aed7ac79c95f91d6b6e2726b64e2f85ffe1dd4443"
+        },
+        {
+          "originalPath": "lib/TableSort/TableSort.module.css",
+          "localPath": "src/vendor/tables/mantine/lib__TableSort__TableSort.module.css.source",
+          "url": "https://github.com/mantinedev/ui.mantine.dev/blob/963b955c5cef4bcc6008d40a0431e46ef771c254/lib/TableSort/TableSort.module.css",
+          "blob": "8aac187b2f7f1005d43b58b991175a26518574b7",
+          "sha256": "9590358c5663b903dacbd38b6300a412f97f503d94568fbc6299d7a66043219e"
+        },
+        {
+          "originalPath": "README.md",
+          "localPath": "src/vendor/tables/mantine/README.md.source",
+          "url": "https://github.com/mantinedev/ui.mantine.dev/blob/963b955c5cef4bcc6008d40a0431e46ef771c254/README.md",
+          "blob": "ce50dc342f48db8f99626031b5f2f512d8bd70fa",
+          "sha256": "619d9e6aca8981889193f15e156cfae51a372551786228f7363c32a775cbd76e"
+        },
+        {
+          "localPath": "src/vendor/tables/mantine/LICENSE",
+          "adoptedFrom": "src/vendor/templates/mantine-presets/LICENSE",
+          "sha256": "e184e978b1c031612c5486d2b9aee7d127f2f741f141bd9a957e90dc0fa90620"
+        }
+      ]
+    },
+    {
+      "id": "antd",
+      "repository": "https://github.com/ant-design/ant-design",
+      "ref": "6.6.8",
+      "package": "antd",
+      "version": "6.6.8",
+      "license": "MIT",
+      "runtimePath": "src/components/atlas/tables/AntTable.tsx",
+      "adopted": [
+        "Table controlled sorting and column filters",
+        "rowSelection with cross-page retention",
+        "expandable release details"
+      ],
+      "files": [
+        {
+          "originalPath": "components/table/demo/row-selection-and-operation.tsx",
+          "localPath": "src/vendor/tables/antd/components__table__demo__row-selection-and-operation.tsx.source",
+          "url": "https://github.com/ant-design/ant-design/blob/6.6.8/components/table/demo/row-selection-and-operation.tsx",
+          "blob": "a3543d0b739373984568669dc4f7c9a128df01c9",
+          "sha256": "6dbc226b9191ad05a2e3d631343a4f2b8e01ecbb8666ff6aecc22dc79ff41840"
+        },
+        {
+          "originalPath": "components/table/demo/head.tsx",
+          "localPath": "src/vendor/tables/antd/components__table__demo__head.tsx.source",
+          "url": "https://github.com/ant-design/ant-design/blob/6.6.8/components/table/demo/head.tsx",
+          "blob": "cffa90762c4b89c261c36e0c40d70f308f35a847",
+          "sha256": "2f8f73b0237108e37ed27dab203214d5bd4fb945d10c14715171ba2caacaf269"
+        },
+        {
+          "originalPath": "components/table/demo/expand.tsx",
+          "localPath": "src/vendor/tables/antd/components__table__demo__expand.tsx.source",
+          "url": "https://github.com/ant-design/ant-design/blob/6.6.8/components/table/demo/expand.tsx",
+          "blob": "c91e6dea00fd833c9616bc20300353dda5833c6a",
+          "sha256": "d7493b1a5dcb2789839f65f015be68b1dce27d5f8bd6c131d3fa2a433641016e"
+        },
+        {
+          "originalPath": "LICENSE",
+          "localPath": "src/vendor/tables/antd/LICENSE",
+          "url": "https://github.com/ant-design/ant-design/blob/6.6.8/LICENSE",
+          "blob": "9b563deb0073e49fbbba1067fb2cbdd5ad3453a4",
+          "sha256": "3c82654bb472ebbcacc4c1ff00f94aa8c60c4b7ee011b16bafcbacecc3703458"
+        }
+      ]
+    },
+    {
+      "id": "mui",
+      "repository": "https://github.com/mui/material-ui",
+      "ref": "v9.5.0",
+      "package": "@mui/material",
+      "version": "9.5.0",
+      "license": "MIT",
+      "runtimePath": "src/components/atlas/tables/MaterialTable.tsx",
+      "adopted": [
+        "EnhancedTable sorting, selection, pagination and density",
+        "CollapsibleTable invoice details"
+      ],
+      "files": [
+        {
+          "originalPath": "docs/data/material/components/table/EnhancedTable.tsx",
+          "localPath": "src/vendor/tables/mui/docs__data__material__components__table__EnhancedTable.tsx.source",
+          "url": "https://github.com/mui/material-ui/blob/v9.5.0/docs/data/material/components/table/EnhancedTable.tsx",
+          "blob": "cc80746fb2eb33595f51e6a4626c66afd9a99911",
+          "sha256": "d08bee9a25d3f4914ff420fb647393c2d5f4bbf66f32e4820734e2f5cdcbc63e"
+        },
+        {
+          "originalPath": "docs/data/material/components/table/CollapsibleTable.tsx",
+          "localPath": "src/vendor/tables/mui/docs__data__material__components__table__CollapsibleTable.tsx.source",
+          "url": "https://github.com/mui/material-ui/blob/v9.5.0/docs/data/material/components/table/CollapsibleTable.tsx",
+          "blob": "cf76d887ef2b57c3d5d5a49e8b389524da8beb5c",
+          "sha256": "4fbfb7c82f3bdb567356b8440adf6f9221cba91652476217d7f1392270988cda"
+        },
+        {
+          "originalPath": "LICENSE",
+          "localPath": "src/vendor/tables/mui/LICENSE",
+          "url": "https://github.com/mui/material-ui/blob/v9.5.0/LICENSE",
+          "blob": "eba5d9e7bf7686fc77dadc6d4d347bf49afd934e",
+          "sha256": "4c57cedbef546270e5648786682f633b2e6ae62c8862a45797bcb6d0bffda98d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+.action-feedback:has(.action-content) {display:inline-grid;align-items:center;justify-items:center;gap:0}
+.action-measure,.action-content {grid-area:1/1;display:inline-flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+.action-measure {display:grid;visibility:hidden;pointer-events:none}
+.action-measure>span {grid-area:1/1;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.studio-app .ui-icon-button{--control-radius:8px;display:inline-grid;place-items:center;position:relative;flex:none;width:max(var(--wb-icon-button,28px),var(--wb-hit-min,24px));height:max(var(--wb-icon-button,28px),var(--wb-hit-min,24px));padding:0;border:0;border-radius:var(--control-radius);background:transparent;color:var(--muted);cursor:pointer;transition:background-color 160ms,color 160ms;touch-action:manipulation}
+.studio-app .ui-icon-button>svg{width:var(--wb-control-icon);height:var(--wb-control-icon)}
+.studio-app .ui-icon-button:hover:not(:disabled,[aria-pressed=true],[aria-expanded=true]){background:var(--surface-2);color:var(--ink)}
+.studio-app .ui-icon-button:is([aria-pressed=true],[aria-expanded=true]){background:var(--accent-soft);color:var(--accent)}
+.studio-app .ui-icon-button:focus-visible {box-shadow:inset 0 0 0 2px currentColor; filter:none}
+@media (forced-colors:active) {
+  .studio-app .ui-icon-button:is([aria-pressed=true],[aria-expanded=true]) {forced-color-adjust:none; color:HighlightText; background:Highlight}
+}
+.ui-icon-button:disabled{opacity:.4;cursor:default}
+/* These controls draw their own press or selection feedback. Keep the browser's
+   tap overlay off that surface, including a switch's clickable label. */
+.studio-app :where(.ui-switch-control, .ui-switch, .choice-group-option, .segmented-control > button,
+  .ui-icon-button, .asset-flow-tabs > button, .catalog-state-card, .prescription-directory a):not(:where(.native-specimen, .native-specimen *)) {
+  -webkit-tap-highlight-color: transparent;
+}
+.ui-switch-control{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--muted)}
+.ui-switch-control>label{display:inline-flex;align-items:center;gap:inherit;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+.studio-app .ui-icon-button > :is(svg,small){scale:calc(1 - var(--control-pressure,0)*.07)}
+.ui-switch {
+  position:relative; display:grid; place-items:center; flex:none; box-sizing:border-box;
+  width:max(36px,var(--wb-hit-min,24px)); height:max(24px,var(--wb-hit-min,24px));
+  min-height:0; padding:0; border:0; border-radius:6px; background:transparent; cursor:pointer;
+}
+.ui-switch::before,.ui-switch-thumb {grid-area:1/1; border-radius:999px; pointer-events:none}
+.ui-switch::before {content:""; width:36px; height:22px; background:var(--surface-3,#d8dcda); transition:background-color 180ms}
+.ui-switch[data-state=checked]::before {background:var(--accent)}
+.ui-switch-thumb {position:relative; width:calc(16px + 2px * clamp(0, var(--control-pressure,0), 1)); height:16px; background:var(--surface,#fff); transform:translateX(-7px); transition:transform 220ms cubic-bezier(.22,1,.36,1)}
+.ui-switch[data-state=checked] .ui-switch-thumb {transform:translateX(7px); background:var(--on-accent,#fff)}
+.ui-switch:focus-visible {filter:none}
+.ui-switch:focus-visible::before {box-shadow:inset 0 0 0 2px var(--ink)}
+.ui-switch-control:has(.ui-switch:disabled) {opacity:.5}
+.ui-switch:disabled,.ui-switch-control:has(.ui-switch:disabled)>label {cursor:default}
+@media (pointer:coarse) {.ui-switch {min-width:44px; min-height:44px}}
+@media (forced-colors:active) {
+  .ui-switch::before,.ui-switch-thumb {forced-color-adjust:none}
+  .ui-switch::before {background:Canvas; box-sizing:border-box; border:1px solid ButtonText}
+  .ui-switch-thumb {background:ButtonText}
+  .ui-switch[data-state=checked]::before {background:Highlight; border-color:Highlight}
+  .ui-switch[data-state=checked] .ui-switch-thumb {background:HighlightText}
+}
+
+.studio-app .action-feedback{min-height:max(var(--wb-action),var(--wb-hit-min));padding:6px var(--wb-control-padding);border:0;border-radius:8px;font-family:inherit;font-size:var(--wb-control-font);font-weight:500;line-height:20px;transition:background-color 160ms,color 160ms;touch-action:manipulation}
+.studio-app .action-feedback.experience-primary{background:var(--ink);color:var(--surface)}
+.studio-app .action-feedback.experience-primary:hover:not(:disabled){background:var(--accent);color:var(--on-accent)}
+.studio-app .action-feedback.experience-secondary{background:var(--surface-2);color:var(--ink)}
+.studio-app .action-feedback.experience-secondary:hover:not(:disabled){background:var(--surface-3)}
+.studio-app .action-feedback:focus-visible{background:var(--accent);color:var(--on-accent)}
+.studio-app .action-feedback:disabled{opacity:.45;cursor:default}
+.studio-app .action-feedback[data-state=busy]{opacity:.8;cursor:progress}
+.studio-app .action-feedback[data-state=error]{color:var(--danger)}
+.ui-disclosure{min-width:0}
+.ui-disclosure-trigger{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;width:100%;padding:10px 0;border:0;border-radius:8px;background:transparent;color:var(--muted);font:inherit;font-size:16px;line-height:1.5;text-align:left;cursor:pointer;touch-action:manipulation;transition:color 160ms,background-color 160ms}
+.ui-disclosure-trigger>span:first-child{min-width:0}
+.ui-disclosure-trigger:is(:hover,[data-state=open]){color:var(--ink)}
+.ui-disclosure-trigger:focus-visible{background:var(--surface-2);color:var(--ink);font-weight:600}
+.ui-disclosure-caret{display:inline-grid;place-items:center;flex:none;color:var(--muted);opacity:calc(1 - var(--control-pressure,0)*.3)}
+.ui-disclosure-viewport{overflow:clip;min-width:0}
+.ui-disclosure-body{display:grid;gap:20px;min-width:0;padding:16px 0 4px}
+.studio-app .action-feedback .action-content {scale:calc(1 - var(--control-pressure,0)*.025)}
+.studio-app[data-reduced=true] :is(.ui-icon-button > svg,.ui-icon-button > small,.action-feedback .action-content) {scale:1}
+.studio-app[data-reduced=true] .ui-switch::before,
+.studio-app[data-reduced=true] :is(.ui-switch-thumb,.ui-icon-button,.action-feedback,.ui-disclosure-trigger) {transition:none}
+@media (prefers-reduced-motion: reduce) {
+  .studio-app :is(.ui-icon-button > svg,.ui-icon-button > small,.action-feedback .action-content) {scale:1}
+  .ui-switch::before,.ui-switch-thumb,.ui-disclosure-trigger {transition:none}
+}

@@ -1,0 +1,45 @@
+[
+  {
+    "id": "embla",
+    "package": "embla-carousel-react",
+    "version": "8.6.0",
+    "commit": "0fe65834136f1aa35e4c1a4a477e5ccb4bb5ee54",
+    "repository": "https://github.com/davidjerleke/embla-carousel",
+    "license": "MIT",
+    "status": "runtime-library",
+    "runtime": "src/components/design-system/MediaSequence.tsx",
+    "frameworks": [
+      "media-sequence"
+    ],
+    "adoption": "稳定版引擎的拖动、测量、切换与React生命周期；内容、稳定标识、键盘与减少动态由项目适配。",
+    "files": [
+      {
+        "originalPath": "LICENSE",
+        "localPath": "src/vendor/runtime/embla/LICENSE",
+        "url": "https://github.com/davidjerleke/embla-carousel/blob/0fe65834136f1aa35e4c1a4a477e5ccb4bb5ee54/LICENSE",
+        "sha256": "992490064b90ec94c302fe5f29dcc14cb44145857064e46f9ffe6c8f511c1093",
+        "bytes": 1066
+      },
+      {
+        "originalPath": "packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "localPath": "src/vendor/runtime/embla/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "url": "https://github.com/davidjerleke/embla-carousel/blob/0fe65834136f1aa35e4c1a4a477e5ccb4bb5ee54/packages/embla-carousel-react/src/components/useEmblaCarousel.ts",
+        "sha256": "e151b3789628af4ec19fe89d805b6406e314f51348b6fe33193afa734d8ba728",
+        "bytes": 1887
+      }
+    ]
+  },
+  {
+    "id": "floating-ui",
+    "package": "@floating-ui/react",
+    "version": "0.27.20",
+    "repository": "https://github.com/floating-ui/floating-ui",
+    "license": "MIT",
+    "status": "runtime-library",
+    "runtime": "src/components/design-system/AnchoredLayer.tsx",
+    "frameworks": [
+      "anchored-panel"
+    ],
+    "adoption": "真实定位、中间件、外部关闭与非模态焦点管理；表面样式引用共享令牌。"
+  }
+]
