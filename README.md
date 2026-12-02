@@ -6,19 +6,26 @@
 
 [![工作台中的布局与间距，同一份馆藏内容随所选版式重排](site/assets/layout.webp)](https://burntroses.github.io/frontend-prescription/workbench/)
 
-## 一句话安装
+## 让 Agent 安装
 
-在装有 Node.js 的终端执行。一条命令从官网安装约 15 KB 的 Skill。
+打开你平时写代码用的 Agent，把这句话发给它：
+
+> 请按这份说明帮我装好「前端处方」，让你在我以后的项目里也能用。装好后请确认能读到它的设计规范。 https://burntroses.github.io/frontend-prescription/install.md
+
+装好后，在项目里像平常一样提需求：
+
+> 用前端处方改进这个预约表单：提交时按钮保持原宽，失败后保留输入，并让我能直接重试。
+
+<details>
+<summary>自己在终端安装</summary>
+
+使用 Node.js 22.20 或更高版本，按提示选择 Agent。
 
 ```sh
-npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g -y
+npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g
 ```
 
-也可以直接告诉有终端权限的 Agent：「从 https://burntroses.github.io/frontend-prescription/ 安装前端处方 Skill，装好后在当前项目使用它。」
-
-在目标项目里打开 Agent，告诉它要做什么。例如：
-
-> 使用 $frontend-prescription 改进这个项目的预约表单。提交期间按钮保持原宽，失败保留输入并允许重试，最后用手机和键盘走一遍预约流程。
+</details>
 
 Skill 随包提供规则、验收动作、按钮源码和处方读取脚本。已有工作台导出的 `DESIGN.md` 或处方 JSON 时，把文件和业务需求一起交给 Agent；它会沿用你的品牌、技术栈和已有组件。[查看 Skill](skills/frontend-prescription/SKILL.md)
 

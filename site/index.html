@@ -19,7 +19,7 @@
 <a class="skip" href="#main">跳至正文</a>
 <header class="head shell">
   <a class="wordmark" href="./" aria-label="前端处方首页"><img src="./assets/mark.svg" width="34" height="34" alt=""><strong>前端处方</strong></a>
-  <nav aria-label="主导航"><a class="nav-preview" href="#preview">工作台预览</a><a href="#install">安装 Skill</a><a href="https://github.com/BurntRoses/frontend-prescription" lang="en">GitHub <span class="out" aria-hidden="true">↗</span></a></nav>
+  <nav aria-label="主导航"><a class="nav-preview" href="#preview">工作台预览</a><a href="#install">让 Agent 安装</a><a href="https://github.com/BurntRoses/frontend-prescription" lang="en">GitHub <span class="out" aria-hidden="true">↗</span></a></nav>
 </header>
 <main id="main">
   <section class="hero shell" aria-labelledby="headline">
@@ -27,7 +27,7 @@
       <p class="eyebrow" lang="en">Frontend Prescription</p>
       <h1 id="headline">把前端规范<br>交给 <em lang="en">Agent</em></h1>
       <p class="lead">从 13 条基础约束开始，为项目选定布局、组件和交互。把处方和业务需求一起交给 Agent，让它在你的项目里实现，再按条验收。</p>
-      <div class="actions"><a class="action main-btn" href="./workbench/">打开工作台 <span aria-hidden="true">↗</span></a><a class="action secondary" href="#install">安装 Skill <span aria-hidden="true">↓</span></a></div>
+      <div class="actions"><a class="action main-btn" href="./workbench/">打开工作台 <span aria-hidden="true">↗</span></a><a class="action secondary" href="#install">让 Agent 安装 <span aria-hidden="true">↓</span></a></div>
     </div>
     <figure class="specimen" aria-labelledby="specimen-name">
       <div class="plate">
@@ -60,10 +60,11 @@
     </div>
   </section>
   <section class="install" id="install" aria-labelledby="install-title"><div class="shell install-inner">
-    <div><p class="eyebrow" lang="en">Agent Skill</p><h2 id="install-title">装好，<br>就能调用。</h2><p class="install-intro">通用处方随 Skill 安装。已有项目处方时，把导出的 DESIGN.md 或 JSON 一起交给 Agent。</p></div>
+    <div><p class="eyebrow" lang="en">Agent Skill</p><h2 id="install-title">让 Agent<br>帮你装好</h2><p class="install-intro">把安装指令发给你平时写代码用的 Agent。以后在项目里说「用前端处方」，再告诉它要做什么。</p></div>
     <div class="instructions">
-      <div class="step"><h3>在终端安装</h3><p>需要 Node.js。命令会为本机的 Agent 安装该 Skill。</p><div class="copy-row"><code id="install-command" tabindex="0">npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g -y</code><button type="button" data-copy="install-command" aria-label="复制安装命令" disabled>复制</button></div></div>
-      <div class="step"><h3>在项目里调用</h3><p>打开目标项目，把这句话和业务需求一起发给 Agent。</p><div class="copy-row"><code id="call-example" tabindex="0">使用 $frontend-prescription，按我的业务需求实现界面，并逐条验收适用的设计规范。</code><button type="button" data-copy="call-example" aria-label="复制调用示例" disabled>复制</button></div></div>
+      <div class="step"><h3>发给 Agent 安装</h3><div class="copy-row"><span class="prompt" id="install-prompt" tabindex="-1">请按这份说明帮我装好「前端处方」，让你在我以后的项目里也能用。装好后请确认能读到它的设计规范。 https://burntroses.github.io/frontend-prescription/install.md</span><button type="button" data-copy="install-prompt" aria-label="复制给 Agent 的安装指令" disabled>复制</button></div></div>
+      <div class="step"><h3>装好后，这样用</h3><div class="copy-row"><span class="prompt" id="call-example" tabindex="-1">用前端处方改进这个预约表单：提交时按钮保持原宽，失败后保留输入，并让我能直接重试。</span><button type="button" data-copy="call-example" aria-label="复制调用示例" disabled>复制</button></div></div>
+      <details class="manual-install"><summary>自己在终端安装</summary><p>需要 Node.js 22.20 或更高版本。按提示选择使用的 Agent。</p><div class="copy-row"><code id="install-command" tabindex="0">npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g</code><button type="button" data-copy="install-command" aria-label="复制终端命令" disabled>复制</button></div></details>
       <span class="sr" role="status" id="notice"></span>
     </div>
   </div></section>
