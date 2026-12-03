@@ -1,6 +1,8 @@
 # 前端处方
 
-给你的 Agent 一份能执行、能验收的前端规范。直接使用 13 条基础约束，或在工作台试好布局、组件和交互，把选定的做法带进自己的项目。
+**从设计选择到可验证的前端实现。**
+
+前端处方由设计规范 Skill 和交互式资源工作台组成。13 条基础规则将布局、控件、交互反馈、动效、焦点和文案质量转化为具体实现要求与验收动作。你也可以在工作台比较组件和视觉方案，将选定的处方交给 Agent，在保留现有品牌、技术栈和业务逻辑的基础上完成实际修改。
 
 [产品介绍](https://burntroses.github.io/frontend-prescription/) · [打开在线工作台](https://burntroses.github.io/frontend-prescription/workbench/) · [下载离线版](https://github.com/BurntRoses/frontend-prescription/releases/latest/download/frontend-prescription.html)
 
@@ -16,8 +18,7 @@
 
 > 用前端处方改进这个预约表单：提交时按钮保持原宽，失败后保留输入，并让我能直接重试。
 
-<details>
-<summary>自己在终端安装</summary>
+### 终端安装
 
 使用 Node.js 22.20 或更高版本，按提示选择 Agent。
 
@@ -25,9 +26,13 @@
 npx --yes skills add https://burntroses.github.io/frontend-prescription/ -g
 ```
 
-</details>
-
 Skill 随包提供规则、验收动作、按钮源码和处方读取脚本。已有工作台导出的 `DESIGN.md` 或处方 JSON 时，把文件和业务需求一起交给 Agent；它会沿用你的品牌、技术栈和已有组件。[查看 Skill](skills/frontend-prescription/SKILL.md)
+
+## 特色功能
+
+- **可执行设计规范**：每条基础规则包含适用条件、实现要求与验收动作，避免只给抽象的审美建议。
+- **真实资源复用**：随处方保留实现与来源许可，Agent 可以查阅代码并迁移到目标项目。
+- **按业务验证**：检查提交失败重试、键盘导航、减少动态、窄屏布局等实际行为，而非仅凭截图评价。
 
 ## 在工作台选配
 
